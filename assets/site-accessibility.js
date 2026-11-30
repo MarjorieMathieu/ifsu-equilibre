@@ -71,3 +71,14 @@
     update();
   }
 })();
+
+/* Décor de fêtes (neige, guirlande, personnages) : chargé seulement du 30 novembre 2026 au 6 janvier 2027 */
+(function () {
+  var n = new Date();
+  if ((n >= new Date(2026, 10, 30) && n < new Date(2027, 0, 7)) || /[?&]noel=1/.test(location.search)) {
+    var s = document.createElement('script');
+    s.src = '/assets/noel.js';
+    s.defer = true;
+    document.head.appendChild(s);
+  }
+})();
