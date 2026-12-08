@@ -2,22 +2,35 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>Page introuvable — IFSU studio</title>
+<title>Page introuvable · IFSU studio</title>
 <meta name="robots" content="noindex">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" href="/assets/media/favicon-192.png" sizes="192x192">
 <link rel="apple-touch-icon" href="/assets/media/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/fonts/fonts.css">
 <style>
-:root{--ardoise:#2C3F52;--lin:#F7F3EE;--gold:#7A5F14;}
-*{box-sizing:border-box;margin:0}
-body{background:var(--lin);color:var(--ardoise);font-family:'DM Sans',system-ui,sans-serif;line-height:1.7;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:2rem 1rem}
-main{max-width:34rem}
-h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;font-size:clamp(2rem,6vw,2.8rem);line-height:1.2;margin-bottom:1rem}
-p{margin-bottom:1.4rem}
-ul{list-style:none;padding:0;display:grid;gap:.5rem}
-a{color:var(--ardoise);text-decoration-color:var(--gold);text-underline-offset:4px}
-a:hover{color:var(--gold)}a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#F7F3EE;color:#2C2C2C;font-family:'DM Sans',system-ui,sans-serif;font-weight:300;font-size:17px;line-height:1.7;min-height:100vh;display:flex;flex-direction:column}
+.nav{position:relative;height:68px;background:#2C3F52;display:flex;align-items:center;padding:0 2rem}
+.nav-logo{display:flex;align-items:center;gap:.75rem;text-decoration:none;color:#F7F3EE;font:400 1.2rem/1.2 'Cormorant Garamond',Georgia,serif;letter-spacing:.04em}
+.nav-logo span{display:block;font:300 .7rem 'DM Sans',system-ui,sans-serif;color:#92AEC5;letter-spacing:.12em;text-transform:uppercase}
+.haut{background:#2C3F52;color:#F7F3EE;text-align:center;padding:4rem 1.5rem 3.5rem}
+.haut svg{margin:0 auto 1.5rem;display:block}
+.code{font-size:.75rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:#C9A84C;margin-bottom:1rem}
+h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:300;font-size:clamp(2.2rem,6vw,3.5rem);line-height:1.15;max-width:18ch;margin:0 auto 1.25rem}
+.haut p.txt{max-width:32rem;margin:0 auto;color:#D8E0E5}
+main{flex:1;width:100%;max-width:860px;margin:0 auto;padding:3rem 1.5rem}
+.pause{border-left:2px solid #C9A84C;padding:.25rem 0 .25rem 1.5rem;font:italic 300 1.4rem/1.5 'Cormorant Garamond',Georgia,serif;color:#4A6274;margin-bottom:3rem}
+.portes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem}
+.porte{background:#fff;border-top:2px solid #C9A84C;padding:2rem;display:flex;flex-direction:column;align-items:flex-start}
+h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;font-size:1.6rem;color:#2C3F52;margin-bottom:.5rem}
+.porte p{color:#4A6274;font-size:.95rem;margin-bottom:1.5rem;flex:1}
+.btn{display:inline-block;font-size:.78rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:#85502E;border:1px solid #85502E;padding:.75rem 1.25rem}
+.btn:hover{background:#85502E;color:#F7F3EE}
+.autres{display:flex;flex-wrap:wrap;gap:.75rem 2rem;justify-content:center;margin-top:2.5rem}
+.autres a{color:#2C3F52;text-underline-offset:4px;text-decoration-color:#C9A84C}
+.limite{text-align:center;color:#4A6274;font-size:.9rem;margin-top:2.5rem}
+footer{background:#2C3F52;color:#D8E0E5;text-align:center;font-size:.8rem;padding:1.5rem}
 </style>
 <link rel="stylesheet" href="/assets/site-accessibility.css">
 <link rel="alternate" hreflang="fr" href="https://ifsu-studio.be/404.html">
@@ -25,17 +38,81 @@ a:hover{color:var(--gold)}a:focus-visible{outline:2px solid var(--gold);outline-
 <link rel="alternate" hreflang="en" href="https://ifsu-studio.be/en/404.html">
 </head>
 <body>
-<main>
-<h1>Cette page n'existe pas (ou plus).</h1>
-<p>L'adresse a changé, ou le lien est ancien. Voici où aller :</p>
-<ul>
-<li><a href="/">Accueil</a></li>
-<li><a href="/yoga.html">Yoga Viniyoga : cours et séances privées</a></li>
-<li><a href="/meditation.html">Méditation védique IFSU</a></li>
-<li><a href="/carnets.html">Les Carnets</a></li>
-<li><a href="mailto:ifsu@etik.com">Écrire à Marjorie</a></li>
-</ul>
+<nav class="nav">
+  <a href="/" class="nav-logo" data-en-href="/en/"><svg aria-hidden="true" width="36" height="36" viewBox="0 0 56 56" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="28" cy="28" r="26" fill="none" stroke="#C9A84C" stroke-width="0.8" opacity="0.9"/>
+      <circle cx="28" cy="28" r="21" fill="none" stroke="#C9A84C" stroke-width="0.8" opacity="0.8"/>
+      <circle cx="28" cy="28" r="16" fill="none" stroke="#C9A84C" stroke-width="0.8" opacity="0.7"/>
+      <circle cx="28" cy="28" r="11" fill="none" stroke="#C9A84C" stroke-width="0.8" opacity="0.6"/>
+      <circle cx="28" cy="28" r="6" fill="none" stroke="#C9A84C" stroke-width="0.8" opacity="0.5"/>
+      <circle cx="28" cy="2" r="2.2" fill="#C9A84C" opacity="0.75"/>
+      <circle cx="47.5" cy="9.5" r="2.2" fill="#C9A84C" opacity="0.75"/>
+      <circle cx="54" cy="28" r="2.2" fill="#C9A84C" opacity="0.75"/>
+      <circle cx="47.5" cy="46.5" r="2.2" fill="#C9A84C" opacity="0.75"/>
+      <circle cx="28" cy="54" r="2.2" fill="#C9A84C" opacity="0.75"/>
+      <circle cx="8.5" cy="46.5" r="2.2" fill="#C9A84C" opacity="0.75"/>
+      <circle cx="2" cy="28" r="2.2" fill="#C9A84C" opacity="0.75"/>
+      <circle cx="8.5" cy="9.5" r="2.2" fill="#C9A84C" opacity="0.75"/>
+      <defs><linearGradient id="fg" x1="0" y1="1" x2="0" y2="0"><stop offset="0%" stop-color="#C4714A"/><stop offset="100%" stop-color="#F0EAE0"/></linearGradient></defs>
+      <ellipse cx="28" cy="26" rx="3" ry="5" fill="url(#fg)" opacity="0.9"/>
+    </svg><div>IFSU studio<span data-en="Yoga &amp; meditation">Yoga &amp; méditation</span></div></a>
+</nav>
+<main style="max-width:none;padding:0">
+  <header class="haut">
+    <svg width="88" height="88" aria-hidden="true" viewBox="0 0 56 56" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="28" cy="28" r="26" fill="none" stroke="#C9A84C" stroke-width="0.8" opacity="0.9"/>
+      <circle cx="28" cy="28" r="21" fill="none" stroke="#C9A84C" stroke-width="0.8" opacity="0.8"/>
+      <circle cx="28" cy="28" r="16" fill="none" stroke="#C9A84C" stroke-width="0.8" opacity="0.7"/>
+      <circle cx="28" cy="28" r="11" fill="none" stroke="#C9A84C" stroke-width="0.8" opacity="0.6"/>
+      <circle cx="28" cy="28" r="6" fill="none" stroke="#C9A84C" stroke-width="0.8" opacity="0.5"/>
+      <circle cx="28" cy="2" r="2.2" fill="#C9A84C" opacity="0.75"/>
+      <circle cx="47.5" cy="9.5" r="2.2" fill="#C9A84C" opacity="0.75"/>
+      <circle cx="54" cy="28" r="2.2" fill="#C9A84C" opacity="0.75"/>
+      <circle cx="47.5" cy="46.5" r="2.2" fill="#C9A84C" opacity="0.75"/>
+      <circle cx="28" cy="54" r="2.2" fill="#C9A84C" opacity="0.75"/>
+      <circle cx="8.5" cy="46.5" r="2.2" fill="#C9A84C" opacity="0.75"/>
+      <circle cx="2" cy="28" r="2.2" fill="#C9A84C" opacity="0.75"/>
+      <circle cx="8.5" cy="9.5" r="2.2" fill="#C9A84C" opacity="0.75"/>
+      <defs><linearGradient id="fg2" x1="0" y1="1" x2="0" y2="0"><stop offset="0%" stop-color="#C4714A"/><stop offset="100%" stop-color="#F0EAE0"/></linearGradient></defs>
+      <ellipse cx="28" cy="26" rx="3" ry="5" fill="url(#fg2)" opacity="0.9"/>
+    </svg>
+    <p class="code" data-en="Error 404">Erreur 404</p>
+    <h1 data-en="This page stayed in final relaxation.">Cette page est restée en relaxation finale.</h1>
+    <p class="txt" data-en="Our sessions end with relaxation. Usually, everyone gets up again. You did nothing wrong: the link is old, or the address has changed.">Nos séances se terminent par une relaxation. D’habitude, tout le monde se relève. Tu n’as rien fait de travers : le lien est ancien, ou l’adresse a changé.</p>
+  </header>
+  <div style="max-width:860px;margin:0 auto;padding:3rem 1.5rem">
+    <p class="pause" data-en="Before you move on, follow your next out-breath to the very end. Nothing to achieve.">Avant de repartir, suis ta prochaine expiration jusqu’au bout. Rien à réussir.</p>
+    <div class="portes">
+      <section class="porte">
+        <h2 data-en="Yoga">Yoga</h2>
+        <p data-en="Viniyoga in Ath, six people maximum. The posture adapts to you.">Viniyoga à Ath, six personnes maximum. La posture s’adapte à toi.</p>
+        <a class="btn" href="/yoga.html" data-en-href="/en/yoga.html" data-en="See the yoga classes">Voir les cours de yoga</a>
+      </section>
+      <section class="porte">
+        <h2 data-en="Meditation">Méditation</h2>
+        <p data-en="IFSU Vedic meditation. Thoughts pass, we observe them.">Méditation védique IFSU. Les pensées passent, on les observe.</p>
+        <a class="btn" href="/meditation.html" data-en-href="/en/meditation.html" data-en="Discover the method">Découvrir la méthode</a>
+      </section>
+    </div>
+    <p class="autres">
+      <a href="/" data-en-href="/en/" data-en="Home">Accueil</a>
+      <a href="/carnets.html" data-en-href="/en/carnets.html" data-en="The Notebooks">Les Carnets</a>
+      <a href="mailto:ifsu@etik.com" data-en="Write to Marjorie">Écrire à Marjorie</a>
+      <a href="https://wa.me/32477091803">WhatsApp</a>
+    </p>
+    <p class="limite" data-en="I can adapt a posture. A broken link is a lot stiffer.">Je sais adapter une posture. Un lien cassé, c’est nettement plus raide.</p>
+  </div>
 </main>
+<footer>IFSU studio · Marjorie Mathieu · Ath, Hainaut</footer>
+<script>
+/* GitHub Pages sert ce fichier pour toutes les adresses introuvables, y compris sous /en/ */
+if (/^\/en(\/|$)/.test(location.pathname)) {
+  document.documentElement.lang = 'en';
+  document.title = 'Page not found · IFSU studio';
+  document.querySelectorAll('[data-en]').forEach(function (e) { e.textContent = e.getAttribute('data-en'); });
+  document.querySelectorAll('[data-en-href]').forEach(function (e) { e.setAttribute('href', e.getAttribute('data-en-href')); });
+}
+</script>
 <script src="/assets/site-accessibility.js" defer></script>
 </body>
 </html>
