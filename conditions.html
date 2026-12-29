@@ -187,6 +187,8 @@
 .legal table{width:100%;min-width:560px;border-collapse:collapse;font-size:.95rem;line-height:1.45}
 .legal th,.legal td{text-align:left;vertical-align:top;padding:.7rem .8rem;border-bottom:1px solid color-mix(in srgb,currentColor 22%,transparent)}
 .legal small{font-size:.86em}
+@media(max-width:700px){.tabw{overflow:visible}.legal table{min-width:0}.legal table,.legal tbody,.legal tr,.legal tbody th,.legal td{display:block}.legal thead{display:none}
+.legal tr{border:1px solid color-mix(in srgb,currentColor 22%,transparent);border-radius:14px;padding:1rem 1.1rem;margin:0 0 1rem}.legal tbody th,.legal td{border:0;padding:0}.legal tbody th{font-size:1.05rem}.legal td{margin-top:.7rem}.legal td::before{content:attr(data-l);display:block;font-weight:700;color:var(--ink)}}
 </style>
 <section class="phero">
  <div class="wrap">
@@ -201,14 +203,14 @@
 <p>Les prix sont ceux affichés sur le site au moment de ta réservation, en euros, taxes comprises.</p>
 <ul>
 <li><strong>Cours collectifs de yoga :</strong> 15 € la séance ; abonnement mensuel de 48 € (mois de quatre semaines) ou 60 € (mois de cinq semaines) ; carte 10 + 1 à 150 €, soit dix séances et une onzième offerte.</li>
-<li><strong>Séance privée de yoga :</strong> 45 € (90 minutes).</li>
+<li><strong>Séance individuelle de yoga :</strong> 45 € (90 minutes).</li>
 <li><strong>Ateliers :</strong> 25 € l’atelier (3 heures, ou 90 minutes pour l’atelier-conférence de méditation).</li>
-<li><strong>Cycle de méditation, 8 sessions :</strong> 180 € en groupe (1 € au tarif solidaire), 250 € en individuel. Le premier rendez-vous de 30 minutes est gratuit et sans engagement. Après le cycle, le groupe en ligne du lundi est accessible sans frais supplémentaires.</li>
+<li><strong>Cycle de méditation, 8 sessions :</strong> 180 € en groupe (1 € au tarif solidaire), 250 € en individuel, par personne, y compris si tu viens avec un proche. Le premier rendez-vous de 30 minutes est gratuit et sans engagement. Après le cycle, le groupe en ligne du lundi est accessible sans frais supplémentaires.</li>
 </ul>
 <h2>Inscription et paiement</h2>
 <p>Le paiement se fait par virement bancaire. Les coordonnées bancaires et la communication à indiquer te sont envoyées dans l’e-mail de confirmation, jamais sur le site.</p>
 <ul>
-<li><strong>Cours collectifs et séances privées :</strong> selon les modalités indiquées dans l’application de réservation ou lors de la réservation. L’abonnement se paie d’avance.</li>
+<li><strong>Cours collectifs et séances individuelles :</strong> selon les modalités indiquées dans l’application de réservation ou lors de la réservation. L’abonnement se paie d’avance.</li>
 <li><strong>Ateliers :</strong> 25 € à l’inscription. Ta place est confirmée à réception du paiement.</li>
 <li><strong>Cycle de méditation :</strong> ta demande se fait par e-mail ou WhatsApp. Je confirme par écrit les disponibilités et les modalités de paiement ; le contrat est conclu à cette confirmation. Tu paies la moitié à l’inscription (90 € en groupe, 125 € en individuel) et le solde au plus tard avant la 5<sup>e</sup> session. Ta place est réservée à réception de la première moitié ; sans paiement dans les 7 jours qui suivent la confirmation, elle est remise à disposition. Au tarif solidaire, rien de tout cela : voir « Cycle de méditation en groupe ».</li>
 </ul>
@@ -218,11 +220,11 @@
 <table>
 <thead><tr><th scope="col">Activité</th><th scope="col">Déplacer ou rattraper</th><th scope="col">Annuler</th></tr></thead>
 <tbody>
-<tr><th scope="row">Cours collectif</th><td>Avec l’abonnement : rattrapage dans le même mois, si tu annules au moins 24 h avant</td><td>Gratuit jusqu’à 24 h avant, puis la séance est due. Une séance d’abonnement n’est pas remboursée</td></tr>
-<tr><th scope="row">Séance privée</th><td>Sans frais jusqu’à 48 h avant</td><td rowspan="3">Jusqu’à 7 jours avant : remboursé à 100 %<br>Entre 7 jours et 48 h avant : 50 %<br>Moins de 48 h avant : pas de remboursement<br><small>Pour le cycle individuel, ces délais se comptent avant la première session et s’appliquent après les 14 jours de rétractation.</small></td></tr>
-<tr><th scope="row">Atelier</th><td>Report possible jusqu’à 48 h avant</td></tr>
-<tr><th scope="row">Cycle individuel</th><td>Un rendez-vous se déplace sans frais jusqu’à 48 h avant</td></tr>
-<tr><th scope="row">Cycle en groupe</th><td>Pas de report ; tu peux proposer un remplaçant</td><td>Plus de 14 jours avant la première session : remboursé à 100 %<br>Entre 14 et 7 jours avant : 45 € retenus<br>Moins de 7 jours avant : le cycle est dû<br>Tarif solidaire : aucune retenue</td></tr>
+<tr><th scope="row">Cours collectif</th><td data-l="Déplacer ou rattraper">Avec l’abonnement : rattrapage dans le même mois, si tu annules au moins 24 h avant</td><td data-l="Annuler">Gratuit jusqu’à 24 h avant, puis la séance est due. Une séance d’abonnement n’est pas remboursée</td></tr>
+<tr><th scope="row">Séance individuelle</th><td data-l="Déplacer ou rattraper">Sans frais jusqu’à 48 h avant</td><td data-l="Annuler">Jusqu’à 7 jours avant : remboursé à 100 %<br>Entre 7 jours et 48 h avant : 50 %<br>Moins de 48 h avant : pas de remboursement</td></tr>
+<tr><th scope="row">Atelier</th><td data-l="Déplacer ou rattraper">Report possible jusqu’à 48 h avant</td><td data-l="Annuler">Jusqu’à 7 jours avant : remboursé à 100 %<br>Entre 7 jours et 48 h avant : 50 %<br>Moins de 48 h avant : pas de remboursement</td></tr>
+<tr><th scope="row">Cycle individuel</th><td data-l="Déplacer ou rattraper">Un rendez-vous se déplace sans frais jusqu’à 48 h avant</td><td data-l="Annuler">Jusqu’à 7 jours avant : remboursé à 100 %<br>Entre 7 jours et 48 h avant : 50 %<br>Moins de 48 h avant : pas de remboursement<br><small>Ces délais se comptent avant la première session et s’appliquent après les 14 jours de rétractation.</small></td></tr>
+<tr><th scope="row">Cycle en groupe</th><td data-l="Déplacer ou rattraper">Pas de report ; tu peux proposer un remplaçant</td><td data-l="Annuler">Plus de 14 jours avant la première session : remboursé à 100 %<br>Entre 14 et 7 jours avant : 45 € retenus<br>Moins de 7 jours avant : le cycle est dû<br>Tarif solidaire : aucune retenue</td></tr>
 </tbody>
 </table>
 </div>
@@ -235,7 +237,7 @@
 <li><strong>Rattrapage avec l’abonnement.</strong> Si tu annules une séance au moins 24 h avant le cours, tu peux la rattraper à une autre date du même mois, sur un créneau où il reste une place. Elle n’est en revanche pas remboursée. Une séance annulée plus tard, ou manquée sans prévenir, ne se rattrape pas.</li>
 <li><strong>Carte 10 + 1.</strong> Valable 4 mois. Les séances non utilisées à l’échéance sont perdues.</li>
 </ul>
-<h2>Séances privées de yoga</h2>
+<h2>Séances individuelles de yoga</h2>
 <ul>
 <li><strong>Déplacer.</strong> Sans frais jusqu’à 48 h avant.</li>
 <li><strong>Annuler.</strong> La somme versée est remboursée en entier jusqu’à 7 jours avant, puis à 50 % entre 7 jours et 48 h avant. À moins de 48 h, la séance est due.</li>
@@ -269,7 +271,7 @@
 <ul>
 <li><strong>Il s’applique au cycle individuel de méditation.</strong> Tu as 14 jours à partir de l’e-mail de confirmation pour te rétracter, sans motif, en écrivant à <a href="mailto:ifsu@etik.com">ifsu@etik.com</a>. Tu es remboursé·e sous 14 jours. Si tu souhaites commencer avant la fin de ce délai, tu me le confirmes par écrit : en cas de rétractation, les sessions déjà données restent dues, à 31,25 € l’une (250 € ÷ 8). Ta demande d’inscription, à elle seule, ne vaut pas cette confirmation.</li>
 <li><strong>Il s’applique à la carte 10 + 1.</strong> Tu as 14 jours à partir de l’achat. Les séances déjà suivies sont déduites, à 13,64 € l’une (150 € ÷ 11).</li>
-<li><strong>Il ne s’applique pas aux activités réservées pour une date précise :</strong> cours collectifs, séances privées, ateliers et cycle de méditation en groupe. L’<a href="https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel">article VI.53, 12° du Code de droit économique</a> l’exclut pour les « services liés à des activités de loisirs si le contrat prévoit une date ou une période d’exécution spécifique ». Les délais d’annulation de cette page s’appliquent alors dès la réservation.</li>
+<li><strong>Il ne s’applique pas aux activités réservées pour une date précise :</strong> cours collectifs, séances individuelles, ateliers et cycle de méditation en groupe. L’<a href="https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel">article VI.53, 12° du Code de droit économique</a> l’exclut pour les « services liés à des activités de loisirs si le contrat prévoit une date ou une période d’exécution spécifique ». Les délais d’annulation de cette page s’appliquent alors dès la réservation.</li>
 </ul>
 <h2>Si c’est moi qui annule ou reporte</h2>
 <p>Je te propose une autre date. Si elle ne te convient pas, je te rembourse intégralement ce que tu as payé pour les séances non données. En cas d’empêchement de ma part (maladie, décès d’un proche, salle inaccessible), je peux aussi te proposer la séance en visio.</p>
@@ -311,13 +313,13 @@
     <h3>Yoga : horaires des cours</h3>
     <ul><li>Mardi : 18h30</li><li>Mercredi : 9h00 · 17h30 · 19h30</li><li>Six personnes au plus par cours</li></ul>
     <h3 style="margin-top:1.6rem">Méditation</h3>
-    <ul><li>Cycle en groupe : jeudi 18h30-20h30 ou samedi 10h-12h</li><li>Groupe en ligne : lundi soir, après le cycle, sans frais supplémentaires</li></ul>
+    <ul><li>Cycle en groupe : jeudi 18h30-20h30 ou samedi <span style="white-space:nowrap">10h-12h</span></li><li>Groupe en ligne : lundi soir, après le cycle, sans frais supplémentaires</li></ul>
     <h3 style="margin-top:1.6rem">Suivre</h3>
     <ul><li><a href="https://facebook.com/IFSU.Yoga.Meditation.Ath" rel="noopener">Facebook</a></li><li><a href="https://mastodon.social/@IFSUYogameditation" rel="noopener">Mastodon</a></li></ul>
    </div>
   </div>
   <div class="fbottom">
-   <span>© 2026 IFSU studio · Marjorie Mathieu. Site créé par Marjorie Mathieu, toute reproduction du code est interdite.</span>
+   <span>© 2027 IFSU studio · Marjorie Mathieu. Site créé par Marjorie Mathieu, toute reproduction du code est interdite.</span>
    <nav aria-label="Informations légales"><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Confidentialité et cookies</a><a href="conditions.html">Conditions</a></nav>
   </div>
  </div>

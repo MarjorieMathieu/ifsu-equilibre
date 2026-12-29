@@ -187,6 +187,8 @@
 .legal table{width:100%;min-width:560px;border-collapse:collapse;font-size:.95rem;line-height:1.45}
 .legal th,.legal td{text-align:left;vertical-align:top;padding:.7rem .8rem;border-bottom:1px solid color-mix(in srgb,currentColor 22%,transparent)}
 .legal small{font-size:.86em}
+@media(max-width:700px){.tabw{overflow:visible}.legal table{min-width:0}.legal table,.legal tbody,.legal tr,.legal tbody th,.legal td{display:block}.legal thead{display:none}
+.legal tr{border:1px solid color-mix(in srgb,currentColor 22%,transparent);border-radius:14px;padding:1rem 1.1rem;margin:0 0 1rem}.legal tbody th,.legal td{border:0;padding:0}.legal tbody th{font-size:1.05rem}.legal td{margin-top:.7rem}.legal td::before{content:attr(data-l);display:block;font-weight:700;color:var(--ink)}}
 </style>
 <section class="phero">
  <div class="wrap">
@@ -201,14 +203,14 @@
 <p>Prices are those displayed on the site when you book, in euros, taxes included.</p>
 <ul>
 <li><strong>Group yoga classes:</strong> €15 per class; monthly pass €48 (four-week month) or €60 (five-week month); 10 + 1 card at €150, that is ten classes and an eleventh one free.</li>
-<li><strong>Private yoga session:</strong> €45 (90 minutes).</li>
+<li><strong>Individual yoga session:</strong> €45 (90 minutes).</li>
 <li><strong>Workshops:</strong> €25 per workshop (3 hours, or 90 minutes for the meditation workshop-talk).</li>
-<li><strong>Meditation cycle, 8 sessions:</strong> €180 in a group (€1 at the solidarity rate), €250 one to one. The first 30-minute meeting is free and without commitment. After the cycle, the Monday online group is open to you at no extra cost.</li>
+<li><strong>Meditation cycle, 8 sessions:</strong> €180 in a group (€1 at the solidarity rate), €250 one to one, per person, including if you come with someone. The first 30-minute meeting is free and without commitment. After the cycle, the Monday online group is open to you at no extra cost.</li>
 </ul>
 <h2>Registration and payment</h2>
 <p>Payment is by bank transfer. The bank details and the reference to use are sent to you in the confirmation email, never on the site.</p>
 <ul>
-<li><strong>Group classes and private sessions:</strong> as indicated in the booking app or when you book. The monthly pass is paid in advance.</li>
+<li><strong>Group classes and individual sessions:</strong> as indicated in the booking app or when you book. The monthly pass is paid in advance.</li>
 <li><strong>Workshops:</strong> €25 at registration. Your place is confirmed on receipt of payment.</li>
 <li><strong>Meditation cycle:</strong> you apply by email or WhatsApp. I confirm availability and payment terms in writing; the contract is concluded at that confirmation. You pay half at registration (€90 in a group, €125 one to one) and the balance no later than before the 5<sup>th</sup> session. Your place is reserved once the first half is received; without payment within 7 days of the confirmation, it is released. None of this applies to the solidarity rate: see “Meditation cycle in a group”.</li>
 </ul>
@@ -218,11 +220,11 @@
 <table>
 <thead><tr><th scope="col">Activity</th><th scope="col">Reschedule or make up</th><th scope="col">Cancel</th></tr></thead>
 <tbody>
-<tr><th scope="row">Group class</th><td>With the monthly pass: make-up class within the same month, if you cancel at least 24 hours before</td><td>Free up to 24 hours before, then the class is due. A class on the monthly pass is not refunded</td></tr>
-<tr><th scope="row">Private session</th><td>Free of charge up to 48 hours before</td><td rowspan="3">Up to 7 days before: 100% refunded<br>Between 7 days and 48 hours before: 50%<br>Less than 48 hours before: no refund<br><small>For the one-to-one cycle, these time limits are counted before the first session and apply after the 14-day withdrawal period.</small></td></tr>
-<tr><th scope="row">Workshop</th><td>Can be moved up to 48 hours before</td></tr>
-<tr><th scope="row">One-to-one cycle</th><td>An appointment can be moved free of charge up to 48 hours before</td></tr>
-<tr><th scope="row">Group cycle</th><td>No postponement; you may propose a replacement</td><td>More than 14 days before the first session: 100% refunded<br>Between 14 and 7 days before: €45 retained<br>Less than 7 days before: the cycle is due<br>Solidarity rate: nothing retained</td></tr>
+<tr><th scope="row">Group class</th><td data-l="Reschedule or make up">With the monthly pass: make-up class within the same month, if you cancel at least 24 hours before</td><td data-l="Cancel">Free up to 24 hours before, then the class is due. A class on the monthly pass is not refunded</td></tr>
+<tr><th scope="row">Individual session</th><td data-l="Reschedule or make up">Free of charge up to 48 hours before</td><td data-l="Cancel">Up to 7 days before: 100% refunded<br>Between 7 days and 48 hours before: 50%<br>Less than 48 hours before: no refund</td></tr>
+<tr><th scope="row">Workshop</th><td data-l="Reschedule or make up">Can be moved up to 48 hours before</td><td data-l="Cancel">Up to 7 days before: 100% refunded<br>Between 7 days and 48 hours before: 50%<br>Less than 48 hours before: no refund</td></tr>
+<tr><th scope="row">One-to-one cycle</th><td data-l="Reschedule or make up">An appointment can be moved free of charge up to 48 hours before</td><td data-l="Cancel">Up to 7 days before: 100% refunded<br>Between 7 days and 48 hours before: 50%<br>Less than 48 hours before: no refund<br><small>These time limits are counted before the first session and apply after the 14-day withdrawal period.</small></td></tr>
+<tr><th scope="row">Group cycle</th><td data-l="Reschedule or make up">No postponement; you may propose a replacement</td><td data-l="Cancel">More than 14 days before the first session: 100% refunded<br>Between 14 and 7 days before: €45 retained<br>Less than 7 days before: the cycle is due<br>Solidarity rate: nothing retained</td></tr>
 </tbody>
 </table>
 </div>
@@ -235,7 +237,7 @@
 <li><strong>Make-up classes with the monthly pass.</strong> If you cancel a class at least 24 hours before it starts, you can make it up on another date in the same month, in a slot where a place is available. It is not refunded, however. A class cancelled later, or missed without notice, cannot be made up.</li>
 <li><strong>10 + 1 card.</strong> Valid for 4 months. Classes not used by the expiry date are lost.</li>
 </ul>
-<h2>Private yoga sessions</h2>
+<h2>Individual yoga sessions</h2>
 <ul>
 <li><strong>Reschedule.</strong> Free of charge up to 48 hours before.</li>
 <li><strong>Cancel.</strong> The amount paid is refunded in full up to 7 days before, then at 50% between 7 days and 48 hours before. Less than 48 hours before, the session is due.</li>
@@ -269,7 +271,7 @@
 <ul>
 <li><strong>It applies to the one-to-one meditation cycle.</strong> You have 14 days from the confirmation email to withdraw, without giving a reason, by writing to <a href="mailto:ifsu@etik.com">ifsu@etik.com</a>. You are refunded within 14 days. If you wish to start before the end of this period, you confirm it to me in writing: if you then withdraw, the sessions already given remain due, at €31.25 each (€250 ÷ 8). Your registration request alone does not count as this confirmation.</li>
 <li><strong>It applies to the 10 + 1 card.</strong> You have 14 days from the date of purchase. Classes already attended are deducted, at €13.64 each (€150 ÷ 11).</li>
-<li><strong>It does not apply to activities booked for a specific date:</strong> group classes, private sessions, workshops and the group meditation cycle. <a href="https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel">Article VI.53, 12° of the Belgian Code of Economic Law</a> excludes it for “services related to leisure activities if the contract provides for a specific date or period of performance” (our translation). The cancellation time limits on this page then apply from the moment you book.</li>
+<li><strong>It does not apply to activities booked for a specific date:</strong> group classes, individual sessions, workshops and the group meditation cycle. <a href="https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel">Article VI.53, 12° of the Belgian Code of Economic Law</a> excludes it for “services related to leisure activities if the contract provides for a specific date or period of performance” (our translation). The cancellation time limits on this page then apply from the moment you book.</li>
 </ul>
 <h2>If I am the one who cancels or postpones</h2>
 <p>I offer you another date. If it does not suit you, I refund in full what you paid for the sessions not given. If I am prevented from teaching (illness, death of a close relative, room not accessible), I may also offer you the session by video.</p>
@@ -317,7 +319,7 @@
    </div>
   </div>
   <div class="fbottom">
-   <span>© 2026 IFSU studio · Marjorie Mathieu. Site created by Marjorie Mathieu, any reproduction of the code is prohibited.</span>
+   <span>© 2027 IFSU studio · Marjorie Mathieu. Site created by Marjorie Mathieu, any reproduction of the code is prohibited.</span>
    <nav aria-label="Legal information"><a href="mentions-legales.html">Legal notice</a><a href="confidentialite.html">Privacy and cookies</a><a href="conditions.html">Terms</a></nav>
   </div>
  </div>

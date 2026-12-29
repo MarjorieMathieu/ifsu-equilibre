@@ -174,3 +174,5 @@ details ul{padding-left:1.2rem;display:grid;gap:.4rem}
 .choix.open>.btn,.choix:focus-within>.btn{opacity:0;visibility:hidden}
 .choix.open>.choix-trois,.choix:focus-within>.choix-trois{opacity:1;visibility:visible;transform:none}
 @media(hover:hover){.choix:hover>.btn{opacity:0;visibility:hidden}.choix:hover>.choix-trois{opacity:1;visibility:visible;transform:none}}
+section :is(p,li,small,span)>a:not([class]){color:inherit;text-decoration-color:var(--accent-deep);text-underline-offset:.18em}
+@media(max-width:700px){.deco[style*="border:"],.deco[style*="width:18px"]{display:none}}
