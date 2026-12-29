@@ -1,871 +1,376 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
-<meta charset="utf-8"/><meta content="width=device-width,initial-scale=1.0" name="viewport"/>
-<title>Workshops &amp;amp; Events — IFSU studio · Ath</title>
-<link href="https://ifsu-studio.be/en/ateliers.html" rel="canonical"/><meta content="Yoga, chanting and meditation workshops at the IFSU Studio in Ath: dates, durations, prices and booking. Marjorie Mathieu, IFSU studio." name="description"/>
-<link href="/assets/fonts/fonts.css" rel="stylesheet"/>
-<style>
-/* ============================================================
-   IFSU studio — Feuille de style partagée
-   Palette : ardoise / lin / terracotta / gold / anthracite
-   Typo : Cormorant Garamond (titres) + DM Sans (corps)
-   ============================================================ */
-
-
-
-:root {
-  --ardoise:      #4A6274;
-  --ardoise-dark: #2C3F52;
-  --lin:          #F7F3EE;
-  --lin-deep:     #EDE8E0;
-  --terracotta:   #C4714A;
-  --gold:         #C9A84C;
-  --anthracite:   #2C2C2C;
-  --gris-bleuté:  #7A9AB0;
-  --blanc:        #FFFFFF;
-
-  --font-titre: 'Cormorant Garamond', Georgia, serif;
-  --font-corps: 'DM Sans', system-ui, sans-serif;
-
-  --max-w: 860px;
-  --max-w-large: 1100px;
-  --nav-h: 68px;
-}
-
-/* Reset */
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; }
-body {
-  font-family: var(--font-corps);
-  font-weight: 300;
-  color: var(--anthracite);
-  background: var(--lin);
-  font-size: 17px;
-  line-height: 1.7;
-}
-img { display: block; max-width: 100%; }
-a { color: inherit; }
-
-/* ============================================================
-   NAVIGATION
-   ============================================================ */
-
-.nav {
-  position: fixed;
-  top: 0; left: 0; right: 0;
-  height: var(--nav-h);
-  background: var(--ardoise-dark);
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 0 2rem;
-  z-index: 100;
-}
-
-.nav-logo {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  text-decoration: none;
-}
-
-.nav-logo-text {
-  font-family: var(--font-titre);
-  font-size: 1.2rem;
-  font-weight: 400;
-  color: var(--lin);
-  letter-spacing: 0.04em;
-  line-height: 1.2;
-}
-
-.nav-logo-text span {
-  display: block;
-  font-size: 0.7rem;
-  font-family: var(--font-corps);
-  font-weight: 300;
-  color: var(--gris-bleuté);
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-}
-
-.nav-links {
-  display: flex;
-  gap: 2rem;
-  list-style: none;
-}
-
-.nav-links a {
-  font-family: var(--font-corps);
-  font-size: 0.82rem;
-  font-weight: 400;
-  color: var(--lin);
-  text-decoration: none;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  padding-bottom: 2px;
-  border-bottom: 1px solid transparent;
-  transition: border-color 0.2s, color 0.2s;
-}
-
-.nav-links a:hover,
-.nav-links a.active {
-  color: var(--gold);
-  border-bottom-color: var(--gold);
-}
-
-/* Burger */
-.nav-burger {
-  display: none;
-  flex-direction: column;
-  gap: 5px;
-  cursor: pointer;
-  background: none;
-  border: none;
-  padding: 4px;
-}
-.nav-burger span {
-  display: block;
-  width: 24px;
-  height: 1.5px;
-  background: var(--lin);
-  transition: transform 0.3s, opacity 0.3s;
-}
-.nav-burger.open span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
-.nav-burger.open span:nth-child(2) { opacity: 0; }
-.nav-burger.open span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
-
-/* Mobile nav */
-@media (max-width: 700px) {
-  .nav-burger { display: flex; }
-  .nav-links {
-    display: none;
-    position: absolute;
-    top: var(--nav-h);
-    left: 0; right: 0;
-    background: var(--ardoise-dark);
-    flex-direction: column;
-    gap: 0;
-    padding: 0.5rem 0 1rem;
-  }
-  .nav-links.open { display: flex; }
-  .nav-links li { padding: 0; }
-  .nav-links a {
-    display: block;
-    padding: 0.75rem 2rem;
-    border-bottom: none;
-    font-size: 0.9rem;
-  }
-}
-
-/* ============================================================
-   LAYOUT GÉNÉRAL
-   ============================================================ */
-
-.page-body {
-  padding-top: var(--nav-h);
-}
-
-.section {
-  padding: 5rem 2rem;
-}
-
-.section-inner {
-  max-width: var(--max-w);
-  margin: 0 auto;
-}
-
-.section-inner-large {
-  max-width: var(--max-w-large);
-  margin: 0 auto;
-}
-
-.section-label {
-  font-family: var(--font-corps);
-  font-size: 0.72rem;
-  font-weight: 500;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--terracotta);
-  margin-bottom: 1rem;
-}
-
-.section-title {
-  font-family: var(--font-titre);
-  font-size: clamp(2rem, 5vw, 3rem);
-  font-weight: 300;
-  line-height: 1.15;
-  color: var(--ardoise-dark);
-  margin-bottom: 1.5rem;
-}
-
-.section-subtitle {
-  font-family: var(--font-titre);
-  font-size: 1.35rem;
-  font-weight: 400;
-  font-style: italic;
-  color: var(--ardoise);
-  margin-bottom: 2rem;
-  line-height: 1.4;
-}
-
-.section-text {
-  font-size: 1rem;
-  line-height: 1.8;
-  color: #444;
-  margin-bottom: 1.2rem;
-}
-
-/* Séparateur */
-.divider {
-  width: 48px;
-  height: 1px;
-  background: var(--gold);
-  margin: 2.5rem 0;
-}
-
-/* ============================================================
-   HERO
-   ============================================================ */
-
-.hero {
-  background: var(--ardoise-dark);
-  padding: 7rem 2rem 6rem;
-  text-align: center;
-  position: relative;
-  overflow: hidden;
-}
-
-.hero::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(ellipse at 60% 40%, rgba(201,168,76,0.08) 0%, transparent 70%);
-  pointer-events: none;
-}
-
-.hero-emblem {
-  margin: 0 auto 2rem;
-  opacity: 0.9;
-}
-
-.hero-title {
-  font-family: var(--font-titre);
-  font-size: clamp(2.4rem, 6vw, 4rem);
-  font-weight: 300;
-  color: var(--lin);
-  letter-spacing: 0.02em;
-  line-height: 1.1;
-  margin-bottom: 1rem;
-}
-
-.hero-sub {
-  font-family: var(--font-titre);
-  font-size: clamp(1.1rem, 2.5vw, 1.5rem);
-  font-style: italic;
-  color: var(--gris-bleuté);
-  margin-bottom: 2.5rem;
-  font-weight: 300;
-}
-
-.hero-tagline {
-  font-family: var(--font-corps);
-  font-size: 0.85rem;
-  font-weight: 300;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--gold);
-}
-
-/* ============================================================
-   BOUTONS & CTA
-   ============================================================ */
-
-.btn {
-  display: inline-block;
-  font-family: var(--font-corps);
-  font-size: 0.8rem;
-  font-weight: 500;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  text-decoration: none;
-  padding: 0.75rem 1.75rem;
-  border: 1px solid currentColor;
-  transition: background 0.2s, color 0.2s;
-  cursor: pointer;
-}
-
-.btn-terracotta {
-  color: var(--terracotta);
-  border-color: var(--terracotta);
-}
-.btn-terracotta:hover {
-  background: var(--terracotta);
-  color: var(--lin);
-}
-
-.btn-gold {
-  color: var(--gold);
-  border-color: var(--gold);
-}
-.btn-gold:hover {
-  background: var(--gold);
-  color: var(--ardoise-dark);
-}
-
-.btn-ardoise {
-  color: var(--ardoise);
-  border-color: var(--ardoise);
-}
-.btn-ardoise:hover {
-  background: var(--ardoise);
-  color: var(--lin);
-}
-
-.btn-light {
-  color: var(--lin);
-  border-color: rgba(247,243,238,0.4);
-}
-.btn-light:hover {
-  background: rgba(247,243,238,0.1);
-}
-
-/* ============================================================
-   SECTIONS ALTERNÉES (fond clair / fond crème profond)
-   ============================================================ */
-
-.section-alt {
-  background: var(--lin-deep);
-}
-
-.section-dark {
-  background: var(--ardoise-dark);
-  color: var(--lin);
-}
-
-.section-dark .section-title { color: var(--lin); }
-.section-dark .section-text { color: rgba(247,243,238,0.8); }
-.section-dark .section-label { color: var(--gold); }
-
-/* ============================================================
-   GRILLE CARTES
-   ============================================================ */
-
-.cards-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 2rem;
-  margin-top: 3rem;
-}
-
-.card {
-  background: var(--blanc);
-  padding: 2rem;
-  border-top: 2px solid var(--gold);
-}
-
-.card-title {
-  font-family: var(--font-titre);
-  font-size: 1.4rem;
-  font-weight: 400;
-  color: var(--ardoise-dark);
-  margin-bottom: 0.75rem;
-}
-
-.card-text {
-  font-size: 0.9rem;
-  color: #555;
-  line-height: 1.7;
-  margin-bottom: 1.25rem;
-}
-
-/* ============================================================
-   TABLEAU HORAIRES
-   ============================================================ */
-
-.horaires-table {
-  width: 100%;
-  border-collapse: collapse;
-  margin-top: 2rem;
-  font-size: 0.9rem;
-}
-
-.horaires-table th {
-  font-family: var(--font-corps);
-  font-size: 0.72rem;
-  font-weight: 500;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--ardoise);
-  padding: 0.75rem 1rem;
-  border-bottom: 1px solid var(--lin-deep);
-  text-align: left;
-}
-
-.horaires-table td {
-  padding: 1rem 1rem;
-  border-bottom: 1px solid var(--lin-deep);
-  vertical-align: top;
-  color: #444;
-}
-
-.horaires-table tr:last-child td { border-bottom: none; }
-
-.horaires-table .jour {
-  font-weight: 500;
-  color: var(--ardoise-dark);
-  white-space: nowrap;
-}
-
-.horaires-table .tarif {
-  color: var(--terracotta);
-  font-weight: 400;
-}
-
-.horaires-table a {
-  color: var(--ardoise);
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
-@media (max-width: 600px) {
-  .horaires-table thead { display: none; }
-  .horaires-table tr { display: block; padding: 1rem 0; border-bottom: 1px solid var(--lin-deep); }
-  .horaires-table td { display: block; padding: 0.2rem 0; border: none; }
-  .horaires-table td::before {
-    content: attr(data-label) " ";
-    font-weight: 500;
-    color: var(--ardoise);
-    font-size: 0.78rem;
-    letter-spacing: 0.08em;
-  }
-}
-
-/* ============================================================
-   PHOTOS
-   ============================================================ */
-
-.photo-reduced {
-  width: 100%;
-  max-height: 320px;
-  object-fit: cover;
-  display: block;
-}
-
-.photo-reduced-sm {
-  width: 100%;
-  max-height: 280px;
-  object-fit: cover;
-  display: block;
-}
-
-.photo-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1rem;
-  margin-top: 2.5rem;
-}
-
-@media (max-width: 500px) {
-  .photo-grid { grid-template-columns: 1fr; }
-}
-
-/* ============================================================
-   BLOC CITATION
-   ============================================================ */
-
-.citation {
-  border-left: 2px solid var(--gold);
-  padding: 0.5rem 0 0.5rem 1.75rem;
-  margin: 2.5rem 0;
-}
-
-.citation-text {
-  font-family: var(--font-titre);
-  font-size: 1.4rem;
-  font-style: italic;
-  font-weight: 300;
-  line-height: 1.5;
-  color: var(--ardoise);
-}
-
-.citation-source {
-  font-size: 0.8rem;
-  color: var(--gris-bleuté);
-  margin-top: 0.5rem;
-  letter-spacing: 0.08em;
-}
-
-/* ============================================================
-   BLOC INFO (tarifs, logistique)
-   ============================================================ */
-
-.info-bloc {
-  background: var(--blanc);
-  border-top: 2px solid var(--terracotta);
-  padding: 1.75rem 2rem;
-  margin-top: 2rem;
-}
-
-.info-bloc-title {
-  font-family: var(--font-corps);
-  font-size: 0.72rem;
-  font-weight: 500;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
-  color: var(--terracotta);
-  margin-bottom: 1rem;
-}
-
-.info-ligne {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  padding: 0.5rem 0;
-  border-bottom: 1px solid var(--lin-deep);
-  font-size: 0.9rem;
-  gap: 1rem;
-}
-
-.info-ligne:last-child { border-bottom: none; }
-
-.info-ligne-label { color: #555; }
-.info-ligne-valeur { font-weight: 500; color: var(--ardoise-dark); text-align: right; }
-
-/* ============================================================
-   SECTION QUI SUIS-JE
-   ============================================================ */
-
-.qui-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 4rem;
-  align-items: start;
-}
-
-@media (max-width: 680px) {
-  .qui-grid { grid-template-columns: 1fr; gap: 2rem; }
-}
-
-.formation-list {
-  list-style: none;
-  margin-top: 1rem;
-}
-
-.formation-list li {
-  font-size: 0.9rem;
-  color: #555;
-  padding: 0.55rem 0;
-  border-bottom: 1px solid var(--lin-deep);
-  padding-left: 1rem;
-  position: relative;
-  line-height: 1.5;
-}
-
-.formation-list li::before {
-  content: '—';
-  position: absolute;
-  left: 0;
-  color: var(--gold);
-}
-
-/* ============================================================
-   FOOTER
-   ============================================================ */
-
-.footer {
-  background: var(--ardoise-dark);
-  padding: 4rem 2rem 2.5rem;
-  text-align: center;
-}
-
-.footer-emblem {
-  margin: 0 auto 1.5rem;
-  opacity: 0.85;
-}
-
-.footer-name {
-  font-family: var(--font-titre);
-  font-size: 1.4rem;
-  font-weight: 300;
-  color: var(--lin);
-  margin-bottom: 0.25rem;
-}
-
-.footer-tagline {
-  font-family: var(--font-corps);
-  font-size: 0.75rem;
-  font-weight: 300;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--gris-bleuté);
-  margin-bottom: 2rem;
-}
-
-.footer-contact {
-  font-size: 0.9rem;
-  color: rgba(247,243,238,0.75);
-  line-height: 2;
-  margin-bottom: 2rem;
-}
-
-.footer-contact a {
-  color: var(--lin);
-  text-decoration: none;
-}
-
-.footer-contact a:hover { color: var(--gold); }
-
-.footer-social {
-  display: flex;
-  justify-content: center;
-  gap: 1.5rem;
-  margin-bottom: 2.5rem;
-}
-
-.footer-social a {
-  font-family: var(--font-corps);
-  font-size: 0.75rem;
-  font-weight: 400;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--gris-bleuté);
-  text-decoration: none;
-  transition: color 0.2s;
-}
-
-.footer-social a:hover { color: var(--gold); }
-
-.footer-divider {
-  width: 32px;
-  height: 1px;
-  background: rgba(201,168,76,0.3);
-  margin: 0 auto 1.5rem;
-}
-
-.footer-legal {
-  font-size: 0.75rem;
-  color: rgba(122,154,176,0.6);
-  letter-spacing: 0.06em;
-}
-
-/* ============================================================
-   UTILITAIRES
-   ============================================================ */
-
-.text-center { text-align: center; }
-.mt-1 { margin-top: 1rem; }
-.mt-2 { margin-top: 2rem; }
-.mt-3 { margin-top: 3rem; }
-.mb-0 { margin-bottom: 0; }
-
-.hero-page{background:var(--ardoise-dark);padding:6rem 2rem 4.5rem;position:relative;overflow:hidden;}
-.hero-page::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;}
-.hero-page-inner{max-width:var(--max-w);margin:0 auto;}
-.hero-page-label{font-family:var(--font-corps);font-size:.7rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase;margin-bottom:1rem;}
-.hero-page-title{font-family:var(--font-titre);font-size:clamp(2.4rem,6vw,3.8rem);font-weight:300;color:var(--lin);line-height:1.1;margin-bottom:1.25rem;}
-.hero-page-sub{font-family:var(--font-titre);font-size:1.15rem;font-style:italic;color:var(--gris-bleuté);font-weight:300;}
-.hero-page::after{background:linear-gradient(to right,var(--terracotta),var(--gold),transparent);}
-.hero-page-label{color:var(--terracotta);}
-.atelier-layout{display:grid;grid-template-columns:2fr 1fr;gap:3.5rem;align-items:start;}
-@media(max-width:680px){.atelier-layout{grid-template-columns:1fr;gap:2rem;}}
-.timeline{margin-top:2rem;position:relative;padding-left:1.5rem;border-left:1px solid var(--lin-deep);}
-.tl-item{margin-bottom:2rem;position:relative;}
-.tl-item::before{content:'';position:absolute;left:-1.5rem;top:.4rem;width:8px;height:8px;background:var(--gold);border-radius:50%;transform:translateX(-4px);}
-.tl-temps{font-family:var(--font-corps);font-size:.72rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--terracotta);margin-bottom:.3rem;}
-.tl-titre{font-family:var(--font-titre);font-size:1.15rem;font-weight:400;color:var(--ardoise-dark);margin-bottom:.3rem;}
-.tl-text{font-size:.88rem;color:#555;line-height:1.7;}
-.prochain-badge{background:var(--terracotta);color:var(--lin);display:inline-block;font-family:var(--font-corps);font-size:.7rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;padding:.3rem .75rem;margin-bottom:1rem;}
-.photo-cours{width:100%;height:260px;object-fit:cover;object-position:center 30%;display:block;}
-/* ============================================================
-   PAGE ATELIERS — grille de cartes
-   ============================================================ */
-.carnet-grid {
-  display: grid;
-  grid-template-columns: repeat(2,1fr);
-  gap: 2.5rem;
-  max-width: var(--max-w-large);
-  margin: 0 auto;
-}
-@media(max-width:680px){ .carnet-grid { grid-template-columns: 1fr; } }
-.carnet-card {
-  padding: 2.25rem;
-  background: var(--blanc);
-  border: 1px solid var(--lin-deep);
-  display: flex;
-  flex-direction: column;
-  gap: .9rem;
-}
-.carnet-tag {
-  display: inline-block;
-  width: fit-content;
-  font-family: var(--font-corps);
-  font-size: .68rem;
-  font-weight: 500;
-  letter-spacing: .14em;
-  text-transform: uppercase;
-  padding: .3rem .7rem;
-  border: 1px solid currentColor;
-}
-.carnet-tag.atelier { color: var(--terracotta); }
-.carnet-card-title {
-  font-family: var(--font-titre);
-  font-size: 1.5rem;
-  font-weight: 400;
-  color: var(--ardoise-dark);
-  line-height: 1.25;
-}
-.carnet-card-text {
-  font-size: .92rem;
-  color: #555;
-  line-height: 1.75;
-  flex: 1;
-}
-.carnet-card-meta {
-  font-family: var(--font-corps);
-  font-size: .72rem;
-  color: #888;
-  letter-spacing: .04em;
-}
-.carnet-card-link {
-  font-family: var(--font-corps);
-  font-size: .75rem;
-  font-weight: 500;
-  letter-spacing: .1em;
-  text-transform: uppercase;
-  color: var(--ardoise);
-  text-decoration: none;
-  display: inline-flex;
-  align-items: center;
-  gap: .5rem;
-}
-.carnet-card-link::after { content: '→'; }
-.carnet-card-link:hover { color: var(--terracotta); }
-</style>
-<link href="/favicon.ico" rel="icon" sizes="48x48"/>
-<link href="/assets/media/favicon-192.png" rel="icon" sizes="192x192" type="image/png"/>
-<link href="/assets/media/apple-touch-icon.png" rel="apple-touch-icon"/>
-<meta content="website" property="og:type"/>
-<meta content="en_GB" property="og:locale"/>
-<meta content="IFSU studio" property="og:site_name"/>
-<meta content="Workshops &amp;amp; Events — IFSU studio · Ath" property="og:title"/>
-<meta content="Yoga, chanting and meditation workshops at the IFSU Studio in Ath: dates, durations, prices and booking. Marjorie Mathieu, IFSU studio." property="og:description"/>
-<meta content="https://ifsu-studio.be/en/ateliers.html" property="og:url"/>
-<meta content="https://ifsu-studio.be/assets/media/og-image.jpg" property="og:image"/>
-<meta content="1200" property="og:image:width"/>
-<meta content="630" property="og:image:height"/>
-<meta content="summary_large_image" name="twitter:card"/>
-<style id="fix-info">.info-bloc{min-width:0;box-sizing:border-box}.info-ligne{flex-wrap:wrap}.info-ligne-valeur{text-align:right}</style>
-<style id="lang-flag-css">
-.lang-flag{display:flex;align-items:center;gap:.5rem;margin-left:1.4rem;padding:.3rem .6rem;border:1px solid rgba(255,255,255,.45);border-radius:6px;color:#fff;text-decoration:none;font:600 .72rem/1 'DM Sans',system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;flex:none;opacity:1;transition:background .2s,border-color .2s}
-.lang-flag:hover{background:rgba(255,255,255,.14);border-color:#C9A84C}
-@media(max-width:1100px){.lang-flag span{display:none}.lang-flag{padding:.3rem;margin-left:.8rem}[class*="nav-links"]{gap:1.1rem!important}}
-@media(max-width:900px){.lang-flag{order:2;margin-left:auto;margin-right:.6rem}[class*="burger"]{order:3}}
-@media(min-width:701px) and (max-width:900px){.nav-reserve ~ .lang-flag{margin-left:0}.site-nav:has(.nav-reserve) .site-nav-links{gap:.55rem!important}.site-nav:has(.nav-reserve) .site-nav-links a{font-size:.6rem!important;letter-spacing:.06em!important}.site-nav:has(.nav-reserve) .site-nav-logo{min-width:0}}
-@media(max-width:520px){.nav-reserve{margin-right:.5rem!important;padding:.5rem .65rem!important;letter-spacing:.06em!important}}
-</style>
-<link rel="stylesheet" href="/assets/site-accessibility.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yoga, chanting and meditation workshops in Ath · IFSU studio</title>
+<meta name="description" content="Yoga and chanting workshops and a meditation workshop-talk at IFSU studio in Ath: formats and prices. Marjorie Mathieu, IFSU studio.">
+<link rel="icon" type="image/png" href="../logo-128.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Literata:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../site.css">
+<style>.skip{position:absolute;left:-999px;top:0;z-index:100;background:var(--ink);color:#fff;padding:.7rem 1rem;border-radius:0 0 12px 0}.skip:focus{left:0}</style>
+<style>@media(max-width:520px){#dates .cta{flex-direction:column;width:100%;max-width:280px;margin-inline:auto}#dates .cta .btn{justify-content:center}}</style>
+<!-- referencement -->
+<link rel="canonical" href="https://ifsu-studio.be/en/ateliers.html">
 <link rel="alternate" hreflang="fr" href="https://ifsu-studio.be/ateliers.html">
-<link rel="alternate" hreflang="x-default" href="https://ifsu-studio.be/ateliers.html">
 <link rel="alternate" hreflang="en" href="https://ifsu-studio.be/en/ateliers.html">
+<link rel="alternate" hreflang="x-default" href="https://ifsu-studio.be/ateliers.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="IFSU studio">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Yoga, chanting and meditation workshops in Ath · IFSU studio">
+<meta property="og:description" content="Yoga and chanting workshops and a meditation workshop-talk at IFSU studio in Ath: formats and prices. Marjorie Mathieu, IFSU studio.">
+<meta property="og:url" content="https://ifsu-studio.be/en/ateliers.html">
+<meta property="og:image" content="https://ifsu-studio.be/partage-yoga.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "LocalBusiness",
+   "@id": "https://ifsu-studio.be/#entreprise",
+   "name": "IFSU studio",
+   "description": "Viniyoga classes in groups of six, individual sessions and the secular IFSU meditation cycle in Ath (Hainaut, Belgium), with Marjorie Mathieu.",
+   "url": "https://ifsu-studio.be/",
+   "telephone": "+32477091803",
+   "email": "ifsu@etik.com",
+   "image": "https://ifsu-studio.be/studio-groupe.webp",
+   "logo": "https://ifsu-studio.be/logo-640.png",
+   "priceRange": "15 € - 250 €",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rue des Hauts-Degrés 20",
+    "postalCode": "7800",
+    "addressLocality": "Ath",
+    "addressRegion": "Hainaut",
+    "addressCountry": "BE"
+   },
+   "hasMap": "https://www.google.com/maps/search/?api=1&query=Rue+des+Hauts-Degr%C3%A9s+20+7800+Ath",
+   "areaServed": [
+    "Ath",
+    "Hainaut",
+    "Wallonie"
+   ],
+   "founder": {
+    "@id": "https://ifsu-studio.be/#marjorie"
+   },
+   "openingHoursSpecification": [
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": "https://schema.org/Tuesday",
+     "opens": "18:30",
+     "closes": "20:00"
+    },
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": "https://schema.org/Wednesday",
+     "opens": "09:00",
+     "closes": "10:30"
+    },
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": "https://schema.org/Wednesday",
+     "opens": "17:30",
+     "closes": "19:00"
+    },
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": "https://schema.org/Wednesday",
+     "opens": "19:30",
+     "closes": "21:00"
+    }
+   ],
+   "sameAs": [
+    "https://facebook.com/IFSU.Yoga.Meditation.Ath",
+    "https://mastodon.social/@IFSUYogameditation"
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://ifsu-studio.be/#marjorie",
+   "name": "Marjorie Mathieu",
+   "jobTitle": "Viniyoga and IFSU meditation teacher",
+   "image": "https://ifsu-studio.be/marjorie.webp",
+   "worksFor": {
+    "@id": "https://ifsu-studio.be/#entreprise"
+   },
+   "knowsAbout": [
+    "Viniyoga",
+    "Yoga",
+    "Meditation",
+    "Krishnamacharya",
+    "T.K.V. Desikachar",
+    "Yoga Sūtra"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://ifsu-studio.be/#site",
+   "url": "https://ifsu-studio.be/",
+   "name": "IFSU studio",
+   "inLanguage": [
+    "fr",
+    "en"
+   ],
+   "publisher": {
+    "@id": "https://ifsu-studio.be/#entreprise"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://ifsu-studio.be/en/ateliers.html#page",
+   "url": "https://ifsu-studio.be/en/ateliers.html",
+   "name": "Yoga, chanting and meditation workshops in Ath · IFSU studio",
+   "description": "Yoga and chanting workshops and a meditation workshop-talk at IFSU studio in Ath: formats and prices. Marjorie Mathieu, IFSU studio.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://ifsu-studio.be/#site"
+   },
+   "publisher": {
+    "@id": "https://ifsu-studio.be/#entreprise"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://ifsu-studio.be/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "The workshops. Yoga, chanting, meditation.",
+     "item": "https://ifsu-studio.be/en/ateliers.html"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://ifsu-studio.be/en/ateliers.html#yoga-chanting",
+   "name": "Yoga and chanting workshop",
+   "description": "Three hours.",
+   "url": "https://ifsu-studio.be/en/ateliers.html",
+   "provider": {
+    "@id": "https://ifsu-studio.be/#entreprise"
+   },
+   "offers": {
+    "@type": "Offer",
+    "name": "Yoga and chanting workshop",
+    "price": "25",
+    "priceCurrency": "EUR",
+    "url": "https://ifsu-studio.be/en/ateliers.html"
+   }
+  },
+  {
+   "@type": "Service",
+   "@id": "https://ifsu-studio.be/en/ateliers.html#atelier-conference",
+   "name": "Workshop-talk: discover meditation",
+   "description": "90 minutes, with a cup of tea.",
+   "url": "https://ifsu-studio.be/en/ateliers.html",
+   "provider": {
+    "@id": "https://ifsu-studio.be/#entreprise"
+   },
+   "offers": {
+    "@type": "Offer",
+    "name": "Workshop-talk: discover meditation",
+    "price": "25",
+    "priceCurrency": "EUR",
+    "url": "https://ifsu-studio.be/en/ateliers.html"
+   }
+  }
+ ]
+}
+</script>
+<!-- /referencement -->
 </head>
-<body class="page-body">
-<nav class="nav">
-<a class="nav-logo" href="/en/">
-<svg height="36" viewbox="0 0 56 56" width="36" xmlns="http://www.w3.org/2000/svg">
-<circle cx="28" cy="28" fill="none" opacity="0.9" r="26" stroke="#C9A84C" stroke-width="0.8"></circle>
-<circle cx="28" cy="28" fill="none" opacity="0.8" r="21" stroke="#C9A84C" stroke-width="0.8"></circle>
-<circle cx="28" cy="28" fill="none" opacity="0.7" r="16" stroke="#C9A84C" stroke-width="0.8"></circle>
-<circle cx="28" cy="28" fill="none" opacity="0.6" r="11" stroke="#C9A84C" stroke-width="0.8"></circle>
-<circle cx="28" cy="28" fill="none" opacity="0.5" r="6" stroke="#C9A84C" stroke-width="0.8"></circle>
-<circle cx="28" cy="2" fill="#C9A84C" opacity="0.75" r="2.2"></circle><circle cx="47.5" cy="9.5" fill="#C9A84C" opacity="0.75" r="2.2"></circle>
-<circle cx="54" cy="28" fill="#C9A84C" opacity="0.75" r="2.2"></circle><circle cx="47.5" cy="46.5" fill="#C9A84C" opacity="0.75" r="2.2"></circle>
-<circle cx="28" cy="54" fill="#C9A84C" opacity="0.75" r="2.2"></circle><circle cx="8.5" cy="46.5" fill="#C9A84C" opacity="0.75" r="2.2"></circle>
-<circle cx="2" cy="28" fill="#C9A84C" opacity="0.75" r="2.2"></circle><circle cx="8.5" cy="9.5" fill="#C9A84C" opacity="0.75" r="2.2"></circle>
-<defs><lineargradient id="fg" x1="0" x2="0" y1="1" y2="0"><stop offset="0%" stop-color="#C4714A"></stop><stop offset="100%" stop-color="#F0EAE0"></stop></lineargradient></defs>
-<ellipse cx="28" cy="26" fill="url(#fg)" opacity="0.9" rx="3" ry="5"></ellipse>
-</svg>
-<div class="nav-logo-text">IFSU studio<span>Yoga &amp; meditation</span></div>
-</a>
-<button aria-label="Menu" class="nav-burger" id="burger"><span></span><span></span><span></span></button>
-<ul class="nav-links" id="nav-links">
-<li><a href="/en/">Home</a></li>
-<li><a href="/en/yoga.html">Yoga</a></li>
-<li><a href="/en/meditation.html">Meditation</a></li>
-<li><a href="/en/carnets.html">Notebooks</a></li>
-<li><a class="active" href="/en/ateliers.html">Workshops</a></li>
-<li><a href="/en/retraite.html">Retreat</a></li></ul>
-  <a class="lang-flag" href="/ateliers.html" hreflang="fr" lang="fr" title="Version française" aria-label="Version française"><svg viewBox="0 0 60 40" width="30" height="20" aria-hidden="true" focusable="false" style="display:block;border-radius:3px"><rect width="20" height="40" fill="#0055A4"/><rect x="20" width="20" height="40" fill="#fff"/><rect x="40" width="20" height="40" fill="#EF4135"/></svg><span>FR</span></a>
-  
-  
-</nav>
-<header class="hero-page">
-<div class="hero-page-inner">
-<p class="hero-page-label">Workshops &amp; Events</p>
-<h1 class="hero-page-title">Workshops.<br/>Yoga, chanting, meditation.</h1>
-<p class="hero-page-sub">One-off formats to go further — with no long-term commitment</p>
-</div>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="bar"></div>
+<header id="top">
+ <div class="wrap nav">
+  <a class="brand" href="index.html" aria-label="IFSU studio, home">
+   <img src="../logo-128.png" width="46" height="46" alt="" style="border-radius:50%">
+   <span>IFSU studio<small>Marjorie Mathieu · Ath</small></span>
+  </a>
+  <nav class="links" id="menu" aria-label="Main navigation"><a href="index.html">Home</a><a href="yoga.html">Yoga</a><a href="meditation.html">Meditation</a><a href="ateliers.html" aria-current="page">Workshops</a><a href="carnets.html">Notebooks</a><a href="retraite.html">Retreat</a></nav>
+  <div class="navend">
+   <a class="lang" href="../ateliers.html" hreflang="fr" lang="fr" title="Version française">FR</a>
+   <a class="btn btn-primary" href="https://ifsu-equilibre.web.app/">Book</a>
+   <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+ </div>
 </header>
-<section style="padding:0;line-height:0;">
-<img alt="Group yoga class — IFSU studio Ath" class="photo-cours" src="/assets/media/ateliers-img-1.jpg"/>
+<main id="main">
+
+<style>
+#accueil{overflow:hidden}
+.hphoto{object-position:50% 50%}
+</style>
+<section id="accueil" class="hero1">
+ <div class="b1" data-s=".12"></div><div class="b2" data-s="-.08"></div>
+ <div class="wrap hero">
+  <div>
+   <p class="eyebrow rv">Workshops &amp; events · IFSU studio, Ath</p>
+   <h1 class="rv" data-d="1">The workshops. <mark>Yoga, chanting, meditation.</mark></h1>
+   <p class="lead rv" data-d="2">One-off formats to go further — without committing for the long term.</p>
+   <p class="lead rv" data-d="2" style="margin-top:1rem">We come, we share, we leave with a simple instruction to practise at home.</p>
+   <div class="cta rv" data-d="3" style="margin-top:1.8rem">
+    <a class="btn btn-primary" href="#dates">Hear about the next dates <span class="ar" aria-hidden="true">→</span></a>
+    <a class="btn btn-ghost" href="#formats">The formats</a>
+   </div>
+  </div>
+  <div class="sunwrap">
+   <div class="ring r3" aria-hidden="true"></div><div class="ring r1" aria-hidden="true"></div><div class="ring r2" aria-hidden="true"></div>
+   <img fetchpriority="high" class="hphoto" src="../yoga-flexion-assise.webp" alt="A woman in a forward bend, sitting on a mat" width="900" height="900">
+   <span class="dot d1" data-s=".25" aria-hidden="true"></span><span class="dot d2" data-s="-.18" aria-hidden="true"></span><span class="dot d3" data-s=".15" aria-hidden="true"></span>
+  </div>
+ </div>
 </section>
-<section class="section">
-<h2 class="section-title">Coming up: Meditation Discovery</h2>
-<p class="section-text">Three Thursday evenings or two Saturday afternoons in December 2026. Group of 3 to 5 people, €180. Registration closes on 2 December 2026, inclusive.</p>
-<a class="btn btn-terracotta" href="/en/atelier-decouverte.html">Explore both formats</a>
+
+<style>
+#formats{padding-block:clamp(3rem,7vw,5.5rem)}
+.fmts{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;margin-top:2rem}
+.fmt{background:#fff;border:1px solid var(--line);border-radius:26px;overflow:hidden;display:grid;align-content:start}
+.fmt img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
+.fb{padding:1.6rem 1.7rem 1.9rem;display:grid;gap:.9rem;align-content:start}
+.fb .tag{justify-self:start;padding:.4rem .8rem;border-radius:999px;background:var(--sun-soft);font:600 .78rem/1 var(--f-body);letter-spacing:.12em;text-transform:uppercase;color:var(--ink)}
+.fb h3{font-size:1.5rem}
+.fb .meta{font-weight:600;color:var(--ink)}
+@media(max-width:860px){.fmts{grid-template-columns:1fr}}
+</style>
+<section id="formats">
+ <div class="wrap">
+  <p class="eyebrow rv">The formats</p>
+  <h2 class="rv">Two workshops, two ways to come</h2>
+  <div class="fmts">
+   <article class="fmt rv"><img src="../yoga-posture-sol.webp" alt="Hands resting on a yoga mat during a floor posture" width="900" height="900" loading="lazy">
+    <div class="fb"><span class="tag">3-hour workshop</span><h3>Yoga and chanting</h3>
+     <p>Chanting means singing together the OM, words in Sanskrit or a simple phrase, on one long, slow breath. In the yoga tradition, this is called Nada Yoga, the yoga of sound.</p>
+     <p>We chant on the out-breath and let it lengthen. The sound resonates in the throat, the skull and the chest, and the mind has something to rest on: the sound, rather than the thoughts. The tradition calls this dharana, concentration. For those who find silence difficult, it is another way in.</p>
+     <p>No need to sing in tune: what counts is the breath and the resonance, not the performance.</p>
+     <p class="meta">3 hours · €25 · next date not set yet</p>
+     <div class="cta"><a class="btn btn-primary" href="#dates">Let me know <span class="ar" aria-hidden="true">→</span></a></div></div></article>
+   <article class="fmt rv" data-d="1"><img src="../studio-assis.webp" alt="People sitting on chairs in a circle, listening, in the studio room" width="1000" height="1000" loading="lazy">
+    <div class="fb"><span class="tag">Workshop-talk</span><h3>Discover meditation</h3>
+     <p>A time to understand what meditation is, what it is not, and how the IFSU meditation cycle works. You ask all your questions, with no commitment.</p>
+     <p>A secular method: no belief to adopt.</p>
+     <p class="meta">90 minutes, with a cup of tea · €25 · next date not set yet</p>
+     <div class="cta"><a class="btn btn-primary" href="#dates">Let me know <span class="ar" aria-hidden="true">→</span></a></div></div></article>
+  </div>
+ </div>
 </section>
-<section class="section" style="padding-top:0;">
-<h2 class="section-title">Past workshops</h2>
-<div class="carnet-grid">
-<article class="carnet-card">
-<span class="carnet-tag atelier">3h workshop</span>
-<h2 class="carnet-card-title">Solstice Workshop</h2>
-<p class="carnet-card-text">An archived summer-solstice workshop combining yoga, chanting and meditation. The detailed programme totals 2 hours 45 minutes, including a break.</p>
-<span class="carnet-card-meta">21 June 2026 · archived · €25 · max 12</span>
-<span class="carnet-card-link">Past workshop: registration closed</span>
-</article>
-</div>
+
+<style>
+#format{background:var(--rose-soft)}
+.fgrid2{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.badge{position:relative;width:min(100%,380px);aspect-ratio:1;margin-inline:auto;display:grid;place-items:center;text-align:center}
+.badge::before{content:"";position:absolute;inset:0;border-radius:50%;background:var(--sun);animation:breathe 9s ease-in-out infinite}
+.badge::after{content:"";position:absolute;inset:-5%;border-radius:50%;border:2px dashed rgba(68,58,102,.4);animation:spin 70s linear infinite}
+.badge div{position:relative;z-index:1;color:var(--ink)}
+.badge small{display:block;font:600 .8rem/1 var(--f-body);letter-spacing:.14em;text-transform:uppercase}
+.badge b{display:block;font:700 clamp(4rem,9vw,6rem)/1 var(--f-display);letter-spacing:-.03em;margin:.3rem 0}
+.badge span{font-weight:600}
+.infos{display:grid;gap:1rem;margin-top:1.8rem}
+.info{display:grid;grid-template-columns:auto 1fr;gap:.2rem 1.1rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:22px;padding:1.1rem 1.4rem;transition:transform .3s,box-shadow .3s}
+.info:hover{transform:translateX(8px);box-shadow:0 22px 34px -26px rgba(68,58,102,.55)}
+.info i{grid-row:1/3;width:2.6rem;height:2.6rem;border-radius:50%;background:var(--sun);display:grid;place-items:center;font:700 1.1rem var(--f-display);font-style:normal;color:var(--ink)}
+.info b{font:700 1.05rem/1.2 var(--f-display);color:var(--ink)}
+@media(max-width:860px){.fgrid2{grid-template-columns:1fr}.badge{width:min(70%,300px)}}
+</style>
+<section id="format">
+ <span class="deco" style="width:420px;height:420px;right:-140px;top:6%;background:radial-gradient(circle,rgba(249,213,15,.35),rgba(249,213,15,0) 68%)" data-p=".14"></span>
+ <div class="wrap fgrid2">
+  <div class="badge rv"><div><small>Price</small><b>€25</b><span>per workshop, 3 hours or 90 minutes</span></div></div>
+  <div>
+   <p class="eyebrow rv">Practical details</p>
+   <h2 class="rv">How it works</h2>
+   <div class="infos">
+    <div class="info rv"><i>1</i><b>Confirmation</b><span>on receipt of the €25 registration fee</span></div>
+    <div class="info rv" data-d="1"><i>2</i><b>Refund</b><span>in full up to 7 days before the date, 50% between 7 days and 48 hours before, no refund after that; up to 48 hours before, your place can also be moved to a later date</span></div>
+    <div class="info rv" data-d="2"><i>3</i><b>Payment</b><span>bank transfer, details sent at registration</span></div>
+   </div>
+  </div>
+ </div>
 </section>
-<section class="section section-alt">
-<div class="section-inner">
-<p class="section-label">Recurring format</p>
-<h2 class="section-title">3h workshops</h2>
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:2rem;">
-<div class="info-bloc">
-<p class="info-bloc-title">Single price</p>
-<div class="info-ligne"><span class="info-ligne-label">3h workshop</span><span class="info-ligne-valeur">€25</span></div>
-<div class="info-ligne"><span class="info-ligne-label">Confirmation</span><span class="info-ligne-valeur">On receipt of payment</span></div>
-<div class="info-ligne"><span class="info-ligne-label">Cancellation</span><span class="info-ligne-valeur">Free up to 48h before</span></div>
-</div>
-<div class="info-bloc">
-<p class="info-bloc-title">Payment</p>
-<div class="info-ligne"><span class="info-ligne-label">Method</span><span class="info-ligne-valeur">Bank transfer</span></div>
-<div class="info-ligne"><span class="info-ligne-label">Details</span><span class="info-ligne-valeur">Given at registration</span></div>
-</div>
-</div>
-</div>
+
+<style>
+.banner{position:relative;height:clamp(180px,26vw,320px);overflow:hidden}
+.banner img{position:absolute;left:0;top:-18%;width:100%;height:136%;object-fit:cover;transform:translateY(var(--py,0px))}
+.banner::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(244,237,227,.6),rgba(68,58,102,.18))}
+</style>
+<div class="banner" aria-hidden="false"><img loading="lazy" decoding="async" src="../relaxation.webp" alt="A woman lying down, eyes closed, in relaxation" data-p="-.12" width="1400" height="935" style="object-position:50% 38%"></div>
+
+<section id="calendrier">
+ <span class="deco" style="width:150px;height:150px;left:-50px;bottom:12%;border:3px solid rgba(241,83,95,.45)" data-p="-.1"></span>
+ <div class="wrap" id="dates" style="text-align:center">
+  <p class="eyebrow rv">Next dates</p>
+  <h2 class="rv" style="margin-bottom:1rem">No date set yet</h2>
+  <p class="rv" data-d="1" style="max-width:56ch;margin:0 auto 2rem;font-size:1.15rem">As soon as a workshop is scheduled, it is announced on this page. If one of them interests you, send me your email address, or write to me on Messenger (through the IFSU Facebook page) or on WhatsApp: I will let you know when a date is set.</p>
+  <div class="cta rv" data-d="2" style="justify-content:center">
+   <div class="choix"><button type="button" class="btn btn-primary" aria-expanded="false">Keep me posted</button><div class="choix-trois" role="group" aria-label="Choose how to contact me"><a href="https://wa.me/32477091803?text=Hello%20Marjorie%2C%20I%E2%80%99m%20interested%20in%20a%20workshop%3A%20could%20you%20let%20me%20know%20the%20next%20date%3F" rel="noopener">WhatsApp</a><a href="mailto:ifsu@etik.com?subject=Please%20tell%20me%20about%20the%20next%20workshops">Email</a><a href="https://m.me/IFSU.Yoga.Meditation.Ath" rel="noopener">Messenger</a></div></div>
+  </div>
+  <p class="rv" data-d="3" style="margin-top:1.6rem;font-size:1rem">For yoga classes, the calendar is in <a href="https://ifsu-equilibre.web.app/">the booking app</a>.</p>
+ </div>
 </section>
-<!-- Calendrier complet -->
-<section class="section text-center">
-<div class="section-inner">
-<h2 class="section-title">Full calendar</h2>
-<p class="section-text" style="max-width:480px;margin:0 auto 2rem;">Classes, workshops, talks, events — everything is updated in real time.</p>
-<div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;"><a class="btn btn-terracotta" href="https://ifsu-equilibre.web.app/" rel="noopener" target="_blank">Book online</a>
-<a class="btn btn-ardoise" href="https://www.facebook.com/IFSU.Yoga.Meditation.Ath" target="_blank" rel="noopener">IFSU Facebook page</a></div>
-</div>
+
+<section id="contact" class="band contactband">
+ <svg class="wv wv-t" viewBox="0 0 1440 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1440V24C1200 46 960 4 720 22S240 42 0 18Z" fill="#fff"/></svg>
+ <svg class="wv wv-b" viewBox="0 0 1440 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1440V24C1200 46 960 4 720 22S240 42 0 18Z" fill="#443a66"/></svg>
+ <span class="deco" style="width:380px;height:380px;left:-110px;top:10%;background:radial-gradient(circle,rgba(255,255,255,.5),rgba(255,255,255,0) 70%)" data-p=".12"></span>
+ <div class="wrap">
+  <h2 class="rv">A question about a workshop?</h2>
+  <p class="rv" data-d="1">Write to me, even for the smallest doubt. I'll gladly answer.</p>
+  <div class="cta rv" data-d="2">
+   <div class="choix"><button type="button" class="btn btn-primary" aria-expanded="false">Write to me</button><div class="choix-trois" role="group" aria-label="Choose how to contact me"><a href="https://wa.me/32477091803?text=Hello%20Marjorie%2C%20I%20have%20a%20question%20about%20a%20workshop%3A" rel="noopener">WhatsApp</a><a href="mailto:ifsu@etik.com?subject=Question%20about%20a%20workshop">Email</a><a href="https://m.me/IFSU.Yoga.Meditation.Ath" rel="noopener">Messenger</a></div></div>
+  </div>
+ </div>
 </section>
-<footer class="footer">
-<p class="footer-name">IFSU studio</p>
-<p class="footer-tagline">Marjorie Mathieu · Ath, Hainaut</p>
-<div class="footer-divider"></div>
-<div class="footer-contact"><a href="mailto:ifsu@etik.com">ifsu@etik.com</a><br/><a href="tel:+32477091803">+32 477 09 18 03</a></div>
-<div class="footer-social"><a href="https://facebook.com/IFSU.Yoga.Meditation.Ath" target="_blank" rel="noopener">Facebook</a>
-<a href="https://mastodon.social/@IFSUYogameditation" target="_blank" rel="noopener">Mastodon</a></div>
-<p class="footer-legal">© 2026 IFSU studio · <a href="https://ifsu-studio.be" style="color:inherit;">ifsu-studio.be</a></p>
-<p class="footer-legal" style="margin-top:.4rem">Site created by Marjorie Mathieu, IFSU studio. Reproduction of the code is prohibited.</p>
-<p class="footer-legal" style="margin-top:.4rem"><a href="/en/mentions-legales.html" style="color:inherit;">Legal notice</a> · <a href="/en/confidentialite.html" style="color:inherit;">Privacy and cookies</a> · <a href="/en/conditions.html" style="color:inherit;">Terms</a></p>
+
+</main>
+<footer>
+ <div class="wrap">
+  <div class="fgrid">
+   <div>
+    <div class="fbrand"><img src="../logo-128.png" width="52" height="52" alt=""><span><b>IFSU studio</b><small>Marjorie Mathieu · Ath, Hainaut</small></span></div>
+    <p class="fabout">Viniyoga group classes, individual sessions and IFSU meditation, in the heart of Ath.</p>
+    <a class="fcta" href="https://ifsu-equilibre.web.app/">Book a class →</a>
+   </div>
+   <nav aria-label="Site pages">
+    <h3>The site</h3>
+    <ul><li><a href="index.html">Home</a></li><li><a href="yoga.html">Yoga</a></li><li><a href="meditation.html">Meditation</a></li><li><a href="ateliers.html">Workshops</a></li><li><a href="carnets.html">The Notebooks</a></li><li><a href="retraite.html">Retreat</a></li></ul>
+   </nav>
+   <div>
+    <h3>Visit and write</h3>
+    <address>
+     <span>IFSU studio<br>Rue des Hauts-Degrés 20<br>7800 Ath</span>
+     <a href="mailto:ifsu@etik.com">ifsu@etik.com</a>
+     <span>WhatsApp: 0477 09 18 03</span>
+     <a href="https://www.google.com/maps/search/?api=1&amp;query=Rue+des+Hauts-Degr%C3%A9s+20+7800+Ath">Directions on the map</a>
+    </address>
+   </div>
+   <div>
+    <h3>Yoga: class times</h3>
+    <ul><li>Tuesday: 6.30 pm</li><li>Wednesday: 9 am · 5.30 pm · 7.30 pm</li><li>Six people at most per class</li></ul>
+    <h3 style="margin-top:1.6rem">Meditation</h3>
+    <ul><li>Group cycle: Thursday 6.30–8.30 pm or Saturday 10 am–12 noon</li><li>Online group: Monday evening, after the cycle, at no extra cost</li></ul>
+    <h3 style="margin-top:1.6rem">Follow</h3>
+    <ul><li><a href="https://facebook.com/IFSU.Yoga.Meditation.Ath" rel="noopener">Facebook</a></li><li><a href="https://mastodon.social/@IFSUYogameditation" rel="noopener">Mastodon</a></li></ul>
+   </div>
+  </div>
+  <div class="fbottom">
+   <span>© 2026 IFSU studio · Marjorie Mathieu. Site created by Marjorie Mathieu, any reproduction of the code is prohibited.</span>
+   <nav aria-label="Legal information"><a href="mentions-legales.html">Legal notice</a><a href="confidentialite.html">Privacy and cookies</a><a href="conditions.html">Terms</a></nav>
+  </div>
+ </div>
 </footer>
-<script>document.getElementById('burger').addEventListener('click',function(){this.classList.toggle('open');document.getElementById('nav-links').classList.toggle('open');});</script>
-<script src="/assets/site-accessibility.js" defer></script>
-</body></html>
+<script src="../site.js"></script>
+</body>
+</html>

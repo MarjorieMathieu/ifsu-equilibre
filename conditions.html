@@ -1,327 +1,327 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Conditions d’utilisation et de vente — IFSU studio</title>
+<meta name="description" content="Conditions d’utilisation et de vente : prix, paiement, annulation, rétractation et remboursement des cours de yoga et du cycle de méditation, IFSU studio, Ath.">
+<link rel="icon" type="image/png" href="logo-128.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Literata:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>.skip{position:absolute;left:-999px;top:0;z-index:100;background:var(--ink);color:#fff;padding:.7rem 1rem;border-radius:0 0 12px 0}.skip:focus{left:0}</style>
+<!-- referencement -->
 <link rel="canonical" href="https://ifsu-studio.be/conditions.html">
-<meta name="description" content="Règles d’utilisation du site, prix, annulation et rétractation chez IFSU studio.">
-<link rel="stylesheet" href="/assets/fonts/fonts.css">
-<style>
-/* ============================================================
-   IFSU studio — Feuille de style partagée
-   Palette : ardoise / lin / terracotta / gold / anthracite
-   Typo : Cormorant Garamond (titres) + DM Sans (corps)
-   ============================================================ */
-
-:root {
-  --ardoise:      #4A6274;
-  --ardoise-dark: #2C3F52;
-  --lin:          #F7F3EE;
-  --lin-deep:     #EDE8E0;
-  --terracotta:   #C4714A;
-  --gold:         #C9A84C;
-  --anthracite:   #2C2C2C;
-  --gris-bleuté:  #7A9AB0;
-  --blanc:        #FFFFFF;
-
-  --font-titre: 'Cormorant Garamond', Georgia, serif;
-  --font-corps: 'DM Sans', system-ui, sans-serif;
-
-  --max-w: 860px;
-  --max-w-large: 1100px;
-  --nav-h: 68px;
-}
-
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; }
-body {
-  font-family: var(--font-corps);
-  font-weight: 300;
-  color: var(--anthracite);
-  background: var(--lin);
-  font-size: 17px;
-  line-height: 1.7;
-}
-img { display: block; max-width: 100%; }
-a { color: inherit; }
-
-.nav {
-  position: fixed;
-  top: 0; left: 0; right: 0;
-  height: var(--nav-h);
-  background: var(--ardoise-dark);
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 0 2rem;
-  z-index: 100;
-}
-.nav-logo { display: flex; align-items: center; gap: 0.75rem; text-decoration: none; }
-.nav-logo-text {
-  font-family: var(--font-titre);
-  font-size: 1.2rem;
-  font-weight: 400;
-  color: var(--lin);
-  letter-spacing: 0.04em;
-  line-height: 1.2;
-}
-.nav-logo-text span {
-  display: block;
-  font-size: 0.7rem;
-  font-family: var(--font-corps);
-  font-weight: 300;
-  color: var(--gris-bleuté);
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-}
-.nav-links { display: flex; gap: 2rem; list-style: none; }
-.nav-links a {
-  font-family: var(--font-corps);
-  font-size: 0.82rem;
-  font-weight: 400;
-  color: var(--lin);
-  text-decoration: none;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  padding-bottom: 2px;
-  border-bottom: 1px solid transparent;
-  transition: border-color 0.2s, color 0.2s;
-}
-.nav-links a:hover, .nav-links a.active { color: var(--gold); border-bottom-color: var(--gold); }
-
-.nav-burger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 4px; }
-.nav-burger span { display: block; width: 24px; height: 1.5px; background: var(--lin); transition: transform 0.3s, opacity 0.3s; }
-.nav-burger.open span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
-.nav-burger.open span:nth-child(2) { opacity: 0; }
-.nav-burger.open span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
-
-@media (max-width: 700px) {
-  .nav-burger { display: flex; }
-  .nav-links {
-    display: none; position: absolute; top: var(--nav-h); left: 0; right: 0;
-    background: var(--ardoise-dark); flex-direction: column; gap: 0; padding: 0.5rem 0 1rem;
-  }
-  .nav-links.open { display: flex; }
-  .nav-links li { padding: 0; }
-  .nav-links a { display: block; padding: 0.75rem 2rem; border-bottom: none; font-size: 0.9rem; }
-}
-
-.page-body { padding-top: var(--nav-h); }
-.section { padding: 5rem 2rem; }
-.section-inner { max-width: var(--max-w); margin: 0 auto; }
-.section-title {
-  font-family: var(--font-titre);
-  font-size: clamp(2rem, 5vw, 3rem);
-  font-weight: 300;
-  line-height: 1.15;
-  color: var(--ardoise-dark);
-  margin-bottom: 1.5rem;
-}
-
-.carnet-tag {
-  display: inline-block; width: fit-content;
-  font-family: var(--font-corps); font-size: .68rem; font-weight: 500;
-  letter-spacing: .14em; text-transform: uppercase;
-  padding: .3rem .7rem; border: 1px solid currentColor;
-}
-.carnet-tag.yoga { color: var(--terracotta); }
-.carnet-tag.meditation { color: var(--ardoise); }
-.carnet-tag.editorial { color: var(--anthracite); }
-
-.article-back {
-  font-family: var(--font-corps); font-size: .75rem; font-weight: 500;
-  letter-spacing: .08em; text-transform: uppercase; color: var(--ardoise);
-  text-decoration: none; display: inline-flex; align-items: center; gap: .5rem; margin-bottom: 2rem;
-}
-.article-back:hover { color: var(--terracotta); }
-.article-meta-line { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem; flex-wrap: wrap; }
-.article-date { font-family: var(--font-corps); font-size: .78rem; color: #888; letter-spacing: .03em; }
-.article-body { max-width: var(--max-w); margin: 0 auto; }
-.article-body p { font-size: 1.02rem; line-height: 1.85; color: #444; margin-bottom: 1.4rem; }
-.article-h2 {
-  font-family: var(--font-titre); font-size: 1.35rem; font-weight: 500;
-  color: var(--ardoise-dark); margin: 2.5rem 0 1rem;
-}
-.article-signature {
-  margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--lin-deep);
-  font-family: var(--font-titre); font-style: italic; color: var(--ardoise); font-size: 1rem;
-}
-
-.formation-list { list-style: none; margin-top: 1rem; }
-.formation-list li {
-  font-size: 0.95rem; color: #444; padding: 0.55rem 0; border-bottom: 1px solid var(--lin-deep);
-  padding-left: 1rem; position: relative; line-height: 1.6;
-}
-.formation-list li::before { content: '—'; position: absolute; left: 0; color: var(--gold); }
-
-.info-bloc { background: var(--blanc); border-top: 2px solid var(--terracotta); padding: 1.75rem 2rem; margin: 2.5rem 0; }
-.info-bloc-title {
-  font-family: var(--font-corps); font-size: 0.72rem; font-weight: 500;
-  letter-spacing: 0.15em; text-transform: uppercase; color: var(--terracotta); margin-bottom: 1rem;
-}
-.info-bloc p { font-size: .92rem; color: #444; margin-bottom: .9rem; }
-.info-bloc p:last-child { margin-bottom: 0; }
-
-.btn {
-  display: inline-block; font-family: var(--font-corps); font-size: 0.8rem; font-weight: 500;
-  letter-spacing: 0.1em; text-transform: uppercase; text-decoration: none;
-  padding: 0.75rem 1.75rem; border: 1px solid currentColor; transition: background 0.2s, color 0.2s; cursor: pointer;
-}
-.btn-terracotta { color: var(--terracotta); border-color: var(--terracotta); }
-.btn-terracotta:hover { background: var(--terracotta); color: var(--lin); }
-.btn-ardoise { color: var(--ardoise); border-color: var(--ardoise); }
-.btn-ardoise:hover { background: var(--ardoise); color: var(--lin); }
-
-.marquee-bar {
-  background: var(--ardoise-dark); color: var(--lin); overflow: hidden; white-space: nowrap;
-  border-bottom: 1px solid rgba(201,168,76,.35); position: relative;
-}
-.marquee-track { display: inline-flex; align-items: center; animation: marquee 34s linear infinite; will-change: transform; }
-.marquee-track span {
-  display: inline-block; padding: .6rem 0; font-family: var(--font-corps); font-size: .78rem;
-  font-weight: 400; letter-spacing: .04em; color: var(--lin); white-space: nowrap; padding-right: 3.5rem;
-}
-.marquee-track span b { color: var(--gold); font-weight: 500; }
-@keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
-@media (prefers-reduced-motion: reduce) { .marquee-track { animation: none; overflow-x: auto; } }
-
-.footer { background: var(--ardoise-dark); padding: 4rem 2rem 2.5rem; text-align: center; }
-.footer-name { font-family: var(--font-titre); font-size: 1.4rem; font-weight: 300; color: var(--lin); margin-bottom: 0.25rem; }
-.footer-tagline {
-  font-family: var(--font-corps); font-size: 0.75rem; font-weight: 300; letter-spacing: 0.14em;
-  text-transform: uppercase; color: var(--gris-bleuté); margin-bottom: 2rem;
-}
-.footer-contact { font-size: 0.9rem; color: rgba(247,243,238,0.75); line-height: 2; margin-bottom: 2rem; }
-.footer-contact a { color: var(--lin); text-decoration: none; }
-.footer-contact a:hover { color: var(--gold); }
-.footer-social { display: flex; justify-content: center; gap: 1.5rem; margin-bottom: 2.5rem; }
-.footer-social a {
-  font-family: var(--font-corps); font-size: 0.75rem; font-weight: 400; letter-spacing: 0.1em;
-  text-transform: uppercase; color: var(--gris-bleuté); text-decoration: none; transition: color 0.2s;
-}
-.footer-social a:hover { color: var(--gold); }
-.footer-divider { width: 32px; height: 1px; background: rgba(201,168,76,0.3); margin: 0 auto 1.5rem; }
-.footer-legal { font-size: 0.75rem; color: rgba(122,154,176,0.6); letter-spacing: 0.06em; }
-</style>
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="icon" type="image/png" href="/assets/media/favicon-192.png" sizes="192x192">
-<link rel="apple-touch-icon" href="/assets/media/apple-touch-icon.png">
+<link rel="alternate" hreflang="fr" href="https://ifsu-studio.be/conditions.html">
+<link rel="alternate" hreflang="en" href="https://ifsu-studio.be/en/conditions.html">
+<link rel="alternate" hreflang="x-default" href="https://ifsu-studio.be/conditions.html">
 <meta property="og:type" content="website">
-<meta property="og:locale" content="fr_BE">
 <meta property="og:site_name" content="IFSU studio">
+<meta property="og:locale" content="fr_BE">
 <meta property="og:title" content="Conditions d’utilisation et de vente — IFSU studio">
-<meta property="og:description" content="Règles d’utilisation du site, prix, annulation et rétractation chez IFSU studio.">
+<meta property="og:description" content="Conditions d’utilisation et de vente : prix, paiement, annulation, rétractation et remboursement des cours de yoga et du cycle de méditation, IFSU studio, Ath.">
 <meta property="og:url" content="https://ifsu-studio.be/conditions.html">
-<meta property="og:image" content="https://ifsu-studio.be/assets/media/og-image.jpg">
+<meta property="og:image" content="https://ifsu-studio.be/partage-yoga.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<style id="lang-flag-css">
-.lang-flag{display:flex;align-items:center;gap:.5rem;margin-left:1.4rem;padding:.3rem .6rem;border:1px solid rgba(255,255,255,.45);border-radius:6px;color:#fff;text-decoration:none;font:600 .72rem/1 'DM Sans',system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;flex:none;opacity:1;transition:background .2s,border-color .2s}
-.lang-flag:hover{background:rgba(255,255,255,.14);border-color:#C9A84C}
-@media(max-width:1100px){.lang-flag span{display:none}.lang-flag{padding:.3rem;margin-left:.8rem}[class*="nav-links"]{gap:1.1rem!important}}
-@media(max-width:900px){.lang-flag{order:2;margin-left:auto;margin-right:.6rem}[class*="burger"]{order:3}}
-@media(min-width:701px) and (max-width:900px){.nav-reserve ~ .lang-flag{margin-left:0}.site-nav:has(.nav-reserve) .site-nav-links{gap:.55rem!important}.site-nav:has(.nav-reserve) .site-nav-links a{font-size:.6rem!important;letter-spacing:.06em!important}.site-nav:has(.nav-reserve) .site-nav-logo{min-width:0}}
-@media(max-width:520px){.nav-reserve{margin-right:.5rem!important;padding:.5rem .65rem!important;letter-spacing:.06em!important}}
-</style>
-<link rel="stylesheet" href="/assets/site-accessibility.css">
-<link rel="alternate" hreflang="fr" href="https://ifsu-studio.be/conditions.html">
-<link rel="alternate" hreflang="x-default" href="https://ifsu-studio.be/conditions.html">
-<link rel="alternate" hreflang="en" href="https://ifsu-studio.be/en/conditions.html">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "LocalBusiness",
+   "@id": "https://ifsu-studio.be/#entreprise",
+   "name": "IFSU studio",
+   "description": "Cours collectifs de Viniyoga à six personnes maximum, séances individuelles et cycle de méditation IFSU, laïque, à Ath (Hainaut), avec Marjorie Mathieu.",
+   "url": "https://ifsu-studio.be/",
+   "telephone": "+32477091803",
+   "email": "ifsu@etik.com",
+   "image": "https://ifsu-studio.be/studio-groupe.webp",
+   "logo": "https://ifsu-studio.be/logo-640.png",
+   "priceRange": "15 € - 250 €",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rue des Hauts-Degrés 20",
+    "postalCode": "7800",
+    "addressLocality": "Ath",
+    "addressRegion": "Hainaut",
+    "addressCountry": "BE"
+   },
+   "hasMap": "https://www.google.com/maps/search/?api=1&query=Rue+des+Hauts-Degr%C3%A9s+20+7800+Ath",
+   "areaServed": [
+    "Ath",
+    "Hainaut",
+    "Wallonie"
+   ],
+   "founder": {
+    "@id": "https://ifsu-studio.be/#marjorie"
+   },
+   "openingHoursSpecification": [
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": "https://schema.org/Tuesday",
+     "opens": "18:30",
+     "closes": "20:00"
+    },
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": "https://schema.org/Wednesday",
+     "opens": "09:00",
+     "closes": "10:30"
+    },
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": "https://schema.org/Wednesday",
+     "opens": "17:30",
+     "closes": "19:00"
+    },
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": "https://schema.org/Wednesday",
+     "opens": "19:30",
+     "closes": "21:00"
+    }
+   ],
+   "sameAs": [
+    "https://facebook.com/IFSU.Yoga.Meditation.Ath",
+    "https://mastodon.social/@IFSUYogameditation"
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://ifsu-studio.be/#marjorie",
+   "name": "Marjorie Mathieu",
+   "jobTitle": "Enseignante de Viniyoga et de méditation IFSU",
+   "image": "https://ifsu-studio.be/marjorie.webp",
+   "worksFor": {
+    "@id": "https://ifsu-studio.be/#entreprise"
+   },
+   "knowsAbout": [
+    "Viniyoga",
+    "Yoga",
+    "Méditation",
+    "Krishnamacharya",
+    "T.K.V. Desikachar",
+    "Yoga Sūtra"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://ifsu-studio.be/#site",
+   "url": "https://ifsu-studio.be/",
+   "name": "IFSU studio",
+   "inLanguage": [
+    "fr",
+    "en"
+   ],
+   "publisher": {
+    "@id": "https://ifsu-studio.be/#entreprise"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://ifsu-studio.be/conditions.html#page",
+   "url": "https://ifsu-studio.be/conditions.html",
+   "name": "Conditions d’utilisation et de vente — IFSU studio",
+   "description": "Conditions d’utilisation et de vente : prix, paiement, annulation, rétractation et remboursement des cours de yoga et du cycle de méditation, IFSU studio, Ath.",
+   "inLanguage": "fr",
+   "isPartOf": {
+    "@id": "https://ifsu-studio.be/#site"
+   },
+   "publisher": {
+    "@id": "https://ifsu-studio.be/#entreprise"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Accueil",
+     "item": "https://ifsu-studio.be/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Conditions d’utilisation et de vente",
+     "item": "https://ifsu-studio.be/conditions.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- /referencement -->
 </head>
-<body class="page-body">
-
-<nav class="nav">
-  <a href="/" class="nav-logo">
-    <svg width="36" height="36" viewBox="0 0 56 56" xmlns="http://www.w3.org/2000/svg">
-      <circle cx="28" cy="28" r="26" fill="none" stroke="#C9A84C" stroke-width="0.8" opacity="0.9"/>
-      <circle cx="28" cy="28" r="21" fill="none" stroke="#C9A84C" stroke-width="0.8" opacity="0.8"/>
-      <circle cx="28" cy="28" r="16" fill="none" stroke="#C9A84C" stroke-width="0.8" opacity="0.7"/>
-      <circle cx="28" cy="28" r="11" fill="none" stroke="#C9A84C" stroke-width="0.8" opacity="0.6"/>
-      <circle cx="28" cy="28" r="6"  fill="none" stroke="#C9A84C" stroke-width="0.8" opacity="0.5"/>
-      <circle cx="28" cy="2" r="2.4" fill="#C9A84C" opacity="0.75"/>
-      <circle cx="47.5" cy="9.5" r="2.4" fill="#C9A84C" opacity="0.75"/>
-      <circle cx="54" cy="28" r="2.4" fill="#C9A84C" opacity="0.75"/>
-      <circle cx="47.5" cy="46.5" r="2.4" fill="#C9A84C" opacity="0.75"/>
-      <circle cx="28" cy="54" r="2.4" fill="#C9A84C" opacity="0.75"/>
-      <circle cx="8.5" cy="46.5" r="2.4" fill="#C9A84C" opacity="0.75"/>
-      <circle cx="2" cy="28" r="2.4" fill="#C9A84C" opacity="0.75"/>
-      <circle cx="8.5" cy="9.5" r="2.4" fill="#C9A84C" opacity="0.75"/>
-      <defs><linearGradient id="fn" x1="0" y1="1" x2="0" y2="0"><stop offset="0%" stop-color="#C4714A"/><stop offset="100%" stop-color="#F0EAE0"/></linearGradient></defs>
-      <ellipse cx="28" cy="26" rx="3" ry="5" fill="url(#fn)" opacity="0.9"/>
-    </svg>
-    <span class="nav-logo-text">IFSU studio<span>Yoga &amp; méditation</span></span>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<div id="bar"></div>
+<header id="top">
+ <div class="wrap nav">
+  <a class="brand" href="index.html" aria-label="IFSU studio, accueil">
+   <img src="logo-128.png" width="46" height="46" alt="" style="border-radius:50%">
+   <span>IFSU studio<small>Marjorie Mathieu · Ath</small></span>
   </a>
-  <button class="nav-burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
-  <ul class="nav-links" id="nav-links">
-    <li><a href="/">Accueil</a></li>
-    <li><a href="yoga.html">Yoga</a></li>
-    <li><a href="meditation.html">Méditation</a></li>
-    <li><a href="carnets.html" >Carnets</a></li>
-    <li><a href="ateliers.html">Ateliers</a></li>
-    <li><a href="retraite.html">Retraite</a></li>
-  </ul>
-  <a class="lang-flag" href="/en/conditions.html" hreflang="en" lang="en" title="English version" aria-label="English version"><svg viewBox="0 0 60 40" width="30" height="20" aria-hidden="true" focusable="false" style="display:block;border-radius:3px"><clipPath id="ukc"><rect width="60" height="40" rx="3"/></clipPath><g clip-path="url(#ukc)"><rect width="60" height="40" fill="#012169"/><path d="M0,0L60,40M60,0L0,40" stroke="#fff" stroke-width="8"/><path d="M0,0L60,40M60,0L0,40" stroke="#C8102E" stroke-width="3"/><path d="M30,0V40M0,20H60" stroke="#fff" stroke-width="13"/><path d="M30,0V40M0,20H60" stroke="#C8102E" stroke-width="7"/></g></svg><span>EN</span></a>
-  
-  
-</nav>
+  <nav class="links" id="menu" aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="yoga.html">Yoga</a><a href="meditation.html">Méditation</a><a href="ateliers.html">Ateliers</a><a href="carnets.html">Carnets</a><a href="retraite.html">Retraite</a></nav>
+  <div class="navend">
+   <a class="lang" href="en/conditions.html" hreflang="en" lang="en" title="English version">EN</a>
+   <a class="btn btn-primary" href="https://ifsu-equilibre.web.app/">Réserver</a>
+   <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+ </div>
+</header>
+<main id="main">
 
-<style>.legal h2{font-family:var(--font-titre);font-weight:400;font-size:1.6rem;color:var(--ardoise-dark);margin:2.2rem 0 .8rem}.legal ul{margin:0 0 1.4rem 1.2rem;color:#444;line-height:1.8;font-size:1.02rem}.legal .maj{font-size:.85rem;color:#7A9AB0}</style>
-<article class="section legal" style="padding-bottom:2rem;"><div class="article-body">
-<a href="/" class="article-back">← Accueil</a>
-<h1 class="section-title" style="font-size:clamp(1.8rem,4vw,2.5rem);margin-bottom:1.5rem;">Conditions d’utilisation et de vente</h1>
-
-<h2>Utilisation du site</h2>
-<p>Le site est en accès libre. Les informations y sont données de bonne foi et peuvent changer : les horaires et les tarifs en vigueur sont ceux de la page Yoga, des ateliers et de l’application de réservation. Le site peut être indisponible temporairement. L’éditrice n’est pas responsable des contenus des sites externes vers lesquels il renvoie.</p>
-<p>Les contenus sont protégés (voir les <a href="mentions-legales.html">mentions légales</a>). Les informations sur le yoga et la méditation ne constituent pas un avis médical. Si la douleur dure, un avis médical reste utile.</p>
-<h2>Prix et paiement</h2>
+<style>
+.legal{max-width:760px;margin-inline:auto}
+.legal h2{font-size:1.45rem;margin:2.4rem 0 .8rem}
+.legal p{margin:0 0 1rem}
+.legal ul{margin:0 0 1.4rem;padding-left:1.3rem;display:grid;gap:.5rem}
+.legal a{color:var(--accent-deep);text-underline-offset:3px}
+.legal .maj{font-size:.9rem;color:var(--ink-2);margin-top:2rem}
+.phero h1{font-size:clamp(1.9rem,4.2vw,3rem);margin:.6rem 0 0}
+.tabw{overflow-x:auto;margin:0 0 1.4rem}
+.legal table{width:100%;min-width:560px;border-collapse:collapse;font-size:.95rem;line-height:1.45}
+.legal th,.legal td{text-align:left;vertical-align:top;padding:.7rem .8rem;border-bottom:1px solid color-mix(in srgb,currentColor 22%,transparent)}
+.legal small{font-size:.86em}
+</style>
+<section class="phero">
+ <div class="wrap">
+  <a class="crumb" href="index.html">← Accueil</a>
+  <h1 class="rv">Conditions d’utilisation et de vente</h1>
+ </div>
+</section>
+<section>
+ <div class="wrap"><div class="legal">
+<p>Cette page rassemble les prix, les paiements et les règles d’annulation des activités que je propose. Un tableau résume les délais, puis chaque activité a sa partie.</p>
+<h2>Prix</h2>
 <p>Les prix sont ceux affichés sur le site au moment de ta réservation, en euros, taxes comprises.</p>
 <ul>
-<li>Cours collectifs : 15 € la séance ; abonnement mensuel de 48 € (mois de quatre semaines) ou 60 € (mois de cinq semaines) ; carte de 10 séances à 150 €, plus une onzième séance offerte, valable 4 mois.</li>
-<li>Séance privée de yoga : 45 € (90 minutes).</li>
-<li>Méditation : cycle individuel à 250 €, payable en deux fois maximum ; découverte à 180 €, au choix trois jeudis soir ou deux samedis après-midi. Le groupe du lundi est gratuit et réservé aux personnes ayant suivi le cycle individuel et pratiquant régulièrement.</li>
-<li>Paiement du cycle et des ateliers : espèces, Payconiq ou virement, en une fois ou en deux versements maximum, aux dates convenues par courriel. Ta place est réservée à réception du premier versement. Les versements convenus restent dus. Pour les cours et séances, le paiement se règle selon les modalités indiquées lors de la réservation.</li>
+<li><strong>Cours collectifs de yoga :</strong> 15 € la séance ; abonnement mensuel de 48 € (mois de quatre semaines) ou 60 € (mois de cinq semaines) ; carte 10 + 1 à 150 €, soit dix séances et une onzième offerte.</li>
+<li><strong>Séance privée de yoga :</strong> 45 € (90 minutes).</li>
+<li><strong>Ateliers :</strong> 25 € l’atelier (3 heures, ou 90 minutes pour l’atelier-conférence de méditation).</li>
+<li><strong>Cycle de méditation, 8 sessions :</strong> 180 € en groupe (1 € au tarif solidaire), 250 € en individuel. Le premier rendez-vous de 30 minutes est gratuit et sans engagement. Après le cycle, le groupe en ligne du lundi est accessible sans frais supplémentaires.</li>
 </ul>
-<h2>Cours collectifs : règles</h2>
+<h2>Inscription et paiement</h2>
+<p>Le paiement se fait par virement bancaire. Les coordonnées bancaires et la communication à indiquer te sont envoyées dans l’e-mail de confirmation, jamais sur le site.</p>
 <ul>
-<li>Six places au maximum par cours.</li>
-<li>Pas de cours d’essai.</li>
-<li>Annulation gratuite jusqu’à 48 h avant le cours. Passé ce délai, la séance est due.</li>
-<li>L’abonnement mensuel couvre toutes les dates du mois : si une date ne te convient pas, tu choisis un autre créneau. Il n’y a pas de liste d’attente pour les abonnements.</li>
+<li><strong>Cours collectifs et séances privées :</strong> selon les modalités indiquées dans l’application de réservation ou lors de la réservation. L’abonnement se paie d’avance.</li>
+<li><strong>Ateliers :</strong> 25 € à l’inscription. Ta place est confirmée à réception du paiement.</li>
+<li><strong>Cycle de méditation :</strong> ta demande se fait par e-mail ou WhatsApp. Je confirme par écrit les disponibilités et les modalités de paiement ; le contrat est conclu à cette confirmation. Tu paies la moitié à l’inscription (90 € en groupe, 125 € en individuel) et le solde au plus tard avant la 5<sup>e</sup> session. Ta place est réservée à réception de la première moitié ; sans paiement dans les 7 jours qui suivent la confirmation, elle est remise à disposition. Au tarif solidaire, rien de tout cela : voir « Cycle de méditation en groupe ».</li>
 </ul>
-<h2>Cycle individuel et ateliers de méditation</h2>
+<h2>Annuler ou déplacer : l’essentiel</h2>
+<p>Un empêchement peut arriver à tout le monde. Il est aussi arrivé que des places réservées restent vides sans que je sois prévenue à temps : la séance était préparée, et une autre personne aurait pu venir. Les groupes sont petits, chaque place compte. Ces délais servent à respecter ce travail et à libérer la place pour quelqu’un d’autre.</p>
+<div class="tabw" tabindex="0" role="region" aria-label="Tableau des délais d’annulation">
+<table>
+<thead><tr><th scope="col">Activité</th><th scope="col">Déplacer ou rattraper</th><th scope="col">Annuler</th></tr></thead>
+<tbody>
+<tr><th scope="row">Cours collectif</th><td>Avec l’abonnement : rattrapage dans le même mois, si tu annules au moins 24 h avant</td><td>Gratuit jusqu’à 24 h avant, puis la séance est due. Une séance d’abonnement n’est pas remboursée</td></tr>
+<tr><th scope="row">Séance privée</th><td>Sans frais jusqu’à 48 h avant</td><td rowspan="3">Jusqu’à 7 jours avant : remboursé à 100 %<br>Entre 7 jours et 48 h avant : 50 %<br>Moins de 48 h avant : pas de remboursement<br><small>Pour le cycle individuel, ces délais se comptent avant la première session et s’appliquent après les 14 jours de rétractation.</small></td></tr>
+<tr><th scope="row">Atelier</th><td>Report possible jusqu’à 48 h avant</td></tr>
+<tr><th scope="row">Cycle individuel</th><td>Un rendez-vous se déplace sans frais jusqu’à 48 h avant</td></tr>
+<tr><th scope="row">Cycle en groupe</th><td>Pas de report ; tu peux proposer un remplaçant</td><td>Plus de 14 jours avant la première session : remboursé à 100 %<br>Entre 14 et 7 jours avant : 45 € retenus<br>Moins de 7 jours avant : le cycle est dû<br>Tarif solidaire : aucune retenue</td></tr>
+</tbody>
+</table>
+</div>
+<p>Pour annuler ou déplacer un cours collectif, passe par l’application de réservation. Pour le reste, écris à <a href="mailto:ifsu@etik.com">ifsu@etik.com</a>.</p>
+<h2>Cours collectifs de yoga</h2>
 <ul>
-<li><strong>Inscription.</strong> Le formulaire est une demande. Marjorie Mathieu confirme les disponibilités et les modalités de paiement par courriel. Le contrat est conclu lors de cette confirmation ; la place est définitivement réservée à réception du premier versement convenu, au plus tard à la date indiquée dans ce courriel. Le prix est celui affiché, taxes comprises. Les inscriptions aux deux formats de découverte de novembre 2026 se terminent le 2 novembre 2026 inclus.</li>
-<li><strong>Rétractation.</strong> Tu as 14 jours à partir du courriel de confirmation pour te rétracter, sans motif, en écrivant à <a href="mailto:ifsu@etik.com">ifsu@etik.com</a>. Tu es alors remboursé·e, sauf ce qui suit.</li>
-<li><strong>Démarrage anticipé.</strong> Si la première séance a lieu moins de 14 jours après la confirmation, le courriel te demande de confirmer expressément par écrit que tu souhaites commencer avant la fin de ce délai et que tu reconnais devoir payer la part déjà fournie en cas de rétractation. L'envoi du formulaire, à lui seul, ne vaut pas cette demande.</li>
-<li><strong>Rétractation après le début.</strong> Lorsque tu as expressément demandé le démarrage anticipé, le montant retenu est calculé au prorata des séances réalisées : prix total divisé par le nombre de séances prévues, multiplié par le nombre de séances suivies. Le solde est remboursé sous 14 jours. Pour les trois jeudis à 180 €, cela représente 60 € par séance ; pour les deux samedis à 180 €, 90 € par séance. Le même calcul au prorata s'applique au cycle individuel.</li>
-<li><strong>Après 14 jours.</strong> Tu peux arrêter à tout moment. Aucun remboursement ni report des séances non suivies, que tu les manques ou que tu interrompes.</li>
-<li><strong>Minimum de participants.</strong> Un atelier a lieu à partir de 3 participants. En dessous, il est reporté au mois suivant. Si ce report ne te convient pas, tu es remboursé·e intégralement. Il en va de même si Marjorie Mathieu doit annuler pour une autre raison.</li>
-<li><strong>Atelier vidéo.</strong> Si tu demandes l’accès immédiat et reconnais perdre ton droit de rétractation, l’accès est définitif.</li>
+<li>Six places au maximum par cours. Pas de cours d’essai.</li>
+<li><strong>Annulation.</strong> Gratuite jusqu’à 24 h avant le cours. Passé ce délai, la séance est due.</li>
+<li><strong>Abonnement.</strong> Il couvre toutes les dates du mois. Tu peux l’annuler en entier, sans frais, jusqu’à 24 h avant la première date ; ensuite, le mois est dû. Il n’y a pas de liste d’attente pour les abonnements.</li>
+<li><strong>Rattrapage avec l’abonnement.</strong> Si tu annules une séance au moins 24 h avant le cours, tu peux la rattraper à une autre date du même mois, sur un créneau où il reste une place. Elle n’est en revanche pas remboursée. Une séance annulée plus tard, ou manquée sans prévenir, ne se rattrape pas.</li>
+<li><strong>Carte 10 + 1.</strong> Valable 4 mois. Les séances non utilisées à l’échéance sont perdues.</li>
 </ul>
-<h2>Retraite de novembre 2026</h2>
-<p>Le séjour du 23 au 27 novembre à Koningsteen coûte 750 €, hébergement, repas et programme compris. La journée, le mardi, le mercredi ou le jeudi selon les disponibilités, coûte 150 € : arrivée à 8 h 45, programme et repas du jour, nuit de ce jour et petit-déjeuner du lendemain. Le type de chambre est précisé lors de l'inscription.</p>
-<p>Les échéances de paiement et les modalités propres à l'annulation ou au report de la retraite sont communiquées par écrit avant la confirmation de l'inscription. Les règles des cours collectifs ne sont pas transposées automatiquement à ce séjour. Pour recevoir ces précisions avant de t'engager, écris à <a href="mailto:ifsu@etik.com">ifsu@etik.com</a>.</p>
+<h2>Séances privées de yoga</h2>
+<ul>
+<li><strong>Déplacer.</strong> Sans frais jusqu’à 48 h avant.</li>
+<li><strong>Annuler.</strong> La somme versée est remboursée en entier jusqu’à 7 jours avant, puis à 50 % entre 7 jours et 48 h avant. À moins de 48 h, la séance est due.</li>
+</ul>
+<h2>Ateliers</h2>
+<ul>
+<li><strong>Reporter.</strong> Ta participation peut être reportée à une date ultérieure, sur demande au moins 48 h avant l’atelier.</li>
+<li><strong>Annuler.</strong> La somme versée est remboursée en entier jusqu’à 7 jours avant, puis à 50 % entre 7 jours et 48 h avant. À moins de 48 h, elle n’est plus remboursée.</li>
+</ul>
+<h2>Cycle de méditation en groupe</h2>
+<ul>
+<li><strong>Annuler.</strong> S’inscrire à un cycle en groupe, c’est s’engager aussi envers les autres. Le groupe est composé pour 8 sessions à dates fixes et a besoin d’au moins 3 participants : un départ tardif se remplace difficilement et peut empêcher le cycle d’avoir lieu. Respecter cet engagement est important, et c’est pourquoi les délais sont plus longs ici. Ils se comptent avant la première session :
+<ul>
+<li>plus de 14 jours avant : remboursement intégral de ce que tu as versé ;</li>
+<li>entre 14 et 7 jours avant : retenue de 25 % du prix (45 €), le reste est remboursé ;</li>
+<li>moins de 7 jours avant, ou cycle commencé : le cycle est dû en entier, solde compris.</li>
+</ul></li>
+<li><strong>Tarif solidaire.</strong> Il s’adresse aux personnes aux études, sans emploi, au CPAS, en incapacité de travail ou avec une petite pension, sans justificatif. Deux places par groupe. Tu paies 1 € en une fois, en arrivant à la première session (ou en chocolat au lait et aux noisettes). Rien n’est versé à l’avance et rien n’est retenu si tu annules : préviens-moi simplement.</li>
+<li><strong>Remplaçant.</strong> Tu peux proposer une personne pour reprendre ta place, avec mon accord et sans frais.</li>
+<li><strong>Absence.</strong> Une session manquée n’est ni remboursée ni reportée.</li>
+<li><strong>Minimum de participants.</strong> Le cycle a lieu à partir de 3 participants. En dessous, je le reporte ou je te propose une autre date ; si cela ne te convient pas, tu es remboursé·e intégralement.</li>
+</ul>
+<h2>Cycle de méditation en individuel</h2>
+<ul>
+<li><strong>Déplacer un rendez-vous.</strong> Sans frais jusqu’à 48 h avant.</li>
+<li><strong>Annuler avant la première session.</strong> Pendant 14 jours, tu peux te rétracter (voir la partie suivante). Après ces 14 jours, la somme versée est remboursée en entier jusqu’à 7 jours avant la première session, puis à 50 % entre 7 jours et 48 h avant. À moins de 48 h, elle n’est plus remboursée.</li>
+<li><strong>Arrêter en cours de cycle.</strong> Tu peux arrêter à tout moment, en me prévenant par écrit. Passé les 14 jours de rétractation, ce que tu as déjà versé n’est pas remboursé et les sessions non suivies ne sont pas reportées. Si tu arrêtes avant d’avoir payé le solde (125 €), il n’est pas dû.</li>
+</ul>
+<p>En groupe comme en individuel, l’étape individuelle avec Breeyana Borum est séparée du cycle et proposée sans frais supplémentaires.</p>
+<h2 id="retractation">Droit de rétractation de 14 jours</h2>
+<ul>
+<li><strong>Il s’applique au cycle individuel de méditation.</strong> Tu as 14 jours à partir de l’e-mail de confirmation pour te rétracter, sans motif, en écrivant à <a href="mailto:ifsu@etik.com">ifsu@etik.com</a>. Tu es remboursé·e sous 14 jours. Si tu souhaites commencer avant la fin de ce délai, tu me le confirmes par écrit : en cas de rétractation, les sessions déjà données restent dues, à 31,25 € l’une (250 € ÷ 8). Ta demande d’inscription, à elle seule, ne vaut pas cette confirmation.</li>
+<li><strong>Il s’applique à la carte 10 + 1.</strong> Tu as 14 jours à partir de l’achat. Les séances déjà suivies sont déduites, à 13,64 € l’une (150 € ÷ 11).</li>
+<li><strong>Il ne s’applique pas aux activités réservées pour une date précise :</strong> cours collectifs, séances privées, ateliers et cycle de méditation en groupe. L’<a href="https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel">article VI.53, 12° du Code de droit économique</a> l’exclut pour les « services liés à des activités de loisirs si le contrat prévoit une date ou une période d’exécution spécifique ». Les délais d’annulation de cette page s’appliquent alors dès la réservation.</li>
+</ul>
+<h2>Si c’est moi qui annule ou reporte</h2>
+<p>Je te propose une autre date. Si elle ne te convient pas, je te rembourse intégralement ce que tu as payé pour les séances non données. En cas d’empêchement de ma part (maladie, décès d’un proche, salle inaccessible), je peux aussi te proposer la séance en visio.</p>
+<h2>Retraite</h2>
+<p>La prochaine retraite aura lieu en 2027 ; les dates, le lieu et le tarif ne sont pas encore fixés. Elle aura ses propres conditions de paiement et d’annulation, communiquées par écrit avant la confirmation de l’inscription. Pour les recevoir, écris à <a href="mailto:ifsu@etik.com">ifsu@etik.com</a>.</p>
+<h2>Utilisation du site</h2>
+<p>Le site est en accès libre. Les informations y sont données de bonne foi et peuvent changer : les horaires et les tarifs en vigueur sont ceux des pages Yoga, Méditation, Ateliers et de l’application de réservation. Le site peut être indisponible temporairement. Je ne suis pas responsable du contenu des sites externes vers lesquels il renvoie.</p>
+<p>Les contenus sont protégés (voir les <a href="mentions-legales.html">mentions légales</a>). Les informations sur le yoga et la méditation ne constituent pas un avis médical. Si une douleur dure, un avis médical reste utile.</p>
 <h2>Garanties et litiges</h2>
-<p>Les garanties légales de conformité s’appliquent à tes achats. En cas de désaccord, écris d’abord à <a href="mailto:ifsu@etik.com">ifsu@etik.com</a> ; à défaut d’accord, tu peux saisir le Service de médiation pour le consommateur (mediationconsommateur.be). Le droit belge s’applique ; les tribunaux belges sont compétents.</p>
-<p>Voir aussi : <a href="confidentialite.html">Confidentialité et cookies</a>.</p>
+<p>Les garanties légales de conformité s’appliquent à tes achats. En cas de désaccord, écris d’abord à <a href="mailto:ifsu@etik.com">ifsu@etik.com</a> : une solution à l’amiable est toujours recherchée. À défaut d’accord, tu peux saisir le Service de médiation pour le consommateur (mediationconsommateur.be). Le droit belge s’applique ; les tribunaux belges sont compétents.</p>
+<p>Voir aussi : <a href="confidentialite.html">Confidentialité et cookies</a>.</p>
+<p class="maj">Dernière mise à jour : décembre 2026.</p>
+</div></div>
+</section>
 
-<p class="maj">Dernière mise à jour : octobre 2026.</p>
-</div></article>
-
-<footer class="footer">
-  <p class="footer-name">IFSU studio</p>
-  <p class="footer-tagline">Marjorie Mathieu · Ath, Hainaut</p>
-  <div class="footer-divider"></div>
-  <div class="footer-contact"><a href="mailto:ifsu@etik.com">ifsu@etik.com</a><br><a href="tel:+32477091803">0477 09 18 03</a></div>
-  <div class="footer-social">
-    <a href="https://facebook.com/IFSU.Yoga.Meditation.Ath" target="_blank" rel="noopener">Facebook</a>
-    <a href="https://mastodon.social/@IFSUYogameditation" target="_blank" rel="noopener">Mastodon</a>
+</main>
+<footer>
+ <div class="wrap">
+  <div class="fgrid">
+   <div>
+    <div class="fbrand"><img src="logo-128.png" width="52" height="52" alt=""><span><b>IFSU studio</b><small>Marjorie Mathieu · Ath, Hainaut</small></span></div>
+    <p class="fabout">Cours collectifs de Viniyoga, séances individuelles et méditation IFSU, au cœur d’Ath.</p>
+    <a class="fcta" href="https://ifsu-equilibre.web.app/">Réserver un cours →</a>
+   </div>
+   <nav aria-label="Pages du site">
+    <h3>Le site</h3>
+    <ul><li><a href="index.html">Accueil</a></li><li><a href="yoga.html">Yoga</a></li><li><a href="meditation.html">Méditation</a></li><li><a href="ateliers.html">Ateliers</a></li><li><a href="carnets.html">Les Carnets</a></li><li><a href="retraite.html">Retraite</a></li></ul>
+   </nav>
+   <div>
+    <h3>Venir et écrire</h3>
+    <address>
+     <span>IFSU studio<br>Rue des Hauts-Degrés 20<br>7800 Ath</span>
+     <a href="mailto:ifsu@etik.com">ifsu@etik.com</a>
+     <span>WhatsApp : 0477 09 18 03</span>
+     <a href="https://www.google.com/maps/search/?api=1&amp;query=Rue+des+Hauts-Degr%C3%A9s+20+7800+Ath">Itinéraire sur la carte</a>
+    </address>
+   </div>
+   <div>
+    <h3>Yoga : horaires des cours</h3>
+    <ul><li>Mardi : 18h30</li><li>Mercredi : 9h00 · 17h30 · 19h30</li><li>Six personnes au plus par cours</li></ul>
+    <h3 style="margin-top:1.6rem">Méditation</h3>
+    <ul><li>Cycle en groupe : jeudi 18h30-20h30 ou samedi 10h-12h</li><li>Groupe en ligne : lundi soir, après le cycle, sans frais supplémentaires</li></ul>
+    <h3 style="margin-top:1.6rem">Suivre</h3>
+    <ul><li><a href="https://facebook.com/IFSU.Yoga.Meditation.Ath" rel="noopener">Facebook</a></li><li><a href="https://mastodon.social/@IFSUYogameditation" rel="noopener">Mastodon</a></li></ul>
+   </div>
   </div>
-  <p class="footer-legal">© 2026 IFSU studio · <a href="https://ifsu-studio.be" style="color:inherit;">ifsu-studio.be</a></p>
-  <p class="footer-legal" style="margin-top:.4rem">Site créé par Marjorie Mathieu, IFSU studio. Toute reproduction du code est interdite.</p>
-  <p class="footer-legal" style="margin-top:.4rem"><a href="mentions-legales.html" style="color:inherit;">Mentions légales</a> · <a href="confidentialite.html" style="color:inherit;">Confidentialité et cookies</a> · <a href="conditions.html" style="color:inherit;">Conditions</a></p>
+  <div class="fbottom">
+   <span>© 2026 IFSU studio · Marjorie Mathieu. Site créé par Marjorie Mathieu, toute reproduction du code est interdite.</span>
+   <nav aria-label="Informations légales"><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Confidentialité et cookies</a><a href="conditions.html">Conditions</a></nav>
+  </div>
+ </div>
 </footer>
-<script>document.getElementById('burger').addEventListener('click',function(){this.classList.toggle('open');document.getElementById('nav-links').classList.toggle('open');});</script>
-<script src="/assets/site-accessibility.js" defer></script>
-</body></html>
+<script src="site.js"></script>
+</body>
+</html>

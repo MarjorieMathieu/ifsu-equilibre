@@ -1,41 +1,111 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Page introuvable — IFSU studio</title>
+<meta name="description" content="Cette page n’existe pas (ou plus). Retrouve l’accueil, le yoga, la méditation ou les carnets.">
+<link rel="icon" type="image/png" href="logo-128.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Literata:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>.skip{position:absolute;left:-999px;top:0;z-index:100;background:var(--ink);color:#fff;padding:.7rem 1rem;border-radius:0 0 12px 0}.skip:focus{left:0}</style>
+<!-- referencement -->
 <meta name="robots" content="noindex">
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="icon" type="image/png" href="/assets/media/favicon-192.png" sizes="192x192">
-<link rel="apple-touch-icon" href="/assets/media/apple-touch-icon.png">
-<link rel="stylesheet" href="/assets/fonts/fonts.css">
-<style>
-:root{--ardoise:#2C3F52;--lin:#F7F3EE;--gold:#7A5F14;}
-*{box-sizing:border-box;margin:0}
-body{background:var(--lin);color:var(--ardoise);font-family:'DM Sans',system-ui,sans-serif;line-height:1.7;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:2rem 1rem}
-main{max-width:34rem}
-h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;font-size:clamp(2rem,6vw,2.8rem);line-height:1.2;margin-bottom:1rem}
-p{margin-bottom:1.4rem}
-ul{list-style:none;padding:0;display:grid;gap:.5rem}
-a{color:var(--ardoise);text-decoration-color:var(--gold);text-underline-offset:4px}
-a:hover{color:var(--gold)}a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
-</style>
-<link rel="stylesheet" href="/assets/site-accessibility.css">
-<link rel="alternate" hreflang="fr" href="https://ifsu-studio.be/404.html">
-<link rel="alternate" hreflang="x-default" href="https://ifsu-studio.be/404.html">
-<link rel="alternate" hreflang="en" href="https://ifsu-studio.be/en/404.html">
+<!-- /referencement -->
 </head>
 <body>
-<main>
-<h1>Cette page n'existe pas (ou plus).</h1>
-<p>L'adresse a changé, ou le lien est ancien. Voici où aller :</p>
-<ul>
-<li><a href="/">Accueil</a></li>
-<li><a href="/yoga.html">Yoga Viniyoga : cours et séances privées</a></li>
-<li><a href="/meditation.html">Méditation védique IFSU</a></li>
-<li><a href="/carnets.html">Les Carnets</a></li>
-<li><a href="mailto:ifsu@etik.com">Écrire à Marjorie</a></li>
-</ul>
+<a class="skip" href="#main">Aller au contenu</a>
+<div id="bar"></div>
+<header id="top">
+ <div class="wrap nav">
+  <a class="brand" href="index.html" aria-label="IFSU studio, accueil">
+   <img src="logo-128.png" width="46" height="46" alt="" style="border-radius:50%">
+   <span>IFSU studio<small>Marjorie Mathieu · Ath</small></span>
+  </a>
+  <nav class="links" id="menu" aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="yoga.html">Yoga</a><a href="meditation.html">Méditation</a><a href="ateliers.html">Ateliers</a><a href="carnets.html">Carnets</a><a href="retraite.html">Retraite</a></nav>
+  <div class="navend">
+   <a class="lang" href="en/404.html" hreflang="en" lang="en" title="English version">EN</a>
+   <a class="btn btn-primary" href="https://ifsu-equilibre.web.app/">Réserver</a>
+   <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+ </div>
+</header>
+<main id="main">
+
+<style>
+#accueil{overflow:hidden;min-height:100svh;display:flex;align-items:center}
+.nf{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(2rem,5vw,4.5rem);align-items:center;position:relative;width:min(1120px,100% - 2.5rem);margin-inline:auto}
+.nf ul{list-style:none;margin:1.6rem 0 0;padding:0;display:grid;gap:.7rem;max-width:420px}
+.nf li a{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.9rem 1.3rem;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--ink);font-weight:600;text-decoration:none;transition:transform .25s,background .25s,box-shadow .25s}
+.nf li a::after{content:"→";color:var(--accent-deep);transition:transform .25s}
+.nf li a:hover{transform:translateX(8px);background:var(--sun-soft);box-shadow:0 18px 30px -22px rgba(68,58,102,.6)}
+.nf li a:hover::after{transform:translateX(4px)}
+.four{position:relative;aspect-ratio:1;width:min(100%,400px);margin-inline:auto;display:grid;place-items:center}
+.four b{position:relative;z-index:2;font:700 clamp(4.5rem,12vw,8rem)/1 var(--f-display);color:var(--ink);letter-spacing:-.04em}
+@media(max-width:860px){.nf{grid-template-columns:1fr}.four{width:min(60%,260px);order:-1}}
+</style>
+<section id="accueil" class="hero1">
+ <div class="b1" data-s=".12"></div><div class="b2" data-s="-.08"></div>
+ <div class="nf">
+  <div>
+   <p class="eyebrow rv">Erreur 404</p>
+   <h1 class="rv" data-d="1">Cette page n’existe <mark>pas (ou plus).</mark></h1>
+   <p class="lead rv" data-d="2">L’adresse a changé, ou le lien est ancien — ça arrive aux meilleurs. Voici où aller :</p>
+   <ul class="rv" data-d="3">
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="yoga.html">Yoga : cours et séances privées</a></li>
+    <li><a href="meditation.html">Méditation</a></li>
+    <li><a href="carnets.html">Les Carnets</a></li>
+    <li><a href="mailto:ifsu@etik.com">Écrire à Marjorie</a></li>
+   </ul>
+  </div>
+  <div class="four" aria-hidden="true">
+   <div class="ring r3"></div><div class="ring r1"></div><div class="ring r2"></div>
+   <b>404</b>
+   <span class="dot d1" data-s=".25"></span><span class="dot d2" data-s="-.18"></span><span class="dot d3" data-s=".15"></span>
+  </div>
+ </div>
+</section>
+
 </main>
-<script src="/assets/site-accessibility.js" defer></script>
+<footer>
+ <div class="wrap">
+  <div class="fgrid">
+   <div>
+    <div class="fbrand"><img src="logo-128.png" width="52" height="52" alt=""><span><b>IFSU studio</b><small>Marjorie Mathieu · Ath, Hainaut</small></span></div>
+    <p class="fabout">Cours collectifs de Viniyoga, séances individuelles et méditation IFSU, au cœur d’Ath.</p>
+    <a class="fcta" href="https://ifsu-equilibre.web.app/">Réserver un cours →</a>
+   </div>
+   <nav aria-label="Pages du site">
+    <h3>Le site</h3>
+    <ul><li><a href="index.html">Accueil</a></li><li><a href="yoga.html">Yoga</a></li><li><a href="meditation.html">Méditation</a></li><li><a href="ateliers.html">Ateliers</a></li><li><a href="carnets.html">Les Carnets</a></li><li><a href="retraite.html">Retraite</a></li></ul>
+   </nav>
+   <div>
+    <h3>Venir et écrire</h3>
+    <address>
+     <span>IFSU studio<br>Rue des Hauts-Degrés 20<br>7800 Ath</span>
+     <a href="mailto:ifsu@etik.com">ifsu@etik.com</a>
+     <span>WhatsApp : 0477 09 18 03</span>
+     <a href="https://www.google.com/maps/search/?api=1&amp;query=Rue+des+Hauts-Degr%C3%A9s+20+7800+Ath">Itinéraire sur la carte</a>
+    </address>
+   </div>
+   <div>
+    <h3>Yoga : horaires des cours</h3>
+    <ul><li>Mardi : 18h30</li><li>Mercredi : 9h00 · 17h30 · 19h30</li><li>Six personnes au plus par cours</li></ul>
+    <h3 style="margin-top:1.6rem">Méditation</h3>
+    <ul><li>Cycle en groupe : jeudi 18h30-20h30 ou samedi 10h-12h</li><li>Groupe en ligne : lundi soir, après le cycle, sans frais supplémentaires</li></ul>
+    <h3 style="margin-top:1.6rem">Suivre</h3>
+    <ul><li><a href="https://facebook.com/IFSU.Yoga.Meditation.Ath" rel="noopener">Facebook</a></li><li><a href="https://mastodon.social/@IFSUYogameditation" rel="noopener">Mastodon</a></li></ul>
+   </div>
+  </div>
+  <div class="fbottom">
+   <span>© 2026 IFSU studio · Marjorie Mathieu. Site créé par Marjorie Mathieu, toute reproduction du code est interdite.</span>
+   <nav aria-label="Informations légales"><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Confidentialité et cookies</a><a href="conditions.html">Conditions</a></nav>
+  </div>
+ </div>
+</footer>
+<script src="site.js"></script>
 </body>
 </html>

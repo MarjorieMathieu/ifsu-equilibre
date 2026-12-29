@@ -1,1326 +1,330 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>Retraite Novembre 2026 — IFSU studio · Koningsteen</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Retraite de méditation et de yoga 2027 · IFSU studio</title>
+<meta name="description" content="La retraite IFSU 2026 est terminée. La prochaine aura lieu en 2027, très certainement un long week-end de quatre jours, du jeudi soir au lundi matin.">
+<link rel="icon" type="image/png" href="logo-128.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Literata:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>.skip{position:absolute;left:-999px;top:0;z-index:100;background:var(--ink);color:#fff;padding:.7rem 1rem;border-radius:0 0 12px 0}.skip:focus{left:0}</style>
+<!-- referencement -->
 <link rel="canonical" href="https://ifsu-studio.be/retraite.html">
-<meta name="description" content="Retraite résidentielle IFSU 23–27 novembre 2026 à Koningsteen. 750€ tout compris. Marjorie & Breeyana.">
-<link rel="stylesheet" href="/assets/fonts/fonts.css">
-<style>
-/* ============================================================
-   IFSU studio — Feuille de style partagée
-   Palette : ardoise / lin / terracotta / gold / anthracite
-   Typo : Cormorant Garamond (titres) + DM Sans (corps)
-   ============================================================ */
-
-
-
-:root {
-  --ardoise:      #4A6274;
-  --ardoise-dark: #2C3F52;
-  --lin:          #F7F3EE;
-  --lin-deep:     #EDE8E0;
-  --terracotta:   #C4714A;
-  --gold:         #C9A84C;
-  --anthracite:   #2C2C2C;
-  --gris-bleuté:  #7A9AB0;
-  --blanc:        #FFFFFF;
-
-  --font-titre: 'Cormorant Garamond', Georgia, serif;
-  --font-corps: 'DM Sans', system-ui, sans-serif;
-
-  --max-w: 860px;
-  --max-w-large: 1100px;
-  --nav-h: 68px;
-}
-
-/* Reset */
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; }
-body {
-  font-family: var(--font-corps);
-  font-weight: 300;
-  color: var(--anthracite);
-  background: var(--lin);
-  font-size: 17px;
-  line-height: 1.7;
-}
-img { display: block; max-width: 100%; }
-a { color: inherit; }
-
-/* ============================================================
-   NAVIGATION
-   ============================================================ */
-
-.nav {
-  position: fixed;
-  top: 0; left: 0; right: 0;
-  height: var(--nav-h);
-  background: var(--ardoise-dark);
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 0 2rem;
-  z-index: 100;
-}
-
-.nav-logo {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  text-decoration: none;
-}
-
-.nav-logo-text {
-  font-family: var(--font-titre);
-  font-size: 1.2rem;
-  font-weight: 400;
-  color: var(--lin);
-  letter-spacing: 0.04em;
-  line-height: 1.2;
-}
-
-.nav-logo-text span {
-  display: block;
-  font-size: 0.7rem;
-  font-family: var(--font-corps);
-  font-weight: 300;
-  color: var(--gris-bleuté);
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-}
-
-.nav-links {
-  display: flex;
-  gap: 2rem;
-  list-style: none;
-}
-
-.nav-links a {
-  font-family: var(--font-corps);
-  font-size: 0.82rem;
-  font-weight: 400;
-  color: var(--lin);
-  text-decoration: none;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  padding-bottom: 2px;
-  border-bottom: 1px solid transparent;
-  transition: border-color 0.2s, color 0.2s;
-}
-
-.nav-links a:hover,
-.nav-links a.active {
-  color: var(--gold);
-  border-bottom-color: var(--gold);
-}
-
-/* Burger */
-.nav-burger {
-  display: none;
-  flex-direction: column;
-  gap: 5px;
-  cursor: pointer;
-  background: none;
-  border: none;
-  padding: 4px;
-}
-.nav-burger span {
-  display: block;
-  width: 24px;
-  height: 1.5px;
-  background: var(--lin);
-  transition: transform 0.3s, opacity 0.3s;
-}
-.nav-burger.open span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
-.nav-burger.open span:nth-child(2) { opacity: 0; }
-.nav-burger.open span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
-
-/* Mobile nav */
-@media (max-width: 700px) {
-  .nav-burger { display: flex; }
-  .nav-links {
-    display: none;
-    position: absolute;
-    top: var(--nav-h);
-    left: 0; right: 0;
-    background: var(--ardoise-dark);
-    flex-direction: column;
-    gap: 0;
-    padding: 0.5rem 0 1rem;
-  }
-  .nav-links.open { display: flex; }
-  .nav-links li { padding: 0; }
-  .nav-links a {
-    display: block;
-    padding: 0.75rem 2rem;
-    border-bottom: none;
-    font-size: 0.9rem;
-  }
-}
-
-/* ============================================================
-   LAYOUT GÉNÉRAL
-   ============================================================ */
-
-.page-body {
-  padding-top: var(--nav-h);
-}
-
-.section {
-  padding: 5rem 2rem;
-}
-
-.section-inner {
-  max-width: var(--max-w);
-  margin: 0 auto;
-}
-
-.section-inner-large {
-  max-width: var(--max-w-large);
-  margin: 0 auto;
-}
-
-.section-label {
-  font-family: var(--font-corps);
-  font-size: 0.72rem;
-  font-weight: 500;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--terracotta);
-  margin-bottom: 1rem;
-}
-
-.section-title {
-  font-family: var(--font-titre);
-  font-size: clamp(2rem, 5vw, 3rem);
-  font-weight: 300;
-  line-height: 1.15;
-  color: var(--ardoise-dark);
-  margin-bottom: 1.5rem;
-}
-
-.section-subtitle {
-  font-family: var(--font-titre);
-  font-size: 1.35rem;
-  font-weight: 400;
-  font-style: italic;
-  color: var(--ardoise);
-  margin-bottom: 2rem;
-  line-height: 1.4;
-}
-
-.section-text {
-  font-size: 1rem;
-  line-height: 1.8;
-  color: #444;
-  margin-bottom: 1.2rem;
-}
-
-/* Séparateur */
-.divider {
-  width: 48px;
-  height: 1px;
-  background: var(--gold);
-  margin: 2.5rem 0;
-}
-
-/* ============================================================
-   HERO
-   ============================================================ */
-
-.hero {
-  background: var(--ardoise-dark);
-  padding: 7rem 2rem 6rem;
-  text-align: center;
-  position: relative;
-  overflow: hidden;
-}
-
-.hero::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(ellipse at 60% 40%, rgba(201,168,76,0.08) 0%, transparent 70%);
-  pointer-events: none;
-}
-
-.hero-emblem {
-  margin: 0 auto 2rem;
-  opacity: 0.9;
-}
-
-.hero-title {
-  font-family: var(--font-titre);
-  font-size: clamp(2.4rem, 6vw, 4rem);
-  font-weight: 300;
-  color: var(--lin);
-  letter-spacing: 0.02em;
-  line-height: 1.1;
-  margin-bottom: 1rem;
-}
-
-.hero-sub {
-  font-family: var(--font-titre);
-  font-size: clamp(1.1rem, 2.5vw, 1.5rem);
-  font-style: italic;
-  color: var(--gris-bleuté);
-  margin-bottom: 2.5rem;
-  font-weight: 300;
-}
-
-.hero-tagline {
-  font-family: var(--font-corps);
-  font-size: 0.85rem;
-  font-weight: 300;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--gold);
-}
-
-/* ============================================================
-   BOUTONS & CTA
-   ============================================================ */
-
-.btn {
-  display: inline-block;
-  font-family: var(--font-corps);
-  font-size: 0.8rem;
-  font-weight: 500;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  text-decoration: none;
-  padding: 0.75rem 1.75rem;
-  border: 1px solid currentColor;
-  transition: background 0.2s, color 0.2s;
-  cursor: pointer;
-}
-
-.btn-terracotta {
-  color: var(--terracotta);
-  border-color: var(--terracotta);
-}
-.btn-terracotta:hover {
-  background: var(--terracotta);
-  color: var(--lin);
-}
-
-.btn-gold {
-  color: var(--gold);
-  border-color: var(--gold);
-}
-.btn-gold:hover {
-  background: var(--gold);
-  color: var(--ardoise-dark);
-}
-
-.btn-ardoise {
-  color: var(--ardoise);
-  border-color: var(--ardoise);
-}
-.btn-ardoise:hover {
-  background: var(--ardoise);
-  color: var(--lin);
-}
-
-.btn-light {
-  color: var(--lin);
-  border-color: rgba(247,243,238,0.4);
-}
-.btn-light:hover {
-  background: rgba(247,243,238,0.1);
-}
-
-/* ============================================================
-   SECTIONS ALTERNÉES (fond clair / fond crème profond)
-   ============================================================ */
-
-.section-alt {
-  background: var(--lin-deep);
-}
-
-.section-dark {
-  background: var(--ardoise-dark);
-  color: var(--lin);
-}
-
-.section-dark .section-title { color: var(--lin); }
-.section-dark .section-text { color: rgba(247,243,238,0.8); }
-.section-dark .section-label { color: var(--gold); }
-
-/* ============================================================
-   GRILLE CARTES
-   ============================================================ */
-
-.cards-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 2rem;
-  margin-top: 3rem;
-}
-
-.card {
-  background: var(--blanc);
-  padding: 2rem;
-  border-top: 2px solid var(--gold);
-}
-
-.card-title {
-  font-family: var(--font-titre);
-  font-size: 1.4rem;
-  font-weight: 400;
-  color: var(--ardoise-dark);
-  margin-bottom: 0.75rem;
-}
-
-.card-text {
-  font-size: 0.9rem;
-  color: #555;
-  line-height: 1.7;
-  margin-bottom: 1.25rem;
-}
-
-/* ============================================================
-   TABLEAU HORAIRES
-   ============================================================ */
-
-.horaires-table {
-  width: 100%;
-  border-collapse: collapse;
-  margin-top: 2rem;
-  font-size: 0.9rem;
-}
-
-.horaires-table th {
-  font-family: var(--font-corps);
-  font-size: 0.72rem;
-  font-weight: 500;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--ardoise);
-  padding: 0.75rem 1rem;
-  border-bottom: 1px solid var(--lin-deep);
-  text-align: left;
-}
-
-.horaires-table td {
-  padding: 1rem 1rem;
-  border-bottom: 1px solid var(--lin-deep);
-  vertical-align: top;
-  color: #444;
-}
-
-.horaires-table tr:last-child td { border-bottom: none; }
-
-.horaires-table .jour {
-  font-weight: 500;
-  color: var(--ardoise-dark);
-  white-space: nowrap;
-}
-
-.horaires-table .tarif {
-  color: var(--terracotta);
-  font-weight: 400;
-}
-
-.horaires-table a {
-  color: var(--ardoise);
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
-@media (max-width: 600px) {
-  .horaires-table thead { display: none; }
-  .horaires-table tr { display: block; padding: 1rem 0; border-bottom: 1px solid var(--lin-deep); }
-  .horaires-table td { display: block; padding: 0.2rem 0; border: none; }
-  .horaires-table td::before {
-    content: attr(data-label) " ";
-    font-weight: 500;
-    color: var(--ardoise);
-    font-size: 0.78rem;
-    letter-spacing: 0.08em;
-  }
-}
-
-/* ============================================================
-   PHOTOS
-   ============================================================ */
-
-.photo-reduced {
-  width: 100%;
-  max-height: 320px;
-  object-fit: cover;
-  display: block;
-}
-
-.photo-reduced-sm {
-  width: 100%;
-  max-height: 280px;
-  object-fit: cover;
-  display: block;
-}
-
-.photo-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1rem;
-  margin-top: 2.5rem;
-}
-
-@media (max-width: 500px) {
-  .photo-grid { grid-template-columns: 1fr; }
-}
-
-/* ============================================================
-   BLOC CITATION
-   ============================================================ */
-
-.citation {
-  border-left: 2px solid var(--gold);
-  padding: 0.5rem 0 0.5rem 1.75rem;
-  margin: 2.5rem 0;
-}
-
-.citation-text {
-  font-family: var(--font-titre);
-  font-size: 1.4rem;
-  font-style: italic;
-  font-weight: 300;
-  line-height: 1.5;
-  color: var(--ardoise);
-}
-
-.citation-source {
-  font-size: 0.8rem;
-  color: var(--gris-bleuté);
-  margin-top: 0.5rem;
-  letter-spacing: 0.08em;
-}
-
-/* ============================================================
-   BLOC INFO (tarifs, logistique)
-   ============================================================ */
-
-.info-bloc {
-  background: var(--blanc);
-  border-top: 2px solid var(--terracotta);
-  padding: 1.75rem 2rem;
-  margin-top: 2rem;
-}
-
-.info-bloc-title {
-  font-family: var(--font-corps);
-  font-size: 0.72rem;
-  font-weight: 500;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
-  color: var(--terracotta);
-  margin-bottom: 1rem;
-}
-
-.info-ligne {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  padding: 0.5rem 0;
-  border-bottom: 1px solid var(--lin-deep);
-  font-size: 0.9rem;
-  gap: 1rem;
-}
-
-.info-ligne:last-child { border-bottom: none; }
-
-.info-ligne-label { color: #555; }
-.info-ligne-valeur { font-weight: 500; color: var(--ardoise-dark); text-align: right; }
-
-/* ============================================================
-   SECTION QUI SUIS-JE
-   ============================================================ */
-
-.qui-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 4rem;
-  align-items: start;
-}
-
-@media (max-width: 680px) {
-  .qui-grid { grid-template-columns: 1fr; gap: 2rem; }
-}
-
-.formation-list {
-  list-style: none;
-  margin-top: 1rem;
-}
-
-.formation-list li {
-  font-size: 0.9rem;
-  color: #555;
-  padding: 0.55rem 0;
-  border-bottom: 1px solid var(--lin-deep);
-  padding-left: 1rem;
-  position: relative;
-  line-height: 1.5;
-}
-
-.formation-list li::before {
-  content: '—';
-  position: absolute;
-  left: 0;
-  color: var(--gold);
-}
-
-/* ============================================================
-   FOOTER
-   ============================================================ */
-
-.footer {
-  background: var(--ardoise-dark);
-  padding: 4rem 2rem 2.5rem;
-  text-align: center;
-}
-
-.footer-emblem {
-  margin: 0 auto 1.5rem;
-  opacity: 0.85;
-}
-
-.footer-name {
-  font-family: var(--font-titre);
-  font-size: 1.4rem;
-  font-weight: 300;
-  color: var(--lin);
-  margin-bottom: 0.25rem;
-}
-
-.footer-tagline {
-  font-family: var(--font-corps);
-  font-size: 0.75rem;
-  font-weight: 300;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--gris-bleuté);
-  margin-bottom: 2rem;
-}
-
-.footer-contact {
-  font-size: 0.9rem;
-  color: rgba(247,243,238,0.75);
-  line-height: 2;
-  margin-bottom: 2rem;
-}
-
-.footer-contact a {
-  color: var(--lin);
-  text-decoration: none;
-}
-
-.footer-contact a:hover { color: var(--gold); }
-
-.footer-social {
-  display: flex;
-  justify-content: center;
-  gap: 1.5rem;
-  margin-bottom: 2.5rem;
-}
-
-.footer-social a {
-  font-family: var(--font-corps);
-  font-size: 0.75rem;
-  font-weight: 400;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--gris-bleuté);
-  text-decoration: none;
-  transition: color 0.2s;
-}
-
-.footer-social a:hover { color: var(--gold); }
-
-.footer-divider {
-  width: 32px;
-  height: 1px;
-  background: rgba(201,168,76,0.3);
-  margin: 0 auto 1.5rem;
-}
-
-.footer-legal {
-  font-size: 0.75rem;
-  color: rgba(122,154,176,0.6);
-  letter-spacing: 0.06em;
-}
-
-/* ============================================================
-   UTILITAIRES
-   ============================================================ */
-
-.text-center { text-align: center; }
-.mt-1 { margin-top: 1rem; }
-.mt-2 { margin-top: 2rem; }
-.mt-3 { margin-top: 3rem; }
-.mb-0 { margin-bottom: 0; }
-
-.hero-retraite-inner{max-width:var(--max-w);margin:0 auto;position:relative;}
-.hero-retraite-date{font-family:var(--font-corps);font-size:.7rem;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:1.25rem;}
-.hero-retraite-title{font-family:var(--font-titre);font-size:clamp(2.8rem,7vw,4.5rem);font-weight:300;color:var(--lin);line-height:1.05;margin-bottom:1rem;}
-.hero-retraite-sub{font-family:var(--font-titre);font-size:1.15rem;font-style:italic;color:var(--gris-bleuté);font-weight:300;margin-bottom:2rem;}
-
-/* Stats visuels */
-.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:3rem 0;border:1px solid var(--lin-deep);}
-@media(max-width:600px){.stats-grid{grid-template-columns:repeat(2,1fr);}}
-.stat-item{padding:2rem 1.5rem;text-align:center;border-right:1px solid var(--lin-deep);}
-.stat-item:last-child{border-right:none;}
-@media(max-width:600px){.stat-item:nth-child(2){border-right:none;}.stat-item:nth-child(3){border-top:1px solid var(--lin-deep);}.stat-item:nth-child(4){border-top:1px solid var(--lin-deep);border-right:none;}}
-.stat-nb{font-family:var(--font-titre);font-size:3rem;font-weight:300;color:var(--ardoise-dark);line-height:1;}
-.stat-label{font-family:var(--font-corps);font-size:.7rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--gris-bleuté);margin-top:.4rem;line-height:1.4;}
-
-/* Intervenantes */
-.intervenantes-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin-top:2.5rem;}
-@media(max-width:600px){.intervenantes-grid{grid-template-columns:1fr;}}
-.intervenante-card{padding:2rem;background:var(--blanc);border-top:2px solid var(--gold);}
-
-/* Ce qu'on pratique — grille 3 colonnes */
-.pratiques-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:2rem;}
-@media(max-width:620px){.pratiques-grid{grid-template-columns:1fr;}}
-.pratique-item{padding:1.5rem;background:var(--blanc);border-left:2px solid var(--gold);}
-.pratique-titre{font-family:var(--font-titre);font-size:1.05rem;font-weight:400;color:var(--ardoise-dark);margin-bottom:.4rem;}
-.pratique-text{font-size:.85rem;color:#555;line-height:1.6;}
-
-/* Journée type */
-.journee-grid{display:grid;grid-template-columns:80px 1fr;gap:0;}
-.journee-heure{font-family:var(--font-corps);font-size:.78rem;font-weight:500;color:var(--gold);padding:.6rem 1rem .6rem 0;border-right:1px solid var(--lin-deep);white-space:nowrap;}
-.journee-activite{font-size:.88rem;color:#555;padding:.6rem 0 .6rem 1rem;border-bottom:1px solid var(--lin-deep);}
-.journee-activite:last-child{border-bottom:none;}
-
-/* Photos lieu — grille 2×2 */
-.photos-grid{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin:2rem 0;}
-@media(max-width:500px){.photos-grid{grid-template-columns:1fr;}}
-.photos-grid img{width:100%;height:240px;object-fit:cover;object-position:center;display:block;}
-
-/* Témoignage Marjorie */
-.temoignage-bloc{background:var(--ardoise);padding:3rem 2.5rem;position:relative;}
-.temoignage-bloc::before{content:'"';font-family:var(--font-titre);font-size:8rem;color:var(--gold);opacity:.2;position:absolute;top:-1rem;left:1.5rem;line-height:1;}
-/* ============================================================
-   RETRAITE — styles supplémentaires
-   ============================================================ */
-
-/* Hero retraite */
-.hero-retraite {
-  background: var(--ardoise-dark) url("assets/media/retraite-img-1.webp") center / cover no-repeat;
-  padding: 7rem 2rem 5rem;
-  text-align: center;
-  position: relative;
-  overflow: hidden;
-}
-.hero-retraite::before {
-  content: '';
-  position: absolute; inset: 0;
-  background: radial-gradient(ellipse at 50% 45%, rgba(44,63,82,.9) 0%, rgba(44,63,82,.76) 55%, rgba(44,63,82,.58) 100%);
-  pointer-events: none;
-}
-.hero-retraite-inner { position: relative; max-width: 700px; margin: 0 auto; }
-.hero-eyebrow {
-  font-family: var(--font-corps);
-  font-size: .85rem;
-  letter-spacing: .12em;
-  text-transform: uppercase;
-  color: var(--gold);
-  margin-bottom: 1.5rem;
-}
-.hero-title {
-  font-family: var(--font-titre);
-  font-size: clamp(2.8rem, 6vw, 4.5rem);
-  font-weight: 300;
-  color: var(--lin);
-  line-height: 1.1;
-  margin-bottom: 1.5rem;
-}
-.hero-title em { color: var(--gold); font-style: italic; }
-.hero-sub {
-  color: rgba(247,243,238,.75);
-  font-size: 1.1rem;
-  line-height: 1.7;
-  margin-bottom: 2.5rem;
-  max-width: 560px;
-  margin-left: auto; margin-right: auto;
-}
-
-/* Buttons */
-.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem 1rem;justify-content:center}
-.hero-actions .btn-primary,.hero-actions .btn-day{text-align:center}
-@media (max-width:560px){.hero-actions{flex-direction:column;align-items:stretch;max-width:20rem;margin:0 auto}}
-.btn-day{display:inline-block;padding:1rem 1.8rem;border:1px solid #E8E2D8;color:#F7F3EE;text-decoration:none;font-size:.9rem;letter-spacing:.08em;text-transform:uppercase;transition:background .2s,color .2s}
-.btn-day:hover{background:#F7F3EE;color:#2C3F52}
-.btn-day:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
-.hero-day{font-size:.88rem;line-height:1.6;color:#E8E2D8;margin:1.2rem auto 0;max-width:30rem}
-.btn-primary {
-  display: inline-block;
-  background: var(--terracotta);
-  color: #fff;
-  padding: .9rem 2.2rem;
-  font-family: var(--font-corps);
-  font-size: .9rem;
-  letter-spacing: .08em;
-  text-transform: uppercase;
-  text-decoration: none;
-  transition: background .2s;
-}
-.btn-primary:hover { background: #b5623d; }
-.btn-primary.btn-large { padding: 1.1rem 2.8rem; font-size: 1rem; }
-.btn-secondary {
-  display: inline-block;
-  border: 1px solid rgba(247,243,238,.4);
-  color: var(--lin);
-  padding: .9rem 2.2rem;
-  font-family: var(--font-corps);
-  font-size: .9rem;
-  letter-spacing: .08em;
-  text-transform: uppercase;
-  text-decoration: none;
-  transition: border-color .2s;
-}
-.btn-secondary:hover { border-color: var(--lin); }
-
-/* Section helpers */
-.section-lin { background: var(--lin); padding: 5rem 2rem; }
-.section-ardoise { background: var(--ardoise-dark); padding: 5rem 2rem; color: var(--lin); }
-.section-ardoise-light { background: var(--ardoise); padding: 5rem 2rem; color: var(--lin); }
-.section-terracotta-light { background: #f5ece8; padding: 5rem 2rem; }
-.container-narrow { max-width: var(--max-w); margin: 0 auto; }
-.section-title { font-family: var(--font-titre); font-size: clamp(2rem, 4vw, 3rem); font-weight: 300; color: var(--ardoise-dark); margin-bottom: 1.5rem; }
-.section-title-light { font-family: var(--font-titre); font-size: clamp(2rem, 4vw, 3rem); font-weight: 300; color: var(--lin); margin-bottom: 1.5rem; }
-.section-chapeau { font-size: 1.1rem; color: var(--ardoise); margin-bottom: 2.5rem; max-width: 600px; }
-
-/* Intro */
-.intro-lead { font-family: var(--font-titre); font-size: clamp(1.4rem, 3vw, 2rem); font-style: italic; color: var(--ardoise); margin-bottom: 1.5rem; line-height: 1.4; }
-
-/* Stats */
-.stats-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; margin-top: 3rem; border-top: 1px solid rgba(74,98,116,.2); padding-top: 2.5rem; }
-@media (max-width: 600px) { .stats-row { grid-template-columns: repeat(2, 1fr); } }
-.stat-item { text-align: center; }
-.stat-number { display: block; font-family: var(--font-titre); font-size: 2.8rem; font-weight: 300; color: var(--terracotta); line-height: 1; }
-.stat-label { display: block; font-size: .8rem; letter-spacing: .1em; text-transform: uppercase; color: var(--ardoise); margin-top: .4rem; }
-
-/* Intervenantes */
-.intervenantes-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 2rem; }
-@media (max-width: 640px) { .intervenantes-grid { grid-template-columns: 1fr; } }
-.intervenante-card { display: flex; gap: 1.5rem; align-items: flex-start; background: rgba(247,243,238,.06); padding: 2rem; }
-.intervenante-initiale { width: 52px; height: 52px; border-radius: 50%; background: var(--gold); color: var(--ardoise-dark); display: flex; align-items: center; justify-content: center; font-family: var(--font-titre); font-size: 1.6rem; font-weight: 300; flex-shrink: 0; }
-.intervenante-nom { font-family: var(--font-titre); font-size: 1.4rem; font-weight: 400; color: var(--lin); margin-bottom: .25rem; }
-.intervenante-role { font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; color: var(--gold); margin-bottom: .75rem; }
-.intervenante-content p { color: rgba(247,243,238,.82); font-size: .95rem; line-height: 1.65; }
-.intervenantes-note { margin-top: 2rem; color: rgba(247,243,238,.65); font-size: .9rem; font-style: italic; text-align: center; }
-
-/* Pratiques */
-.pratiques-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 1rem; }
-@media (max-width: 640px) { .pratiques-grid { grid-template-columns: 1fr; } }
-.pratique-item { display: flex; gap: 1rem; align-items: flex-start; padding: 1.5rem; background: rgba(74,98,116,.06); }
-.pratique-icon { color: var(--terracotta); font-size: 1.2rem; flex-shrink: 0; margin-top: .1rem; }
-.pratique-item h4 { font-family: var(--font-titre); font-size: 1.15rem; color: var(--ardoise-dark); margin-bottom: .4rem; }
-.pratique-item p { font-size: .92rem; color: #555; line-height: 1.6; }
-
-/* Programme tableau */
-.programme-tableau { margin-top: 2rem; }
-.prog-ligne { display: flex; gap: 1.5rem; padding: .75rem 0; border-bottom: 1px solid rgba(247,243,238,.12); align-items: baseline; }
-.prog-heure { font-family: var(--font-titre); font-size: 1.1rem; color: var(--gold); min-width: 70px; flex-shrink: 0; }
-.prog-activite { color: rgba(247,243,238,.88); font-size: .95rem; }
-.prog-activite em { color: rgba(247,243,238,.55); font-style: italic; font-size: .88rem; }
-.prog-note { margin-top: 1.5rem; color: rgba(247,243,238,.55); font-size: .88rem; font-style: italic; }
-
-/* Lieu */
-.lieu-features { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; margin: 2rem 0; }
-@media (max-width: 560px) { .lieu-features { grid-template-columns: 1fr; } }
-.lieu-feature { display: flex; gap: 1rem; align-items: flex-start; background: rgba(74,98,116,.06); padding: 1.2rem; }
-.lieu-icon { font-size: 1.4rem; flex-shrink: 0; }
-.lieu-feature p { font-size: .92rem; color: #555; line-height: 1.5; }
-.lieu-link { margin-top: 1.5rem; text-align: center; }
-.lieu-link a { color: var(--ardoise); text-decoration: none; border-bottom: 1px solid var(--ardoise); font-size: .9rem; }
-
-/* Débutants */
-.debutant-points { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; margin-top: 2rem; }
-@media (max-width: 500px) { .debutant-points { grid-template-columns: 1fr; } }
-.debutant-point { display: flex; align-items: center; gap: .75rem; background: rgba(196,113,74,.1); padding: 1rem 1.2rem; font-size: .92rem; color: var(--ardoise-dark); }
-
-/* Témoignage */
-.temoignage-texte { font-family: var(--font-titre); font-size: 1.2rem; font-style: italic; color: rgba(247,243,238,.9); line-height: 1.7; margin-bottom: 1rem; }
-.temoignage-signature { font-family: 'Kalam', var(--font-titre); color: var(--gold); font-size: 1.2rem; letter-spacing: .02em; margin-top: 1.5rem; }
-
-/* FAQ */
-.faq-liste { margin-top: 2rem; }
-.faq-item { border-bottom: 1px solid rgba(74,98,116,.2); }
-.faq-question { padding: 1.2rem 0; cursor: pointer; font-family: var(--font-corps); font-size: 1rem; color: var(--ardoise-dark); list-style: none; display: flex; justify-content: space-between; align-items: center; }
-.faq-question::-webkit-details-marker { display: none; }
-.faq-question::after { content: '+'; font-size: 1.3rem; color: var(--terracotta); flex-shrink: 0; }
-.faq-item[open] .faq-question::after { content: '−'; }
-.faq-reponse { padding: 0 0 1.2rem; color: #555; font-size: .95rem; line-height: 1.7; }
-
-/* Tarif */
-.tarif-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin: 2rem 0; }
-@media (max-width: 560px) { .tarif-cards { grid-template-columns: 1fr; } }
-.tarif-card { background: rgba(247,243,238,.06); padding: 2rem; position: relative; }
-.tarif-card--principal { border: 1px solid var(--gold); }
-.tarif-badge { position: absolute; top: -1px; right: 1.5rem; background: var(--gold); color: var(--ardoise-dark); font-size: .7rem; letter-spacing: .1em; text-transform: uppercase; padding: .3rem .8rem; }
-.tarif-formule { font-family: var(--font-titre); font-size: 1.4rem; color: var(--lin); margin-bottom: .4rem; }
-.tarif-duree { font-size: .82rem; color: rgba(247,243,238,.55); margin-bottom: 1.2rem; letter-spacing: .05em; }
-.tarif-prix { font-family: var(--font-titre); font-size: 3rem; font-weight: 300; color: var(--gold); line-height: 1; margin-bottom: .5rem; }
-.tarif-par { font-size: 1.2rem; }
-.tarif-detail { font-size: .82rem; color: rgba(247,243,238,.6); }
-.tarif-note { color: rgba(247,243,238,.65); font-size: .9rem; margin-bottom: 2rem; }
-.cta-bloc { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 1rem; }
-.cta-note { font-size: .85rem; color: rgba(247,243,238,.5); font-style: italic; }
-
-/* Footer */
-.footer { background: var(--ardoise-dark); padding: 2.5rem 2rem; }
-.footer-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
-.footer-logo { display: flex; align-items: center; gap: .75rem; color: var(--lin); font-size: .9rem; }
-.footer-copy { color: rgba(247,243,238,.45); font-size: .8rem; }
-.footer-copy a { color: rgba(247,243,238,.6); text-decoration: none; }
-
-/* Visuels retraite */
-.retraite-video { max-width: 520px; margin: 2.5rem auto; }
-.retraite-video video { display: block; width: 100%; aspect-ratio: 1 / 1; background: var(--ardoise-dark); }
-.retraite-photo { margin: 0 0 2.5rem; }
-.retraite-photo img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: center 40%; }
-</style>
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="icon" type="image/png" href="/assets/media/favicon-192.png" sizes="192x192">
-<link rel="apple-touch-icon" href="/assets/media/apple-touch-icon.png">
+<link rel="alternate" hreflang="fr" href="https://ifsu-studio.be/retraite.html">
+<link rel="alternate" hreflang="en" href="https://ifsu-studio.be/en/retraite.html">
+<link rel="alternate" hreflang="x-default" href="https://ifsu-studio.be/retraite.html">
 <meta property="og:type" content="website">
-<meta property="og:locale" content="fr_BE">
 <meta property="og:site_name" content="IFSU studio">
-<meta property="og:title" content="Retraite Novembre 2026 — IFSU studio · Koningsteen">
-<meta property="og:description" content="Retraite résidentielle IFSU 23–27 novembre 2026 à Koningsteen. 750€ tout compris. Marjorie &amp; Breeyana.">
+<meta property="og:locale" content="fr_BE">
+<meta property="og:title" content="Retraite de méditation et de yoga 2027 · IFSU studio">
+<meta property="og:description" content="La retraite IFSU 2026 est terminée. La prochaine aura lieu en 2027, très certainement un long week-end de quatre jours, du jeudi soir au lundi matin.">
 <meta property="og:url" content="https://ifsu-studio.be/retraite.html">
-<meta property="og:image" content="https://ifsu-studio.be/assets/media/og-image.jpg">
+<meta property="og:image" content="https://ifsu-studio.be/partage-meditation.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<style id="lang-flag-css">
-.lang-flag{display:flex;align-items:center;gap:.5rem;margin-left:1.4rem;padding:.3rem .6rem;border:1px solid rgba(255,255,255,.45);border-radius:6px;color:#fff;text-decoration:none;font:600 .72rem/1 'DM Sans',system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;flex:none;opacity:1;transition:background .2s,border-color .2s}
-.lang-flag:hover{background:rgba(255,255,255,.14);border-color:#C9A84C}
-@media(max-width:1100px){.lang-flag span{display:none}.lang-flag{padding:.3rem;margin-left:.8rem}[class*="nav-links"]{gap:1.1rem!important}}
-@media(max-width:900px){.lang-flag{order:2;margin-left:auto;margin-right:.6rem}[class*="burger"]{order:3}}
-@media(min-width:701px) and (max-width:900px){.nav-reserve ~ .lang-flag{margin-left:0}.site-nav:has(.nav-reserve) .site-nav-links{gap:.55rem!important}.site-nav:has(.nav-reserve) .site-nav-links a{font-size:.6rem!important;letter-spacing:.06em!important}.site-nav:has(.nav-reserve) .site-nav-logo{min-width:0}}
-@media(max-width:520px){.nav-reserve{margin-right:.5rem!important;padding:.5rem .65rem!important;letter-spacing:.06em!important}}
-</style>
-<link rel="stylesheet" href="/assets/site-accessibility.css">
-<link rel="alternate" hreflang="fr" href="https://ifsu-studio.be/retraite.html">
-<link rel="alternate" hreflang="x-default" href="https://ifsu-studio.be/retraite.html">
-<link rel="alternate" hreflang="en" href="https://ifsu-studio.be/en/retraite.html">
-</head>
-<body class="page-body">
-
-<nav class="nav">
-  <a href="/" class="nav-logo">
-    <svg width="36" height="36" viewBox="0 0 56 56" xmlns="http://www.w3.org/2000/svg">
-      <circle cx="28" cy="28" r="26" fill="none" stroke="#C9A84C" stroke-width="0.8" opacity="0.9"/>
-      <circle cx="28" cy="28" r="21" fill="none" stroke="#C9A84C" stroke-width="0.8" opacity="0.8"/>
-      <circle cx="28" cy="28" r="16" fill="none" stroke="#C9A84C" stroke-width="0.8" opacity="0.7"/>
-      <circle cx="28" cy="28" r="11" fill="none" stroke="#C9A84C" stroke-width="0.8" opacity="0.6"/>
-      <circle cx="28" cy="28" r="6" fill="none" stroke="#C9A84C" stroke-width="0.8" opacity="0.5"/>
-      <circle cx="28" cy="2" r="2.2" fill="#C9A84C" opacity="0.75"/><circle cx="47.5" cy="9.5" r="2.2" fill="#C9A84C" opacity="0.75"/>
-      <circle cx="54" cy="28" r="2.2" fill="#C9A84C" opacity="0.75"/><circle cx="47.5" cy="46.5" r="2.2" fill="#C9A84C" opacity="0.75"/>
-      <circle cx="28" cy="54" r="2.2" fill="#C9A84C" opacity="0.75"/><circle cx="8.5" cy="46.5" r="2.2" fill="#C9A84C" opacity="0.75"/>
-      <circle cx="2" cy="28" r="2.2" fill="#C9A84C" opacity="0.75"/><circle cx="8.5" cy="9.5" r="2.2" fill="#C9A84C" opacity="0.75"/>
-      <defs><linearGradient id="fg" x1="0" y1="1" x2="0" y2="0"><stop offset="0%" stop-color="#C4714A"/><stop offset="100%" stop-color="#F0EAE0"/></linearGradient></defs>
-      <ellipse cx="28" cy="26" rx="3" ry="5" fill="url(#fg)" opacity="0.9"/>
-    </svg>
-    <div class="nav-logo-text">IFSU studio<span>Yoga &amp; méditation</span></div>
-  </a>
-  <button class="nav-burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
-  <ul class="nav-links" id="nav-links">
-    <li><a href="/">Accueil</a></li>
-    <li><a href="yoga.html">Yoga</a></li>
-    <li><a href="meditation.html">Méditation</a></li>
-    <li><a href="carnets.html">Carnets</a></li>
-    <li><a href="ateliers.html">Ateliers</a></li>
-    <li><a href="retraite.html" class="active">Retraite</a></li>
-  </ul>
-  <a class="lang-flag" href="/en/retraite.html" hreflang="en" lang="en" title="English version" aria-label="English version"><svg viewBox="0 0 60 40" width="30" height="20" aria-hidden="true" focusable="false" style="display:block;border-radius:3px"><clipPath id="ukc"><rect width="60" height="40" rx="3"/></clipPath><g clip-path="url(#ukc)"><rect width="60" height="40" fill="#012169"/><path d="M0,0L60,40M60,0L0,40" stroke="#fff" stroke-width="8"/><path d="M0,0L60,40M60,0L0,40" stroke="#C8102E" stroke-width="3"/><path d="M30,0V40M0,20H60" stroke="#fff" stroke-width="13"/><path d="M30,0V40M0,20H60" stroke="#C8102E" stroke-width="7"/></g></svg><span>EN</span></a>
-  
-  
-</nav>
-
-
-<!-- HERO -->
-<section class="hero-retraite">
-  <div class="hero-retraite-inner">
-    <p class="hero-eyebrow">23 – 27 novembre 2026 · Koningsteen, Belgique</p>
-    <h1 class="hero-title">Cinq jours pour<br><em>retrouver le fil.</em></h1>
-    <p class="hero-sub">Une immersion dans les pratiques IFSU : corps, souffle, silence, dans un lieu conçu pour ça.</p>
-    <div class="hero-actions">
-      <a href="#tarif" class="btn-primary">Les 5 jours&nbsp;· 750&nbsp;€</a>
-      <a href="#tarif" class="btn-day">Une seule journée&nbsp;· 150&nbsp;€</a>
-    </div>
-    <p class="hero-day">Hébergement et repas compris dans les deux cas. Une journée : mardi, mercredi ou jeudi, selon les disponibilités. Arrivée à 8 h 45 ; la formule comprend les repas du jour, la nuit sur place et le petit-déjeuner du lendemain.</p>
-  </div>
-</section>
-
-<!-- INTRO -->
-<section class="section-intro section-lin">
-  <div class="container-narrow">
-    <p class="intro-lead">Cinq jours pour prendre le temps de pratiquer, de ralentir et d'installer des repères à retrouver chez soi.</p>
-    <p>Les pratiques IFSU — méditation védique, yoga, chanting, satsang — ne s'expliquent pas bien en une phrase. Elles se vivent. Cette retraite existe pour ça : te donner le temps, l'espace et l'encadrement pour les expérimenter de l'intérieur.</p>
-    <p>Débutants complets bienvenus. Aucun prérequis. On part de zéro si nécessaire.</p>
-
-    <!-- Vidéo de présentation -->
-    <figure class="retraite-video">
-      <video controls playsinline preload="metadata" src="assets/media/retraite-video-1.mp4" poster="assets/media/retraite-img-2.webp" aria-label="Présentation de la retraite, 26 secondes">
-      </video>
-    </figure>
-
-    <!-- Stats -->
-    <div class="stats-row">
-      <div class="stat-item">
-        <span class="stat-number">5</span>
-        <span class="stat-label">jours complets</span>
-      </div>
-      <div class="stat-item">
-        <span class="stat-number">20</span>
-        <span class="stat-label">places maximum</span>
-      </div>
-      <div class="stat-item">
-        <span class="stat-number">750 €</span>
-        <span class="stat-label">tout compris</span>
-      </div>
-      <div class="stat-item">
-        <span class="stat-number">2</span>
-        <span class="stat-label">enseignantes IFSU</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- INTERVENANTES -->
-<section class="section-ardoise">
-  <div class="container-narrow">
-    <h2 class="section-title-light">Qui anime la retraite</h2>
-
-    <div class="intervenantes-grid">
-      <div class="intervenante-card">
-        <div class="intervenante-initiale">M</div>
-        <div class="intervenante-content">
-          <h3 class="intervenante-nom">Marjorie (Margy)</h3>
-          <p class="intervenante-role">Yoga &amp; méditation · Belgique francophone</p>
-          <p>15 ans de yoga, Viniyoga d'après l'enseignement de Krishnamacharya et Desikachar. Co-responsable IFSU Belgique. Enseigne à Ath depuis 2014 — yoga anatomiquement précis, méditation védique IFSU, approche concrète sans jargon.</p>
-        </div>
-      </div>
-
-      <div class="intervenante-card">
-        <div class="intervenante-initiale">B</div>
-        <div class="intervenante-content">
-          <h3 class="intervenante-nom">Breeyana Borum</h3>
-          <p class="intervenante-role">Enseignante IFSU · Bilingue FR/EN</p>
-          <p>Installée en Belgique depuis de nombreuses années (originaire du Danemark). Gururaj Ananda Yogi lui a personnellement demandé d'enseigner en Belgique — une transmission directe, rare. Co-anime les satsangs et sessions de méditation au sein de la communauté IFSU internationale.</p>
-        </div>
-      </div>
-    </div>
-
-    <p class="intervenantes-note">Deux approches complémentaires, une même transmission. La retraite se déroule en français et en anglais.</p>
-  </div>
-</section>
-
-<!-- CE QU'ON PRATIQUE -->
-<section class="section-lin">
-  <div class="container-narrow">
-    <h2 class="section-title">Ce qu'on pratique</h2>
-    <p class="section-chapeau">Pas un menu découverte. Un programme structuré, construit sur 50 ans de transmission IFSU. Chaque pratique a une fonction. Ensemble, elles forment quelque chose de cohérent.</p>
-
-    <figure class="retraite-photo">
-      <img src="assets/media/retraite-img-3.webp" alt="Groupe assis en cercle autour d'une bougie, pendant une séance de méditation" loading="lazy" width="1080" height="1080">
-    </figure>
-
-    <div class="pratiques-grid">
-      <div class="pratique-item">
-        <div class="pratique-icon">◎</div>
-        <div>
-          <h4>Méditation védique IFSU</h4>
-          <p>La technique centrale. Mantra personnel, pratique assise, silence intérieur progressif.</p>
-        </div>
-      </div>
-      <div class="pratique-item">
-        <div class="pratique-icon">◎</div>
-        <div>
-          <h4>Yoga &amp; pratiques personnelles</h4>
-          <p>Séquences adaptées à chaque corps. Postures, respiration, étirements — du concret, pas du spectacle.</p>
-        </div>
-      </div>
-      <div class="pratique-item">
-        <div class="pratique-icon">◎</div>
-        <div>
-          <h4>Chanting &amp; méditation au gong</h4>
-          <p>Chant de mantra en groupe. Concentration sonore. Un outil de présence que beaucoup découvrent ici pour la première fois — et qu'ils reprennent chez eux.</p>
-        </div>
-      </div>
-      <div class="pratique-item">
-        <div class="pratique-icon">◎</div>
-        <div>
-          <h4>Satsangs Gururaj</h4>
-          <p>Écoute d'enregistrements audio/vidéo de Gururaj Ananda Yogi suivis d'échanges en groupe. Le cœur philosophique de la retraite.</p>
-        </div>
-      </div>
-      <div class="pratique-item">
-        <div class="pratique-icon">◎</div>
-        <div>
-          <h4>Yoga Nidra &amp; relaxation profonde</h4>
-          <p>Relaxation guidée des couches du corps. Visualisation, Tratak (fixation à la bougie), relaxation des chakras. Le corps apprend à lâcher sans effort.</p>
-        </div>
-      </div>
-      <div class="pratique-item">
-        <div class="pratique-icon">◎</div>
-        <div>
-          <h4>Marche silencieuse</h4>
-          <p>Chaque matin, avant les pratiques. Cadre verdoyant de Koningsteen. Le silence partagé crée quelque chose que les mots décrivent mal.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- JOURNÉE TYPE -->
-<section class="section-ardoise-light">
-  <div class="container-narrow">
-    <h2 class="section-title">Une journée, concrètement</h2>
-    <p class="section-chapeau">Le programme alterne les pratiques et les pauses, avec des adaptations selon les besoins du groupe. Tu peux prendre le temps de te reposer.</p>
-
-    <div class="programme-tableau">
-      <div class="prog-ligne">
-        <span class="prog-heure">07 h 15</span>
-        <span class="prog-activite">Pratiques personnelles ou yoga</span>
-      </div>
-      <div class="prog-ligne">
-        <span class="prog-heure">08 h 00</span>
-        <span class="prog-activite">Petit-déjeuner <em>(silence certains matins)</em></span>
-      </div>
-      <div class="prog-ligne">
-        <span class="prog-heure">09 h 00</span>
-        <span class="prog-activite">Marche silencieuse</span>
-      </div>
-      <div class="prog-ligne">
-        <span class="prog-heure">09 h 30</span>
-        <span class="prog-activite">Pratique de groupe — chanting, méditation, gong</span>
-      </div>
-      <div class="prog-ligne">
-        <span class="prog-heure">11 h 00</span>
-        <span class="prog-activite">Pause thé / café</span>
-      </div>
-      <div class="prog-ligne">
-        <span class="prog-heure">11 h 30</span>
-        <span class="prog-activite">Satsang ou activité complémentaire</span>
-      </div>
-      <div class="prog-ligne">
-        <span class="prog-heure">13 h 00</span>
-        <span class="prog-activite">Déjeuner</span>
-      </div>
-      <div class="prog-ligne">
-        <span class="prog-heure">14 h 00</span>
-        <span class="prog-activite">Visualisation, Tratak ou relaxation des chakras</span>
-      </div>
-      <div class="prog-ligne">
-        <span class="prog-heure">15 h 00</span>
-        <span class="prog-activite">Pause thé / café</span>
-      </div>
-      <div class="prog-ligne">
-        <span class="prog-heure">15 h 30</span>
-        <span class="prog-activite">Satsang ou pratique de groupe</span>
-      </div>
-      <div class="prog-ligne">
-        <span class="prog-heure">17 h 00</span>
-        <span class="prog-activite">Yoga Nidra ou questions / échanges</span>
-      </div>
-      <div class="prog-ligne">
-        <span class="prog-heure">18 h 30</span>
-        <span class="prog-activite">Dîner</span>
-      </div>
-      <div class="prog-ligne">
-        <span class="prog-heure">20 h 00</span>
-        <span class="prog-activite">Satsang du soir, communion ou soirée libre</span>
-      </div>
-    </div>
-
-    <p class="prog-note">Programme indicatif — il respire selon les jours et les besoins du groupe. La dernière soirée accueille la Communion (cérémonie IFSU) et, pour les couche-tard, le Midnight Special.</p>
-  </div>
-</section>
-
-<!-- LE LIEU -->
-<section class="section-lin">
-  <div class="container-narrow">
-    <h2 class="section-title">Koningsteen</h2>
-    <p class="section-chapeau">Kapelle-op-den-Bos, entre Bruxelles et Anvers. Un centre établi depuis 25 ans, conçu pour les retraites résidentielles. Pas un Airbnb improvisé.</p>
-
-    <div class="lieu-features">
-      <div class="lieu-feature">
-        <span class="lieu-icon">🌿</span>
-        <p>Cadre verdoyant, calme, propice au recueillement</p>
-      </div>
-      <div class="lieu-feature">
-        <span class="lieu-icon">🏠</span>
-        <p>Hébergement sur place — chambres individuelles et partagées</p>
-      </div>
-      <div class="lieu-feature">
-        <span class="lieu-icon">🍽️</span>
-        <p>Repas inclus — préparés sur place, adaptés aux régimes</p>
-      </div>
-      <div class="lieu-feature">
-        <span class="lieu-icon">📍</span>
-        <p>Accessible depuis Bruxelles, Anvers, Gand en moins d'une heure</p>
-      </div>
-    </div>
-
-    <div class="photos-grid">
-      <img src="https://koningsteen.be/wp-content/uploads/2022/01/koningsteen-retraite-yoga-2.jpg" alt="Centre Koningsteen" onerror="this.style.display='none'">
-      <img src="assets/media/retraite-img-4.jpg" alt="Sentier couvert de feuilles d'automne dans les bois" loading="lazy" width="300" height="168">
-    </div>
-
-    <p class="lieu-link"><a href="https://koningsteen.be" target="_blank" rel="noopener">koningsteen.be →</a></p>
-  </div>
-</section>
-
-<!-- DÉBUTANTS -->
-<section class="section-terracotta-light">
-  <div class="container-narrow">
-    <h2 class="section-title">Tu débutes ? Parfait.</h2>
-    <p>Cette retraite accueille des gens qui pratiquent depuis 20 ans et des gens qui n'ont jamais médité de leur vie. Les deux coexistent bien.</p>
-    <p>À ton arrivée, tu reçois une introduction séparée au chanting, au mantra et au Tratak — avec des fiches pratiques. On te distribue aussi une carte de respiration carrée, pour les moments où tu ne saurais pas quoi faire de tes mains.</p>
-    <p>Tu ne seras jamais laissé seul face au groupe sans savoir ce qui se passe. Jamais.</p>
-
-    <div class="debutant-points">
-      <div class="debutant-point">✓ Briefing d'accueil dédié aux nouveaux</div>
-      <div class="debutant-point">✓ Fiches explicatives sur chaque pratique</div>
-      <div class="debutant-point">✓ Accompagnement individuel tout au long</div>
-      <div class="debutant-point">✓ Aucune performance attendue — aucune</div>
-    </div>
-  </div>
-</section>
-
-<!-- TÉMOIGNAGE MARJORIE -->
-<section class="section-ardoise">
-  <div class="container-narrow">
-    <div class="temoignage-bloc">
-      <p class="temoignage-texte">J'ai regardé mon agenda trois fois avant de me décider à organiser cette retraite. Pas parce que j'avais des doutes sur ce qu'on allait y faire — mais parce que je sais ce que cinq jours ensemble peuvent produire, et je voulais que ce soit juste.</p>
-      <p class="temoignage-texte">Ce qui m'importe ici, ce n'est pas de te transformer en méditant chevronné en une semaine. C'est de te transmettre des pratiques que tu pourras retrouver chez toi, même après une longue journée.</p>
-      <p class="temoignage-signature">— Marjorie (Margy)</p>
-    </div>
-  </div>
-</section>
-
-<!-- FAQ -->
-<section class="section-lin">
-  <div class="container-narrow">
-    <h2 class="section-title">Questions fréquentes</h2>
-
-    <div class="faq-liste">
-      <details class="faq-item">
-        <summary class="faq-question">Est-ce que je dois savoir méditer avant de venir ?</summary>
-        <p class="faq-reponse">Non. Zéro prérequis. Les débutants complets sont accueillis avec un briefing séparé à l'arrivée. Si tu as une pratique existante, elle ne sera pas ignorée non plus.</p>
-      </details>
-
-      <details class="faq-item">
-        <summary class="faq-question">La retraite est-elle religieuse ?</summary>
-        <p class="faq-reponse">Non. La méditation IFSU repose sur des techniques — pas sur une croyance. Les satsangs de Gururaj Ananda Yogi abordent des questions de fond (sens, conscience, quotidien), mais sans dogme ni obligation d'adhésion. Tu peux pratiquer sans rien croire en particulier.</p>
-      </details>
-
-      <details class="faq-item">
-        <summary class="faq-question">Comment se passe l'hébergement ?</summary>
-        <p class="faq-reponse">Chambres individuelles et partagées disponibles à Koningsteen. Le type de chambre est précisé lors de l'inscription. Tout est inclus dans le tarif — hébergement, repas, programme.</p>
-      </details>
-
-      <details class="faq-item">
-        <summary class="faq-question">La retraite est-elle en français ou en anglais ?</summary>
-        <p class="faq-reponse">Les deux. Margy anime en français, Breeyana en anglais (et français). Les séances de groupe sont bilingues. Pas de problème si tu ne parles pas les deux.</p>
-      </details>
-
-      <details class="faq-item">
-        <summary class="faq-question">Peut-on venir pour une seule journée ?</summary>
-        <p class="faq-reponse">Oui, le mardi, le mercredi ou le jeudi, selon les disponibilités, à 150 €. Tu arrives à 8 h 45. La formule comprend le programme et les repas du jour, la nuit de ce jour sur place et le petit-déjeuner du lendemain. Le séjour complet permet de pratiquer sur plusieurs jours et de prendre davantage le temps de s'installer.</p>
-      </details>
-
-      <details class="faq-item">
-        <summary class="faq-question">Y a-t-il des réductions ?</summary>
-        <p class="faq-reponse">Non. 750 € est le tarif unique, fixe. Il couvre cinq jours de programme, l'hébergement et tous les repas. Il ne bouge pas.</p>
-      </details>
-    </div>
-  </div>
-</section>
-
-<!-- TARIF & INSCRIPTION -->
-<section class="section-ardoise" id="tarif">
-  <div class="container-narrow">
-    <h2 class="section-title-light">Tarif &amp; inscription</h2>
-
-    <div class="tarif-cards">
-      <div class="tarif-card tarif-card--principal">
-        <div class="tarif-badge">Recommandé</div>
-        <h3 class="tarif-formule">Semaine complète</h3>
-        <p class="tarif-duree">Lundi 23 → vendredi 27 novembre 2026</p>
-        <p class="tarif-prix">750 €</p>
-        <p class="tarif-detail">Hébergement · repas · programme intégral · tout inclus</p>
-      </div>
-
-      <div class="tarif-card">
-        <h3 class="tarif-formule">À la journée</h3>
-        <p class="tarif-duree">Mardi, mercredi ou jeudi, selon disponibilités</p>
-        <p class="tarif-prix">150 € <span class="tarif-par">/ jour</span></p>
-        <p class="tarif-detail">Arrivée à 8 h 45 · programme et repas du jour · nuit sur place · petit-déjeuner du lendemain</p>
-      </div>
-    </div>
-
-    <p class="tarif-note">20 places maximum. Les inscriptions se font par contact direct — pas de formulaire en ligne, pas de liste d'attente anonyme.</p>
-
-    <div class="cta-bloc">
-      <a href="https://wa.me/32477091803" class="btn-primary btn-large" target="_blank" rel="noopener">
-        Écrire sur WhatsApp
-      </a>
-      <a href="mailto:ifsu@etik.com" class="btn-secondary">
-        ifsu@etik.com
-      </a>
-    </div>
-
-    <p class="cta-note">Une question avant de t'inscrire ? Écris-moi. Je réponds.</p>
-  </div>
-</section>
-
-<footer class="footer">
-  <div class="container-narrow footer-inner">
-    <div class="footer-logo">
-      <svg width="28" height="28" viewBox="0 0 56 56" xmlns="http://www.w3.org/2000/svg">
-        <circle cx="28" cy="28" r="26" fill="none" stroke="#C9A84C" stroke-width="0.8" opacity="0.9"/>
-        <circle cx="28" cy="28" r="21" fill="none" stroke="#C9A84C" stroke-width="0.8" opacity="0.7"/>
-        <circle cx="28" cy="28" r="16" fill="none" stroke="#C9A84C" stroke-width="0.8" opacity="0.5"/>
-        <defs><linearGradient id="fg2" x1="0" y1="1" x2="0" y2="0"><stop offset="0%" stop-color="#C4714A"/><stop offset="100%" stop-color="#F0EAE0"/></linearGradient></defs>
-        <ellipse cx="28" cy="26" rx="3" ry="5" fill="url(#fg2)" opacity="0.9"/>
-      </svg>
-      <span>IFSU studio · Ath</span>
-    </div>
-    <p class="footer-copy">© 2026 Marjorie Mathieu · <a href="mailto:ifsu@etik.com">ifsu@etik.com</a></p>
-    <p class="footer-copy" style="margin-top:.4rem">Site créé par Marjorie Mathieu, IFSU studio. Toute reproduction du code est interdite.</p>
-    <p class="footer-copy" style="margin-top:.4rem"><a href="mentions-legales.html" style="color:inherit;">Mentions légales</a> · <a href="confidentialite.html" style="color:inherit;">Confidentialité et cookies</a> · <a href="conditions.html" style="color:inherit;">Conditions</a></p>
-  </div>
-</footer>
-
-<script>
-// Burger nav
-const burger = document.getElementById('burger');
-const navLinks = document.getElementById('nav-links');
-if (burger && navLinks) {
-  burger.addEventListener('click', () => {
-    navLinks.classList.toggle('open');
-    burger.classList.toggle('open');
-  });
-}
-
-// FAQ accordion smooth
-document.querySelectorAll('.faq-item').forEach(item => {
-  item.addEventListener('toggle', () => {
-    if (item.open) {
-      document.querySelectorAll('.faq-item[open]').forEach(other => {
-        if (other !== item) other.removeAttribute('open');
-      });
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "LocalBusiness",
+   "@id": "https://ifsu-studio.be/#entreprise",
+   "name": "IFSU studio",
+   "description": "Cours collectifs de Viniyoga à six personnes maximum, séances individuelles et cycle de méditation IFSU, laïque, à Ath (Hainaut), avec Marjorie Mathieu.",
+   "url": "https://ifsu-studio.be/",
+   "telephone": "+32477091803",
+   "email": "ifsu@etik.com",
+   "image": "https://ifsu-studio.be/studio-groupe.webp",
+   "logo": "https://ifsu-studio.be/logo-640.png",
+   "priceRange": "15 € - 250 €",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rue des Hauts-Degrés 20",
+    "postalCode": "7800",
+    "addressLocality": "Ath",
+    "addressRegion": "Hainaut",
+    "addressCountry": "BE"
+   },
+   "hasMap": "https://www.google.com/maps/search/?api=1&query=Rue+des+Hauts-Degr%C3%A9s+20+7800+Ath",
+   "areaServed": [
+    "Ath",
+    "Hainaut",
+    "Wallonie"
+   ],
+   "founder": {
+    "@id": "https://ifsu-studio.be/#marjorie"
+   },
+   "openingHoursSpecification": [
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": "https://schema.org/Tuesday",
+     "opens": "18:30",
+     "closes": "20:00"
+    },
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": "https://schema.org/Wednesday",
+     "opens": "09:00",
+     "closes": "10:30"
+    },
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": "https://schema.org/Wednesday",
+     "opens": "17:30",
+     "closes": "19:00"
+    },
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": "https://schema.org/Wednesday",
+     "opens": "19:30",
+     "closes": "21:00"
     }
-  });
-});
+   ],
+   "sameAs": [
+    "https://facebook.com/IFSU.Yoga.Meditation.Ath",
+    "https://mastodon.social/@IFSUYogameditation"
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://ifsu-studio.be/#marjorie",
+   "name": "Marjorie Mathieu",
+   "jobTitle": "Enseignante de Viniyoga et de méditation IFSU",
+   "image": "https://ifsu-studio.be/marjorie.webp",
+   "worksFor": {
+    "@id": "https://ifsu-studio.be/#entreprise"
+   },
+   "knowsAbout": [
+    "Viniyoga",
+    "Yoga",
+    "Méditation",
+    "Krishnamacharya",
+    "T.K.V. Desikachar",
+    "Yoga Sūtra"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://ifsu-studio.be/#site",
+   "url": "https://ifsu-studio.be/",
+   "name": "IFSU studio",
+   "inLanguage": [
+    "fr",
+    "en"
+   ],
+   "publisher": {
+    "@id": "https://ifsu-studio.be/#entreprise"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://ifsu-studio.be/retraite.html#page",
+   "url": "https://ifsu-studio.be/retraite.html",
+   "name": "Retraite de méditation et de yoga 2027 · IFSU studio",
+   "description": "La retraite IFSU 2026 est terminée. La prochaine aura lieu en 2027, très certainement un long week-end de quatre jours, du jeudi soir au lundi matin.",
+   "inLanguage": "fr",
+   "isPartOf": {
+    "@id": "https://ifsu-studio.be/#site"
+   },
+   "publisher": {
+    "@id": "https://ifsu-studio.be/#entreprise"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Accueil",
+     "item": "https://ifsu-studio.be/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "La retraite 2026 est terminée. Elle a été fabuleuse.",
+     "item": "https://ifsu-studio.be/retraite.html"
+    }
+   ]
+  }
+ ]
+}
 </script>
+<!-- /referencement -->
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<div id="bar"></div>
+<header id="top">
+ <div class="wrap nav">
+  <a class="brand" href="index.html" aria-label="IFSU studio, accueil">
+   <img src="logo-128.png" width="46" height="46" alt="" style="border-radius:50%">
+   <span>IFSU studio<small>Marjorie Mathieu · Ath</small></span>
+  </a>
+  <nav class="links" id="menu" aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="yoga.html">Yoga</a><a href="meditation.html">Méditation</a><a href="ateliers.html">Ateliers</a><a href="carnets.html">Carnets</a><a href="retraite.html" aria-current="page">Retraite</a></nav>
+  <div class="navend">
+   <a class="lang" href="en/retraite.html" hreflang="en" lang="en" title="English version">EN</a>
+   <a class="btn btn-primary" href="https://ifsu-equilibre.web.app/">Réserver</a>
+   <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+ </div>
+</header>
+<main id="main">
 
-<script src="/assets/site-accessibility.js" defer></script>
+<style>
+#accueil{overflow:hidden}
+.hphoto{object-position:50% 50%}
+.dates{display:inline-block;margin-bottom:1.2rem;padding:.45rem 1rem;border-radius:999px;background:var(--ink);color:#fff;font:600 .85rem/1 var(--f-body);letter-spacing:.1em;text-transform:uppercase}
+</style>
+<section id="accueil" class="hero1">
+ <div class="b1" data-s=".12"></div><div class="b2" data-s="-.08"></div>
+ <div class="wrap hero">
+  <div>
+   <p class="dates rv">Retraite IFSU · 23 – 27 novembre 2026</p>
+   <h1 class="rv" data-d="1">La retraite 2026 est terminée. <mark>Elle a été fabuleuse.</mark></h1>
+   <p class="lead rv" data-d="2">Cinq jours, avec Marjorie et Breeyana. Beaucoup de discussions, de rires, de repos.</p>
+   <p class="lead rv" data-d="2" style="margin-top:1rem">Que du bonheur — et on y repense encore avec le sourire.</p>
+  </div>
+  <div class="sunwrap">
+   <div class="ring r3" aria-hidden="true"></div><div class="ring r1" aria-hidden="true"></div><div class="ring r2" aria-hidden="true"></div>
+   <img fetchpriority="high" class="hphoto" src="retraite-chateau-2.webp" alt="Le château où se déroule la retraite, dans la lumière dorée du soir" width="720" height="720">
+   <span class="dot d1" data-s=".25" aria-hidden="true"></span><span class="dot d2" data-s="-.18" aria-hidden="true"></span><span class="dot d3" data-s=".15" aria-hidden="true"></span>
+  </div>
+ </div>
+</section>
+
+<style>
+.vista{position:relative;height:clamp(240px,38vw,460px);overflow:hidden}
+.vista img{position:absolute;left:0;top:-14%;width:100%;height:128%;object-fit:cover;transform:translateY(var(--py,0px))}
+.vista::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(68,58,102,.05),rgba(68,58,102,.35))}
+.vista p{position:absolute;left:0;right:0;bottom:1.6rem;z-index:2;text-align:center;color:#fff;font:700 clamp(1.3rem,3vw,2.2rem)/1.2 var(--f-display);text-shadow:0 2px 18px rgba(68,58,102,.6);padding-inline:1rem}
+</style>
+<div class="vista"><img loading="lazy" decoding="async" src="retraite-chateau.webp" alt="Vue aérienne du château de la retraite entouré d’arbres, au coucher du soleil" data-p="-.12" width="1920" height="1080"></div>
+
+<style>
+#prochaine{background:var(--rose-soft)}
+.pro{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.pro .big{font:700 clamp(1.6rem,3.2vw,2.5rem)/1.12 var(--f-display);color:var(--ink);letter-spacing:-.02em;margin-bottom:1.2rem}
+.pro .big span{background:linear-gradient(transparent 62%,var(--sun) 62%,var(--sun) 94%,transparent 94%)}
+.fbbox{background:var(--ink);color:#fff;border-radius:30px;padding:1.8rem 1.9rem;box-shadow:0 30px 50px -34px rgba(68,58,102,.8)}
+.fbbox b{display:block;color:var(--sun);font:700 1.3rem/1.2 var(--f-display);margin-bottom:.6rem}
+.fbbox p{color:#e8e3ee}
+.fbbox .btn{margin-top:1.2rem}
+@media(max-width:860px){.pro{grid-template-columns:1fr}}
+</style>
+<section id="prochaine">
+ <span class="deco" style="width:420px;height:420px;right:-140px;top:6%;background:radial-gradient(circle,rgba(249,213,15,.35),rgba(249,213,15,0) 68%)" data-p=".14"></span>
+ <div class="wrap pro">
+  <div>
+   <p class="eyebrow rv">Et après</p>
+   <h2 class="big rv">La prochaine retraite aura lieu <span>en 2027.</span></h2>
+   <p class="rv" data-d="1">Très certainement un long week-end de 4 jours, du jeudi soir au lundi matin.</p>
+  </div>
+  <div class="fbbox rv rv-r" data-d="1"><b>Les infos fraîches</b><p>Les dates, le lieu et le tarif seront annoncés dès qu’ils sont fixés. Pour avoir des nouvelles de la retraite, du yoga et de la méditation, suis la page Facebook IFSU studio.</p>
+   <a class="btn btn-primary" href="https://facebook.com/IFSU.Yoga.Meditation.Ath" rel="noopener">Page Facebook IFSU <span class="ar" aria-hidden="true">→</span></a></div>
+ </div>
+</section>
+
+<style>
+#journee{background:var(--paper)}
+.jh{max-width:60ch;margin-bottom:2.6rem}
+.tl{position:relative;list-style:none;margin:0;padding:0 0 0 2.2rem;max-width:760px}
+.tl::before{content:"";position:absolute;left:.55rem;top:.4rem;bottom:.4rem;width:3px;border-radius:3px;background:linear-gradient(180deg,var(--sun),var(--accent) 60%,var(--ink))}
+.tl li{position:relative;display:grid;grid-template-columns:5.2rem 1fr;gap:1rem;align-items:baseline;padding:.7rem 1.2rem;margin-bottom:.5rem;border-radius:18px;transition:background .3s,transform .3s}
+.tl li:hover{background:var(--sun-soft);transform:translateX(6px)}
+.tl li::before{content:"";position:absolute;left:calc(-2.2rem + 2px);top:1.1rem;width:15px;height:15px;border-radius:50%;background:#fff;border:3px solid var(--accent)}
+.tl li:nth-child(3n+1)::before{border-color:var(--sun)}.tl li:nth-child(3n)::before{border-color:var(--ink)}
+.tl time{font:700 1.1rem/1.2 var(--f-display);color:var(--ink);font-variant-numeric:tabular-nums}
+.tl .pause{opacity:.78}
+.glossaire{max-width:760px;margin-top:2rem;border:2px dashed rgba(68,58,102,.35);border-radius:22px;padding:1.3rem 1.6rem}
+.glossaire p + p{margin-top:.7rem}
+</style>
+<section id="journee">
+ <div class="wrap">
+  <div class="jh">
+   <p class="eyebrow rv">Le déroulé</p>
+   <h2 class="rv" style="margin-bottom:1rem">Une journée, concrètement</h2>
+   <p class="rv" data-d="1">Voici comment se déroulait une journée en 2026. Elle servira de base pour 2027, avec quelques ajustements pour les quatre jours.</p>
+  </div>
+  <ol class="tl">
+   <li class="rv"><time>07 h 15</time><span>Pratiques personnelles ou yoga</span></li>
+   <li class="rv"><time>08 h 00</time><span>Petit-déjeuner (silence certains matins)</span></li>
+   <li class="rv"><time>09 h 00</time><span>Marche silencieuse</span></li>
+   <li class="rv"><time>09 h 30</time><span>Pratique de groupe : chant de mantras, méditation, gong</span></li>
+   <li class="rv"><time>11 h 00</time><span class="pause">Pause thé / café</span></li>
+   <li class="rv"><time>11 h 30</time><span>Satsang ou activité complémentaire</span></li>
+   <li class="rv"><time>13 h 00</time><span class="pause">Déjeuner</span></li>
+   <li class="rv"><time>14 h 00</time><span>Visualisation, Tratak et autres techniques</span></li>
+   <li class="rv"><time>15 h 00</time><span class="pause">Pause thé / café</span></li>
+   <li class="rv"><time>15 h 30</time><span>Satsang ou pratique de groupe</span></li>
+   <li class="rv"><time>17 h 00</time><span>Yoga Nidra ou questions / échanges</span></li>
+   <li class="rv"><time>18 h 30</time><span class="pause">Dîner</span></li>
+   <li class="rv"><time>20 h 00</time><span>Satsang du soir ou soirée libre</span></li>
+  </ol>
+  <div class="glossaire rv">
+   <p><b>Programme indicatif :</b> il change selon les jours et selon le groupe.</p>
+   <p>Un satsang est l’écoute d’un enregistrement de Gururaj Ananda Yogi, suivie d’échanges en groupe. Le Tratak est une technique de concentration. Pendant la retraite, nous pratiquons toutes les techniques ensemble. Le Yoga Nidra est une relaxation guidée, que l’on pratique allongé.</p>
+   <p><b>Tu débutes ?</b> Tu reçois un briefing à part, pour pouvoir pratiquer en même temps que tout le monde. Chaque personne est accompagnée.</p>
+  </div>
+ </div>
+</section>
+
+<section id="contact" class="band contactband">
+ <svg class="wv wv-t" viewBox="0 0 1440 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1440V24C1200 46 960 4 720 22S240 42 0 18Z" fill="#fff"/></svg>
+ <svg class="wv wv-b" viewBox="0 0 1440 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1440V24C1200 46 960 4 720 22S240 42 0 18Z" fill="#443a66"/></svg>
+ <span class="deco" style="width:380px;height:380px;left:-110px;top:10%;background:radial-gradient(circle,rgba(255,255,255,.5),rgba(255,255,255,0) 70%)" data-p=".12"></span>
+ <span class="deco" style="width:200px;height:200px;right:6%;bottom:8%;border:3px solid rgba(68,58,102,.35)" data-p="-.12"></span>
+ <div class="wrap">
+  <h2 class="rv">Une question sur la prochaine retraite ?</h2>
+  <p class="rv" data-d="1">Écris à ifsu@etik.com. Les annonces (dates, lieu, tarif) paraissent d’abord sur Facebook. Et pour le yoga et la méditation, au quotidien, à Ath :</p>
+  <div class="cta rv" data-d="2">
+   <a class="btn btn-primary" href="yoga.html">Voir les cours de yoga <span class="ar" aria-hidden="true">→</span></a>
+   <a class="btn btn-ghost" href="meditation.html">Découvrir la méditation</a>
+  </div>
+ </div>
+</section>
+
+</main>
+<footer>
+ <div class="wrap">
+  <div class="fgrid">
+   <div>
+    <div class="fbrand"><img src="logo-128.png" width="52" height="52" alt=""><span><b>IFSU studio</b><small>Marjorie Mathieu · Ath, Hainaut</small></span></div>
+    <p class="fabout">Cours collectifs de Viniyoga, séances individuelles et méditation IFSU, au cœur d’Ath.</p>
+    <a class="fcta" href="https://ifsu-equilibre.web.app/">Réserver un cours →</a>
+   </div>
+   <nav aria-label="Pages du site">
+    <h3>Le site</h3>
+    <ul><li><a href="index.html">Accueil</a></li><li><a href="yoga.html">Yoga</a></li><li><a href="meditation.html">Méditation</a></li><li><a href="ateliers.html">Ateliers</a></li><li><a href="carnets.html">Les Carnets</a></li><li><a href="retraite.html">Retraite</a></li></ul>
+   </nav>
+   <div>
+    <h3>Venir et écrire</h3>
+    <address>
+     <span>IFSU studio<br>Rue des Hauts-Degrés 20<br>7800 Ath</span>
+     <a href="mailto:ifsu@etik.com">ifsu@etik.com</a>
+     <span>WhatsApp : 0477 09 18 03</span>
+     <a href="https://www.google.com/maps/search/?api=1&amp;query=Rue+des+Hauts-Degr%C3%A9s+20+7800+Ath">Itinéraire sur la carte</a>
+    </address>
+   </div>
+   <div>
+    <h3>Yoga : horaires des cours</h3>
+    <ul><li>Mardi : 18h30</li><li>Mercredi : 9h00 · 17h30 · 19h30</li><li>Six personnes au plus par cours</li></ul>
+    <h3 style="margin-top:1.6rem">Méditation</h3>
+    <ul><li>Cycle en groupe : jeudi 18h30-20h30 ou samedi 10h-12h</li><li>Groupe en ligne : lundi soir, après le cycle, sans frais supplémentaires</li></ul>
+    <h3 style="margin-top:1.6rem">Suivre</h3>
+    <ul><li><a href="https://facebook.com/IFSU.Yoga.Meditation.Ath" rel="noopener">Facebook</a></li><li><a href="https://mastodon.social/@IFSUYogameditation" rel="noopener">Mastodon</a></li></ul>
+   </div>
+  </div>
+  <div class="fbottom">
+   <span>© 2026 IFSU studio · Marjorie Mathieu. Site créé par Marjorie Mathieu, toute reproduction du code est interdite.</span>
+   <nav aria-label="Informations légales"><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Confidentialité et cookies</a><a href="conditions.html">Conditions</a></nav>
+  </div>
+ </div>
+</footer>
+<script src="site.js"></script>
 </body>
 </html>

@@ -1,713 +1,652 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Méditation à Ath : apprendre à méditer · IFSU studio</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cours de méditation à Ath : apprendre à méditer · IFSU studio</title>
+<meta name="description" content="Cours de méditation à Ath, en groupe (180 €) ou en individuel (250 €) : huit sessions, quatre techniques, une méthode laïque. Avec Marjorie Mathieu.">
+<link rel="icon" type="image/png" href="logo-128.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Literata:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>.skip{position:absolute;left:-999px;top:0;z-index:100;background:var(--ink);color:#fff;padding:.7rem 1rem;border-radius:0 0 12px 0}.skip:focus{left:0}</style>
+<style>@media(max-width:520px){#solidaire .cta,#contact .cta{flex-direction:column;width:100%;max-width:280px;margin-inline:auto}#solidaire .cta .btn,#contact .cta .btn{justify-content:center}}</style>
+<!-- referencement -->
 <link rel="canonical" href="https://ifsu-studio.be/meditation.html">
-<meta name="description" content="Cours de méditation à Ath, Belgique : apprendre à méditer avec la méditation védique IFSU. Atelier découverte, cycle individuel. Marjorie Mathieu.">
-<link rel="stylesheet" href="/assets/fonts/fonts.css">
-<style>
-:root{
-  --ink:#2C3F52;
-  --ink2:#2C3F52;
-  --gold:#C9A84C;
-  --gold2:#D4AE5A;
-  --gold3:#EDD98A;
-  --cream:#F7F3EE;
-  --cream2:#EDE8E0;
-  --sand:#EDE8E0;
-  --muted:#7A9AB0;
-  --dark:#2C2C2C;
-  --rust:#C4714A;
-  --ardoise:#4A6274;
-  --terracotta:#C4714A;
-  --lin:#F7F3EE;
-  --anthracite:#2C2C2C;
-  --f-s:'Cormorant Garamond',Georgia,serif;
-  --f-n:'DM Sans',system-ui,sans-serif;
-  --ease:cubic-bezier(.16,1,.3,1);
-  --r:0px;
-}
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--lin,#F7F3EE);color:var(--dark);font-family:var(--f-n);font-weight:300;font-size:16px;line-height:1.75;overflow-x:hidden}
-a{color:inherit;text-decoration:none}
-button{cursor:pointer;font-family:inherit}
-img{display:block;max-width:100%}
-
-/* NAV */
-nav{
-  position:fixed;top:0;left:0;right:0;z-index:100;
-  display:flex;align-items:center;justify-content:space-between;
-  padding:0 2rem;
-  height:68px;
-  background:var(--ink2);
-  border-bottom:1px solid rgba(201,168,76,.15);
-  transition:box-shadow .3s;
-}
-nav.s{box-shadow:0 2px 20px rgba(44,44,44,.15)}
-
-/* HERO */
-#hero{
-  min-height:100vh;display:flex;flex-direction:column;justify-content:center;
-  background:#2C3F52;position:relative;overflow:hidden;
-  padding:7rem 2.5rem 5rem;
-}
-.hbg{
-  position:absolute;inset:0;pointer-events:none;
-  background:
-    radial-gradient(ellipse 60% 80% at 75% 45%,rgba(201,168,76,.10) 0%,transparent 60%),
-    radial-gradient(ellipse 40% 50% at 15% 70%,rgba(201,168,76,.06) 0%,transparent 55%);
-}
-.hgrain{
-  position:absolute;inset:0;pointer-events:none;
-  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)' opacity='.035'/%3E%3C/svg%3E");
-  background-size:200px;opacity:.8;
-}
-.hero-inner{max-width:900px;position:relative;z-index:2}
-.he{
-  display:inline-block;font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;
-  color:var(--gold);padding:.3rem .9rem;border:1px solid rgba(184,148,63,.3);
-  background:rgba(184,148,63,.07);margin-bottom:2rem;
-  opacity:0;animation:fup .7s var(--ease) .15s forwards;
-}
-.ht{
-  font-family:var(--f-s);font-size:clamp(3rem,7vw,6.5rem);
-  font-weight:300;line-height:1.04;color:var(--cream);
-  opacity:0;animation:fup .7s var(--ease) .3s forwards;
-}
-.ht em{font-style:italic;color:var(--gold)}
-.hs{
-  margin-top:1.8rem;max-width:52ch;font-size:1.05rem;
-  color:rgba(250,246,238,.65);line-height:1.85;
-  opacity:0;animation:fup .7s var(--ease) .45s forwards;
-}
-.ha{
-  margin-top:2.8rem;display:flex;gap:1rem;flex-wrap:wrap;
-  opacity:0;animation:fup .7s var(--ease) .6s forwards;
-}
-.btn-g{
-  padding:.9rem 2.4rem;background:var(--gold);color:var(--dark);
-  font-size:.73rem;letter-spacing:.1em;text-transform:uppercase;font-weight:500;
-  border:none;box-shadow:0 4px 24px rgba(184,148,63,.35);
-  transition:background .25s,transform .2s,box-shadow .2s;
-}
-.btn-g:hover{background:var(--gold2);transform:translateY(-2px);box-shadow:0 8px 32px rgba(184,148,63,.45)}
-.btn-o{
-  padding:.9rem 2.4rem;background:transparent;color:rgba(250,246,238,.7);
-  font-size:.73rem;letter-spacing:.1em;text-transform:uppercase;
-  border:1px solid rgba(250,246,238,.2);transition:border-color .25s,color .25s;
-}
-.btn-o:hover{border-color:rgba(250,246,238,.5);color:var(--cream)}
-.hscroll{
-  position:absolute;bottom:2.5rem;left:2.5rem;
-  display:flex;align-items:center;gap:.8rem;
-  font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;
-  color:rgba(250,246,238,.25);
-  opacity:0;animation:fup .7s var(--ease) 1s forwards;
-}
-.hscroll::before{content:'';width:28px;height:1px;background:var(--gold);opacity:.6;animation:sw 2.5s ease-in-out infinite}
-@keyframes sw{0%,100%{width:18px}50%{width:38px}}
-.hero-emblem{
-  position:absolute;right:5%;top:50%;transform:translateY(-50%);
-  opacity:0;animation:fup .8s var(--ease) .7s forwards;
-}
-.hero-emblem img{
-  width:260px;height:260px;border-radius:50%;object-fit:cover;
-  filter:drop-shadow(0 0 40px rgba(184,148,63,.25)) drop-shadow(0 0 80px rgba(184,148,63,.1));
-  animation:hf 7s ease-in-out infinite;
-}
-@keyframes hf{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
-@keyframes fup{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
-
-/* SEPARATOR */
-.sep{width:100%;height:1px;background:linear-gradient(to right,transparent,rgba(184,148,63,.35),transparent)}
-
-/* SECTION WRAPPER */
-.sw{max-width:1100px;margin:0 auto;padding:7rem 2.5rem}
-.sl{display:inline-flex;align-items:center;gap:.7rem;font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:#7A5F14;margin-bottom:1.2rem}
-.sl::before{content:'';width:20px;height:1px;background:var(--gold)}
-h2.st{font-family:var(--f-s);font-size:clamp(2.4rem,4.5vw,4rem);font-weight:300;line-height:1.1;color:var(--ink)}
-h2.st em{color:#A88228;font-style:italic}
-h2.st.light{color:var(--cream)}
-h2.st.light em{color:var(--gold2)}
-.body-p{font-size:.97rem;color:rgba(14,26,14,.65);line-height:1.88;margin-top:1.4rem}
-.body-p strong{color:var(--ink);font-weight:500}
-.body-p+.body-p{margin-top:1rem}
-.body-k{font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:#7A5F14;margin-top:2rem}
-.body-k+.body-p{margin-top:.6rem}
-.body-more{margin-top:1.6rem}
-.body-link{font-size:.9rem;color:var(--ink);text-decoration-color:var(--gold);text-underline-offset:4px}
-.body-link:hover{color:#7A5F14}
-.body-link:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
-
-/* PULL QUOTE */
-.pq{
-  margin:2.5rem 0;padding:2rem 2.2rem;
-  border-left:3px solid var(--gold);
-  background:linear-gradient(to right,rgba(184,148,63,.06),transparent);
-}
-.pq p{font-family:var(--f-s);font-size:1.3rem;font-weight:300;font-style:italic;color:var(--ink);line-height:1.5}
-.pq cite{display:block;margin-top:.6rem;font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);font-style:normal}
-
-
-/* ── SECTION 8: MARJORIE ── */
-#marjorie{background:var(--cream2)}
-.marjorie-inner{display:grid;grid-template-columns:1fr 1.5fr;gap:6rem;align-items:start}
-.marjorie-visual{
-  padding:3rem;
-  background:linear-gradient(135deg,#EDD98A08 0%,rgba(14,26,14,.04) 100%);
-  border:1px solid rgba(184,148,63,.15);
-  text-align:center;
-}
-.marjorie-emblem{width:100px;height:100px;border-radius:50%;object-fit:cover;margin:0 auto 1.5rem;box-shadow:0 4px 24px rgba(184,148,63,.25)}
-.marjorie-name{font-family:var(--f-s);font-size:2rem;font-style:italic;color:var(--ink);margin-bottom:.3rem}
-.marjorie-role{font-size:.62rem;letter-spacing:.15em;text-transform:uppercase;color:#7A5F14;margin-bottom:2rem}
-.marjorie-badges{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem}
-.mbadge{padding:.28rem .8rem;font-size:.65rem;letter-spacing:.06em;border:1px solid rgba(14,26,14,.12);color:#4E6C85}
-.honest-note{
-  margin-top:2.5rem;padding:1.8rem;
-  background:rgba(184,148,63,.06);border:1px solid rgba(184,148,63,.18);
-  font-family:var(--f-s);font-size:1rem;font-style:italic;
-  color:var(--ink);line-height:1.65;
-}
-.fi.open .fq{color:var(--gold2)}
-.fi.open .fi-icon{transform:rotate(45deg)}
-.fi.open .fa{max-height:300px;padding-bottom:1.6rem}
-
-/* ── SECTION 10: CTA FINAL ── */
-#cta{background:var(--ink2);overflow:hidden;position:relative}
-.cta-bg{
-  position:absolute;inset:0;pointer-events:none;
-  background:radial-gradient(ellipse 70% 80% at 50% 50%,rgba(184,148,63,.1) 0%,transparent 65%);
-}
-.cta-inner{
-  position:relative;z-index:2;
-  max-width:800px;margin:0 auto;
-  padding:7rem 2.5rem;text-align:center;
-}
-.cta-emblem{width:90px;height:90px;border-radius:50%;object-fit:cover;margin:0 auto 2.5rem;box-shadow:0 4px 32px rgba(184,148,63,.35);animation:hf 7s ease-in-out infinite}
-.cta-title{font-family:var(--f-s);font-size:clamp(2.5rem,5vw,4.5rem);font-weight:300;color:var(--cream);line-height:1.1;margin-bottom:1.8rem}
-.cta-title em{color:var(--gold);font-style:italic}
-.cta-sub{font-size:1rem;color:rgba(250,246,238,.7);line-height:1.85;max-width:50ch;margin:0 auto 3rem}
-.cta-btn{
-  display:inline-block;padding:1.1rem 3rem;
-  background:var(--gold);color:var(--dark);
-  font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;font-weight:500;
-  border:none;box-shadow:0 6px 28px rgba(184,148,63,.4);
-  transition:background .25s,transform .2s,box-shadow .2s;
-}
-.cta-btn:hover{background:var(--gold2);transform:translateY(-3px);box-shadow:0 10px 40px rgba(184,148,63,.5)}
-.cta-disclaimer{margin-top:1.5rem;font-size:.72rem;color:rgba(250,246,238,.65);font-style:italic}
-.cta-contacts{display:flex;justify-content:center;gap:3rem;flex-wrap:wrap;margin-top:3rem;padding-top:3rem;border-top:1px solid rgba(250,246,238,.07)}
-.cc{text-align:center}
-.cc-l{font-size:.6rem;letter-spacing:.15em;text-transform:uppercase;color:rgba(250,246,238,.65);margin-bottom:.3rem}
-.cc-v{font-size:.95rem;color:var(--gold)}
-
-/* STICKY CTA */
-.sticky-bar{
-  position:fixed;bottom:0;left:0;right:0;z-index:90;
-  background:#A85A38;padding:.8rem 2.5rem;
-  display:flex;align-items:center;justify-content:space-between;gap:1.5rem;
-  transform:translateY(100%);transition:transform .4s var(--ease);
-  box-shadow:0 -4px 24px rgba(44,44,44,.2);
-}
-.sticky-bar.show{transform:translateY(0)}
-.sticky-bar.foot{transform:translateY(100%)}
-.sticky-text{font-family:var(--f-s);font-size:1.1rem;font-style:italic;color:var(--cream)}
-.sticky-btn{
-  padding:.55rem 1.6rem;background:var(--ink2);color:var(--gold);
-  font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;font-weight:500;
-  border:none;flex-shrink:0;transition:background .2s;cursor:pointer;
-}
-.sticky-btn:hover{background:#1a2a38}
-
-/* FOOTER */
-footer{background:#2C3F52;padding:2.5rem;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1.2rem;border-top:1px solid rgba(201,168,76,.2)}
-.fb{display:flex;align-items:center;gap:.7rem}
-.fl{width:28px;height:28px;border-radius:50%;object-fit:cover;opacity:.7}
-.fn{font-family:var(--f-s);font-size:.95rem;color:var(--gold)}
-.fn small{display:block;font-family:var(--f-n);font-size:.62rem;color:rgba(247,243,238,.35);font-style:normal;margin-top:.15rem}
-.footer-links{display:flex;gap:1.8rem;list-style:none;flex-wrap:wrap}
-.footer-links a{font-size:.65rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(247,243,238,.35);transition:color .2s;text-decoration:none}
-.footer-links a:hover{color:var(--gold)}
-.fc{font-size:.65rem;color:rgba(247,243,238,.65)}
-
-/* REVEAL */
-html.anim .rv{opacity:0;transform:translateY(28px);transition:opacity .75s var(--ease),transform .75s var(--ease)}
-html.anim .rv.vis{opacity:1;transform:none}
-.d1{transition-delay:.1s}.d2{transition-delay:.2s}
-
-/* MOBILE */
-@media(max-width:960px){
-  .problem-grid,.method-inner,.guru-inner,.marjorie-inner,.offer-step{grid-template-columns:1fr;gap:3rem}
-  .hero-emblem{display:none}
-  .cta-contacts{gap:2rem}
-}
-@media(max-width:600px){
-  nav{padding:.8rem 1.5rem}
-  .sw{padding:5rem 1.5rem}
-  #hero{padding:6rem 1.5rem 4rem}
-  .ha{flex-direction:column}
-  .btn-g,.btn-o{text-align:center}
-  footer{flex-direction:column;align-items:flex-start}
-  .sticky-bar{flex-direction:column;text-align:center;padding:1rem 1.5rem}
-}
-
-/* ============================================================
-   NAV GLOBAL DU SITE (identique sur toutes les pages)
-   ============================================================ */
-.site-nav{position:fixed;top:0;left:0;right:0;height:68px;background:var(--ink2);display:flex;align-items:center;justify-content:space-between;padding:0 2rem;z-index:100}
-.site-nav-logo{display:flex;align-items:center;gap:.75rem;text-decoration:none}
-.site-nav-logo-text{font-family:var(--f-s);font-size:1.2rem;font-weight:400;color:var(--cream);letter-spacing:.04em;line-height:1.2}
-.site-nav-logo-text span{display:block;font-size:.7rem;font-family:var(--f-n);font-weight:300;color:var(--muted);letter-spacing:.12em;text-transform:uppercase}
-.site-nav-links{display:flex;gap:2rem;list-style:none}
-.site-nav-links a{font-family:var(--f-n);font-size:.82rem;font-weight:400;color:var(--cream);text-decoration:none;letter-spacing:.08em;text-transform:uppercase;padding-bottom:2px;border-bottom:1px solid transparent;transition:border-color .2s,color .2s}
-.site-nav-links a:hover,.site-nav-links a.active{color:var(--gold);border-bottom-color:var(--gold)}
-.site-nav-burger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px}
-.site-nav-burger span{display:block;width:24px;height:1.5px;background:var(--cream);transition:transform .3s,opacity .3s}
-.site-nav-burger.open span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
-.site-nav-burger.open span:nth-child(2){opacity:0}
-.site-nav-burger.open span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
-@media(max-width:700px){
-  .site-nav-burger{display:flex}
-  .site-nav-links{display:none;position:absolute;top:68px;left:0;right:0;background:var(--ink2);flex-direction:column;gap:0;padding:.5rem 0 1rem}
-  .site-nav-links.open{display:flex}
-  .site-nav-links li{padding:0}
-  .site-nav-links a{display:block;padding:.75rem 2rem;border-bottom:none;font-size:.9rem}
-}
-
-
-
-/* ── POURQUOI DEUX OFFRES ── */
-#deux-offres{background:var(--cream2)}
-#deux-offres .do-lead{max-width:60ch;margin-top:1.5rem;font-size:1.05rem;color:rgba(14,26,14,.72);line-height:1.85}
-#deux-offres .do-lead p+p{margin-top:1rem}
-#pourquoi-techniques .pt-body{max-width:60ch;margin-top:1.5rem;font-size:1.05rem;color:rgba(14,26,14,.72);line-height:1.85}
-#pourquoi-techniques .pt-body p+p{margin-top:1rem}
-#deux-offres .pq{max-width:62ch}
-.do-grid{margin-top:3rem;display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:stretch}
-.do-card{background:var(--cream);border:1px solid rgba(184,148,63,.22);border-top:3px solid var(--gold);padding:2.2rem 2rem}
-.do-card h3{font-family:var(--f-s);font-size:1.7rem;font-weight:400;color:var(--ink);line-height:1.15;margin-bottom:.4rem}
-.do-card h3 em{color:#A88228;font-style:italic}
-.do-tag{display:block;font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:#7A5F14;margin-bottom:1.1rem}
-.do-card p{font-size:.95rem;color:rgba(14,26,14,.7);line-height:1.85}
-.do-after{max-width:62ch;margin-top:2.4rem;font-size:.97rem;color:rgba(14,26,14,.7);line-height:1.88}
-.do-close{margin-top:2.4rem;display:flex;align-items:center;gap:1.4rem;flex-wrap:wrap}
-.do-close p{font-family:var(--f-s);font-size:1.25rem;font-style:italic;color:var(--ink);line-height:1.5;margin:0}
-.do-close .btn-g{display:inline-block}
-.do-close .btn-line{font-size:.73rem;letter-spacing:.1em;text-transform:uppercase;font-weight:500;color:var(--ink);border-bottom:1px solid var(--gold);padding-bottom:.2rem}
-@media(max-width:820px){.do-grid{grid-template-columns:1fr}.do-card{padding:1.8rem 1.5rem}}
-
-/* ── PAGE D'INTRO ── */
-#ce-que-cest{background:var(--cream)}
-.cq-grid{margin-top:3rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
-.cq-item{border-top:2px solid var(--gold);padding-top:1.4rem}
-.cq-item h3{font-family:var(--f-s);font-size:1.5rem;font-weight:400;color:var(--ink);line-height:1.2;margin-bottom:.8rem}
-.cq-item p{font-size:.95rem;color:rgba(14,26,14,.7);line-height:1.85}
-.cq-more a,.do-card-link{color:var(--gold);border-bottom:1px solid var(--gold)}
-.do-card-link{display:inline-block;margin-top:1.4rem;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-weight:500;color:var(--ink)}
-@media(max-width:820px){.cq-grid{grid-template-columns:1fr}}
-
-@media (prefers-reduced-motion: reduce){
-  html{scroll-behavior:auto}
-  *,*::before,*::after{animation:none!important;transition:none!important}
-  html.anim .rv{opacity:1;transform:none}
-  .ht,.hs,.ha,.hscroll,.hero-emblem{opacity:1}
-}
-</style>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebPage",
-      "@id": "https://ifsu-studio.be/meditation.html#page",
-      "url": "https://ifsu-studio.be/meditation.html",
-      "name": "Cours de méditation à Ath — apprendre à méditer · IFSU studio",
-      "description": "Méditation védique IFSU à Ath : une méthode concrète, transmise depuis 1975 dans la lignée de Gururaj Ananda Yogi. Atelier découverte ou cycle individuel. Marjorie Mathieu — IFSU Belgique.",
-      "inLanguage": "fr-BE",
-      "about": {
-        "@type": "Thing",
-        "name": "Méditation védique IFSU"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Marjorie Mathieu"
-      },
-      "publisher": {
-        "@id": "https://ifsu-studio.be/#entreprise"
-      }
-    },
-    {
-      "@type": "Service",
-      "@id": "https://ifsu-studio.be/meditation.html#atelier-decouverte",
-      "name": "Atelier découverte de la méditation védique IFSU",
-      "serviceType": "Atelier de méditation",
-      "description": "Trois ateliers à Ath, cinq personnes au maximum, des audios guidés pour pratiquer chez soi.",
-      "url": "https://ifsu-studio.be/atelier-decouverte.html",
-      "provider": {
-        "@id": "https://ifsu-studio.be/#entreprise"
-      },
-      "areaServed": [
-        "Ath",
-        "Hainaut",
-        "Wallonie"
-      ],
-      "offers": {
-        "@type": "Offer",
-        "price": "180",
-        "priceCurrency": "EUR",
-        "url": "https://ifsu-studio.be/atelier-decouverte.html"
-      }
-    },
-    {
-      "@type": "Service",
-      "@id": "https://ifsu-studio.be/cycle-individuel.html#cycle",
-      "name": "Cycle individuel de méditation védique IFSU",
-      "serviceType": "Méditation védique IFSU, cycle individuel",
-      "description": "Techniques transmises en tête-à-tête, à Ath ou en visio, avec suivi individuel.",
-      "url": "https://ifsu-studio.be/cycle-individuel.html",
-      "provider": {
-        "@id": "https://ifsu-studio.be/#entreprise"
-      },
-      "areaServed": [
-        "Ath",
-        "Hainaut",
-        "Wallonie"
-      ],
-      "offers": {
-        "@type": "Offer",
-        "price": "250",
-        "priceCurrency": "EUR",
-        "url": "https://ifsu-studio.be/cycle-individuel.html#offre"
-      }
-    }
-  ]
-}
-</script>
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="icon" type="image/png" href="/assets/media/favicon-192.png" sizes="192x192">
-<link rel="apple-touch-icon" href="/assets/media/apple-touch-icon.png">
+<link rel="alternate" hreflang="fr" href="https://ifsu-studio.be/meditation.html">
+<link rel="alternate" hreflang="en" href="https://ifsu-studio.be/en/meditation.html">
+<link rel="alternate" hreflang="x-default" href="https://ifsu-studio.be/meditation.html">
 <meta property="og:type" content="website">
-<meta property="og:locale" content="fr_BE">
 <meta property="og:site_name" content="IFSU studio">
-<meta property="og:title" content="Méditation à Ath : apprendre à méditer · IFSU studio">
-<meta property="og:description" content="Cours de méditation à Ath, Belgique : apprendre à méditer avec la méditation védique IFSU. Atelier découverte, cycle individuel. Marjorie Mathieu.">
+<meta property="og:locale" content="fr_BE">
+<meta property="og:title" content="Cours de méditation à Ath : apprendre à méditer · IFSU studio">
+<meta property="og:description" content="Cours de méditation à Ath, en groupe (180 €) ou en individuel (250 €) : huit sessions, quatre techniques, une méthode laïque. Avec Marjorie Mathieu.">
 <meta property="og:url" content="https://ifsu-studio.be/meditation.html">
-<meta property="og:image" content="https://ifsu-studio.be/assets/media/og-image.jpg">
+<meta property="og:image" content="https://ifsu-studio.be/partage-meditation.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<style id="lang-flag-css">
-.lang-flag{display:flex;align-items:center;gap:.5rem;margin-left:1.4rem;padding:.3rem .6rem;border:1px solid rgba(255,255,255,.45);border-radius:6px;color:#fff;text-decoration:none;font:600 .72rem/1 'DM Sans',system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;flex:none;opacity:1;transition:background .2s,border-color .2s}
-.lang-flag:hover{background:rgba(255,255,255,.14);border-color:#C9A84C}
-@media(max-width:1100px){.lang-flag span{display:none}.lang-flag{padding:.3rem;margin-left:.8rem}[class*="nav-links"]{gap:1.1rem!important}}
-@media(max-width:900px){.lang-flag{order:2;margin-left:auto;margin-right:.6rem}[class*="burger"]{order:3}}
-@media(min-width:701px) and (max-width:900px){.nav-reserve ~ .lang-flag{margin-left:0}.site-nav:has(.nav-reserve) .site-nav-links{gap:.55rem!important}.site-nav:has(.nav-reserve) .site-nav-links a{font-size:.6rem!important;letter-spacing:.06em!important}.site-nav:has(.nav-reserve) .site-nav-logo{min-width:0}}
-@media(max-width:520px){.nav-reserve{margin-right:.5rem!important;padding:.5rem .65rem!important;letter-spacing:.06em!important}}
-</style>
-<noscript><style>.rv{opacity:1;transform:none}.ht,.hs,.ha,.hscroll,.hero-emblem{opacity:1;animation:none}</style></noscript>
-<link rel="stylesheet" href="/assets/site-accessibility.css">
-<link rel="alternate" hreflang="fr" href="https://ifsu-studio.be/meditation.html">
-<link rel="alternate" hreflang="x-default" href="https://ifsu-studio.be/meditation.html">
-<link rel="alternate" hreflang="en" href="https://ifsu-studio.be/en/meditation.html">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "LocalBusiness",
+   "@id": "https://ifsu-studio.be/#entreprise",
+   "name": "IFSU studio",
+   "description": "Cours collectifs de Viniyoga à six personnes maximum, séances individuelles et cycle de méditation IFSU, laïque, à Ath (Hainaut), avec Marjorie Mathieu.",
+   "url": "https://ifsu-studio.be/",
+   "telephone": "+32477091803",
+   "email": "ifsu@etik.com",
+   "image": "https://ifsu-studio.be/studio-groupe.webp",
+   "logo": "https://ifsu-studio.be/logo-640.png",
+   "priceRange": "15 € - 250 €",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rue des Hauts-Degrés 20",
+    "postalCode": "7800",
+    "addressLocality": "Ath",
+    "addressRegion": "Hainaut",
+    "addressCountry": "BE"
+   },
+   "hasMap": "https://www.google.com/maps/search/?api=1&query=Rue+des+Hauts-Degr%C3%A9s+20+7800+Ath",
+   "areaServed": [
+    "Ath",
+    "Hainaut",
+    "Wallonie"
+   ],
+   "founder": {
+    "@id": "https://ifsu-studio.be/#marjorie"
+   },
+   "openingHoursSpecification": [
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": "https://schema.org/Tuesday",
+     "opens": "18:30",
+     "closes": "20:00"
+    },
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": "https://schema.org/Wednesday",
+     "opens": "09:00",
+     "closes": "10:30"
+    },
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": "https://schema.org/Wednesday",
+     "opens": "17:30",
+     "closes": "19:00"
+    },
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": "https://schema.org/Wednesday",
+     "opens": "19:30",
+     "closes": "21:00"
+    }
+   ],
+   "sameAs": [
+    "https://facebook.com/IFSU.Yoga.Meditation.Ath",
+    "https://mastodon.social/@IFSUYogameditation"
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://ifsu-studio.be/#marjorie",
+   "name": "Marjorie Mathieu",
+   "jobTitle": "Enseignante de Viniyoga et de méditation IFSU",
+   "image": "https://ifsu-studio.be/marjorie.webp",
+   "worksFor": {
+    "@id": "https://ifsu-studio.be/#entreprise"
+   },
+   "knowsAbout": [
+    "Viniyoga",
+    "Yoga",
+    "Méditation",
+    "Krishnamacharya",
+    "T.K.V. Desikachar",
+    "Yoga Sūtra"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://ifsu-studio.be/#site",
+   "url": "https://ifsu-studio.be/",
+   "name": "IFSU studio",
+   "inLanguage": [
+    "fr",
+    "en"
+   ],
+   "publisher": {
+    "@id": "https://ifsu-studio.be/#entreprise"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://ifsu-studio.be/meditation.html#page",
+   "url": "https://ifsu-studio.be/meditation.html",
+   "name": "Cours de méditation à Ath : apprendre à méditer · IFSU studio",
+   "description": "Cours de méditation à Ath, en groupe (180 €) ou en individuel (250 €) : huit sessions, quatre techniques, une méthode laïque. Avec Marjorie Mathieu.",
+   "inLanguage": "fr",
+   "isPartOf": {
+    "@id": "https://ifsu-studio.be/#site"
+   },
+   "publisher": {
+    "@id": "https://ifsu-studio.be/#entreprise"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Accueil",
+     "item": "https://ifsu-studio.be/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Apprendre à méditer, un pas après l’autre.",
+     "item": "https://ifsu-studio.be/meditation.html"
+    }
+   ]
+  },
+  {
+   "@type": "Course",
+   "@id": "https://ifsu-studio.be/meditation.html#cycle-groupe",
+   "name": "Cycle de méditation IFSU en groupe",
+   "description": "Apprendre à méditer à Ath : huit sessions de deux heures maximum, quatre techniques découvertes une par une, pratique chez soi et rendez-vous de vérification. Méthode laïque, aucune croyance demandée.",
+   "url": "https://ifsu-studio.be/meditation.html",
+   "provider": {
+    "@id": "https://ifsu-studio.be/#entreprise"
+   },
+   "inLanguage": "fr",
+   "offers": {
+    "@type": "Offer",
+    "name": "Cycle en groupe, par personne",
+    "price": "180",
+    "priceCurrency": "EUR",
+    "url": "https://ifsu-studio.be/meditation.html",
+    "description": "Réglable en deux fois",
+    "category": "Paid"
+   },
+   "hasCourseInstance": [
+    {
+     "@type": "CourseInstance",
+     "courseMode": "Onsite",
+     "startDate": "2027-01-21",
+     "endDate": "2027-03-25",
+     "courseWorkload": "PT16H",
+     "location": {
+      "@type": "Place",
+      "name": "IFSU studio",
+      "address": {
+       "@type": "PostalAddress",
+       "streetAddress": "Rue des Hauts-Degrés 20",
+       "postalCode": "7800",
+       "addressLocality": "Ath",
+       "addressRegion": "Hainaut",
+       "addressCountry": "BE"
+      }
+     },
+     "instructor": {
+      "@id": "https://ifsu-studio.be/#marjorie"
+     },
+     "name": "Groupe du jeudi",
+     "description": "18:30 – 20:30"
+    },
+    {
+     "@type": "CourseInstance",
+     "courseMode": "Onsite",
+     "startDate": "2027-01-23",
+     "endDate": "2027-03-27",
+     "courseWorkload": "PT16H",
+     "location": {
+      "@type": "Place",
+      "name": "IFSU studio",
+      "address": {
+       "@type": "PostalAddress",
+       "streetAddress": "Rue des Hauts-Degrés 20",
+       "postalCode": "7800",
+       "addressLocality": "Ath",
+       "addressRegion": "Hainaut",
+       "addressCountry": "BE"
+      }
+     },
+     "instructor": {
+      "@id": "https://ifsu-studio.be/#marjorie"
+     },
+     "name": "Groupe du samedi",
+     "description": "10:00 – 12:00"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://ifsu-studio.be/meditation.html#cycle-individuel",
+   "name": "Cycle individuel de méditation IFSU",
+   "serviceType": "Cours de méditation en individuel",
+   "description": "Quatre techniques sur huit sessions, sur rendez-vous, à Ath ou en visio, en solo ou avec un proche.",
+   "url": "https://ifsu-studio.be/meditation.html",
+   "provider": {
+    "@id": "https://ifsu-studio.be/#entreprise"
+   },
+   "areaServed": [
+    "Ath",
+    "Hainaut",
+    "Belgique"
+   ],
+   "offers": {
+    "@type": "Offer",
+    "name": "Cycle individuel",
+    "price": "250",
+    "priceCurrency": "EUR",
+    "url": "https://ifsu-studio.be/meditation.html"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://ifsu-studio.be/meditation.html#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Qu’est-ce qu’on fait, quand on médite ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Voici une image, volontairement grossière : une maison à trois étages. En haut, les pensées. Celles du matin, de la voiture, de trois heures du matin. Elles défilent presque sans arrêt. Tu les connais par cœur. Au milieu, la mémoire. On l’appelle le subconscient. Ce que tu as vécu y laisse des traces : des souvenirs, des habitudes, des réflexes dont tu ne sais plus toujours d’où ils viennent. Tout en bas, le superconscient. La tradition le décrit comme un endroit calme, sous les pensées et sous les souvenirs. Elle dit qu’il est accessible à chacun. Je ne te demande pas de la croire : à toi de voir ce que tu constates. Méditer, c’est laisser les pensées retomber, doucement, sans les chasser, et descendre à travers ces étages. Tu auras des pensées. C’est normal, ça fait partie du trajet. Ce calme profond, cette paix intérieure, tu les trouveras peut-être. Certains jours, ça dure une fraction de seconde. D’autres jours, rien du tout. Dans mon expérience, ces moments se sont allongés avec les années. Aujourd’hui, il m’arrive souvent d’entrer en méditation sans passer par les techniques, presque automatiquement, même en pleine journée. Au début, c’est la technique qui t’y conduit. Je ne peux pas te promettre que ce sera pareil pour toi : à toi de constater. Pas de miracle en une session. Aujourd’hui, tu n’as rien à réussir."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "C’est une secte ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Non, et tu peux le vérifier. La méthode est laïque. Aucune croyance à adopter, aucun mode de vie à changer. Le prix du cycle est affiché sur cette page : 180 € en groupe, 250 € en individuel. Tu apprends des techniques, tu les pratiques, et tu peux poser toutes les questions critiques que tu veux, sur la méthode comme sur la lignée."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Est-ce compatible avec ma religion ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "En général, oui. Aucune religion n’est demandée et tu n’as pas à quitter la tienne. Tes prières restent. Si ta religion a des règles précises sur la méditation, parlons-en avant l’inscription."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Combien de temps par jour ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Au départ, 20 minutes, une fois. La suite se construit au fil des rendez-vous."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Puis-je garder une autre méditation ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Pendant le cycle, mets-la de côté pour ne pas mélanger les consignes. Tu pourras reprendre ensuite si tu le souhaites."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Est-ce que tu me tiens la main ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Non. Je te donne les techniques, je t’aide si tu bloques, je te conseille. Tu fais le travail — et c’est là que ça compte."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "En groupe, dois-je raconter ma vie ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Non. Tu partages seulement ce que tu veux. Ce que tu me confies reste confidentiel, tout simplement."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "La méditation aide-t-elle contre le stress ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Elle peut aider, si tu pratiques régulièrement. Tes soucis seront toujours là, mais tu apprends à ne plus partir avec chaque pensée. Chez moi, beaucoup de choses se sont apaisées ainsi, avec les années. Le bien-être n’arrive pas en une session : il se construit, vingt minutes après vingt minutes. Si le stress te déborde, parles-en aussi à ton médecin."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "En combien de temps vais-je voir un effet ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Je ne promets ni délai ni résultat : personne ne peut honnêtement le promettre. La méthode demande de la régularité. À chaque rendez-vous de vérification, on regarde ensemble ce que tu constates, y compris si rien ne change."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "J’ai un suivi médical ou psychologique.",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Parlons-en avant l’inscription. Cette pratique n’est pas un traitement : ne modifie rien sans ton médecin. En cas de schizophrénie, je n’enseigne pas la méditation."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- /referencement -->
 </head>
 <body>
-
-<nav class="site-nav" id="snav">
-  <a href="/" class="site-nav-logo">
-    <svg width="36" height="36" viewBox="0 0 56 56" xmlns="http://www.w3.org/2000/svg">
-      <circle cx="28" cy="28" r="26" fill="none" stroke="#C9A84C" stroke-width="0.8" opacity="0.9"/>
-      <circle cx="28" cy="28" r="21" fill="none" stroke="#C9A84C" stroke-width="0.8" opacity="0.8"/>
-      <circle cx="28" cy="28" r="16" fill="none" stroke="#C9A84C" stroke-width="0.8" opacity="0.7"/>
-      <circle cx="28" cy="28" r="11" fill="none" stroke="#C9A84C" stroke-width="0.8" opacity="0.6"/>
-      <circle cx="28" cy="28" r="6" fill="none" stroke="#C9A84C" stroke-width="0.8" opacity="0.5"/>
-      <circle cx="28" cy="2" r="2.2" fill="#C9A84C" opacity="0.75"/>
-      <circle cx="47.5" cy="9.5" r="2.2" fill="#C9A84C" opacity="0.75"/>
-      <circle cx="54" cy="28" r="2.2" fill="#C9A84C" opacity="0.75"/>
-      <circle cx="47.5" cy="46.5" r="2.2" fill="#C9A84C" opacity="0.75"/>
-      <circle cx="28" cy="54" r="2.2" fill="#C9A84C" opacity="0.75"/>
-      <circle cx="8.5" cy="46.5" r="2.2" fill="#C9A84C" opacity="0.75"/>
-      <circle cx="2" cy="28" r="2.2" fill="#C9A84C" opacity="0.75"/>
-      <circle cx="8.5" cy="9.5" r="2.2" fill="#C9A84C" opacity="0.75"/>
-      <defs><linearGradient id="fg" x1="0" y1="1" x2="0" y2="0"><stop offset="0%" stop-color="#C4714A"/><stop offset="100%" stop-color="#F0EAE0"/></linearGradient></defs>
-      <ellipse cx="28" cy="26" rx="3" ry="5" fill="url(#fg)" opacity="0.9"/>
-    </svg>
-    <div class="site-nav-logo-text">IFSU studio<span>Yoga &amp; méditation</span></div>
+<a class="skip" href="#main">Aller au contenu</a>
+<div id="bar"></div>
+<header id="top">
+ <div class="wrap nav">
+  <a class="brand" href="index.html" aria-label="IFSU studio, accueil">
+   <img src="logo-128.png" width="46" height="46" alt="" style="border-radius:50%">
+   <span>IFSU studio<small>Marjorie Mathieu · Ath</small></span>
   </a>
-  <button class="site-nav-burger" id="sburger" aria-label="Menu" aria-expanded="false" aria-controls="snav-links"><span></span><span></span><span></span></button>
-  <ul class="site-nav-links" id="snav-links">
-    <li><a href="/">Accueil</a></li>
-    <li><a href="yoga.html">Yoga</a></li>
-    <li><a href="meditation.html" class="active">Méditation</a></li>
-    <li><a href="carnets.html">Carnets</a></li>
-    <li><a href="ateliers.html">Ateliers</a></li>
-    <li><a href="retraite.html">Retraite</a></li>
-  </ul>
-  <a class="lang-flag" href="/en/meditation.html" hreflang="en" lang="en" title="English version" aria-label="English version"><svg viewBox="0 0 60 40" width="30" height="20" aria-hidden="true" focusable="false" style="display:block;border-radius:3px"><clipPath id="ukc"><rect width="60" height="40" rx="3"/></clipPath><g clip-path="url(#ukc)"><rect width="60" height="40" fill="#012169"/><path d="M0,0L60,40M60,0L0,40" stroke="#fff" stroke-width="8"/><path d="M0,0L60,40M60,0L0,40" stroke="#C8102E" stroke-width="3"/><path d="M30,0V40M0,20H60" stroke="#fff" stroke-width="13"/><path d="M30,0V40M0,20H60" stroke="#C8102E" stroke-width="7"/></g></svg><span>EN</span></a>
-  
-  
-</nav>
+  <nav class="links" id="menu" aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="yoga.html">Yoga</a><a href="meditation.html" aria-current="page">Méditation</a><a href="ateliers.html">Ateliers</a><a href="carnets.html">Carnets</a><a href="retraite.html">Retraite</a></nav>
+  <div class="navend">
+   <a class="lang" href="en/meditation.html" hreflang="en" lang="en" title="English version">EN</a>
+   <a class="btn btn-primary" href="#contact">Écris-moi</a>
+   <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+ </div>
+</header>
+<main id="main">
 
 <!-- HERO -->
-<section id="hero">
-  <div class="hbg"></div>
-  <div class="hgrain"></div>
-  <div class="hero-inner">
-    <span class="he">Méditation Védique · IFSU Belgique · Ath</span>
-    <h1 class="ht">
-      La méditation<br>védique <em>IFSU</em>
-    </h1>
-    <p class="hs">Pas de la relaxation, pas une croyance : une méthode concrète, transmise depuis 1975 dans la lignée de Gururaj Ananda Yogi. Deux façons d'y entrer, selon ton point de départ.</p>
-    <div class="ha">
-      <a href="#deux-offres" class="btn-g">Voir les deux offres</a>
-      <a href="#marjorie" class="btn-o">Qui enseigne</a>
-    </div>
+<style>
+#accueil{overflow:hidden}
+.hphoto{object-position:50% 40%}
+</style>
+<section id="accueil" class="hero1">
+ <div class="b1" data-s=".12"></div><div class="b2" data-s="-.08"></div>
+ <div class="wrap hero">
+  <div>
+   <p class="eyebrow rv">Cours de méditation à Ath</p>
+   <h1 class="rv" data-d="1">Apprendre à méditer, <mark>un pas après l’autre.</mark></h1>
+   <p class="lead rv" data-d="2">Méditation IFSU, le Chemin du Déploiement. Un cycle de 8 sessions, en groupe ou en individuel, dans la continuité du yoga. La méthode est laïque : aucune croyance, aucune religion n’est demandée.</p>
+   <p class="lead rv" data-d="2" style="margin-top:1rem">Jamais médité ? Ou tu as essayé, puis lâché ? Tu peux démarrer ici.</p>
+   <p class="lead rv" data-d="2" style="margin-top:1rem"><b>180&nbsp;€ en groupe, 250&nbsp;€ en individuel.</b> On commence par faire connaissance : 30 minutes, gratuites et sans engagement.</p>
+   <div class="cta rv" data-d="3" style="margin-top:1.8rem">
+    <a class="btn btn-primary" href="#cycle">Voir comment ça se passe <span class="ar" aria-hidden="true">→</span></a>
+    <a class="btn btn-ghost" href="#marjorie">Qui t’accompagne</a>
+   </div>
   </div>
-  <div class="hero-emblem">
-    <img src="assets/media/meditation-img-1.png" alt="Emblème IFSU">
+  <div class="sunwrap">
+   <div class="ring r3" aria-hidden="true"></div><div class="ring r1" aria-hidden="true"></div><div class="ring r2" aria-hidden="true"></div>
+   <img fetchpriority="high" class="hphoto" src="meditation-groupe.webp" alt="Une femme assise, les yeux fermés, au milieu d’un groupe en méditation" width="900" height="900">
+   <span class="dot d1" data-s=".25" aria-hidden="true"></span><span class="dot d2" data-s="-.18" aria-hidden="true"></span><span class="dot d3" data-s=".15" aria-hidden="true"></span>
   </div>
-  <div class="hscroll">Continue</div>
+ </div>
 </section>
 
-<div class="sep"></div>
+<!-- REPÈRES -->
+<section id="faits" class="band sec-band" aria-label="En quelques repères">
+ <svg class="wv wv-t" viewBox="0 0 1440 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1440V24C1200 46 960 4 720 22S240 42 0 18Z" fill="#fff"/></svg>
+ <svg class="wv wv-b" viewBox="0 0 1440 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1440V24C1200 46 960 4 720 22S240 42 0 18Z" fill="#fff"/></svg>
+ <span class="deco" style="width:260px;height:260px;right:-60px;top:20%;background:radial-gradient(circle,rgba(255,255,255,.55),rgba(255,255,255,0) 70%)" data-p=".15"></span>
+ <div class="wrap">
+  <ul class="facts">
+   <li class="rv"><b data-count="8">8</b><span>sessions dans le cycle</span></li>
+   <li class="rv" data-d="1"><b data-count="4">4</b><span>techniques, découvertes une par une</span></li>
+   <li class="rv" data-d="2"><b data-count="20">20</b><span>minutes par jour pour poser les bases</span></li>
+   <li class="rv" data-d="3"><b data-count="2013">2013</b><span>mes premiers pas en méditation</span></li>
+  </ul>
+ </div>
+</section>
 
-<!-- POURQUOI DEUX OFFRES -->
-<section id="deux-offres">
-  <div class="sw">
-    <p class="sl rv">Deux portes d'entrée</p>
-    <h2 class="st rv">Pourquoi<br>deux <em>offres ?</em></h2>
-    <div class="do-lead rv">
-      <p>Tu fermes les yeux trente secondes. Ta tête fait la liste des courses, rejoue la dernière réunion, se demande si le gaz est coupé. C’est attendu.</p>
-      <p>C’est aussi ce qui fait peur : on croit qu’il y a quelque chose à réussir, et on n’a jamais vu de quoi il s’agit. On ne commence pas tous au même endroit, alors il y a deux portes.</p>
-      <p>L’atelier sert à voir de près, sans rien avoir à croire. Il ne fait pas de toi un méditant. Il te laisse décider si tu veux aller plus loin.</p>
-      <p>Le cycle sert à apprendre les techniques pour de bon. Je transmets, je t’aide quand tu bloques, je ne te tiens pas la main. Le travail, c’est toi qui le fais.</p>
-    </div>
-
-    <div class="pq rv">
-      <p>Une vitre sale ne se nettoie pas en deux minutes, ni une seule fois. Tu passes le chiffon, la poussière revient, tu repasses le chiffon. Méditer, c’est ce geste-là, appliqué à l’attention : s’asseoir, constater qu’elle est partie, revenir. Rien à réussir.</p>
-    </div>
-
-    <div class="do-grid">
-      <div class="do-card rv">
-        <span class="do-tag">Pour voir</span>
-        <h3>L’atelier <em>découverte</em></h3>
-        <p>L’atelier découverte s’adresse à toi si tu ne connais pas du tout la méditation, ou si tu hésites à te lancer. Tu pratiques, tu vois ce que c’est, tu n’as rien à croire. Trois ateliers à Ath, cinq personnes au maximum, des audios guidés pour pratiquer chez toi. À la fin, tu sais si tu veux continuer. 180 €.</p>
-        <a href="atelier-decouverte.html" class="do-card-link">Voir l’atelier découverte →</a>
-      </div>
-      <div class="do-card rv d2">
-        <span class="do-tag">Pour pratiquer</span>
-        <h3>Le cycle <em>individuel</em></h3>
-        <p>Le cycle individuel, c’est apprendre à méditer avec moi, une personne à la fois. Méditer, c’est s’asseoir calmement et s’entraîner à ramener son attention pendant que les pensées passent. Ça s’apprend comme un geste : avec quelqu’un qui montre. Je te prescris un ensemble de techniques, choisi pour toi, et je te les montre une à une, à Ath ou par internet, sur écran. Si ça coince, on regarde ensemble. Les techniques, c’est toi qui les pratiques : je ne peux pas le faire à ta place. On commence par peu de temps, et la pratique demande de revenir chaque jour. C’est pour ça que je ne l’ouvre qu’aux personnes décidées à s’y mettre. 250 €, payable en une ou deux fois.</p>
-        <a href="cycle-individuel.html" class="do-card-link">Voir le cycle individuel →</a>
-      </div>
-    </div>
-
-    <p class="do-after rv">Le groupe de méditation du lundi, en ligne, est réservé aux personnes qui ont suivi le cycle individuel et qui pratiquent régulièrement. Il réunit des pratiquants de longue date : je n'y réexplique pas les techniques. Le groupe est gratuit, sans frais supplémentaires.</p>
-
-    <div class="do-close rv">
-      <p>Pour voir par toi-même : l’atelier.</p>
-      <a href="atelier-decouverte.html" class="btn-g">Découvrir l’atelier</a>
-    </div>
-    <div class="do-close rv" style="margin-top:1.2rem">
-      <p>Si tu sais déjà que tu veux apprendre les techniques : écris-moi.</p>
-      <a href="mailto:ifsu@etik.com?subject=Cycle individuel méditation IFSU" class="btn-line">ifsu@etik.com</a>
-    </div>
+<!-- PENSÉES -->
+<style>
+#pensees{background:var(--paper)}
+.pgrid2{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(2rem,6vw,5rem);align-items:center}
+.pimg{position:relative;width:100%;aspect-ratio:4/5;border-radius:999px 999px 30px 30px;overflow:hidden;box-shadow:0 30px 50px -34px rgba(68,58,102,.6);background:var(--sun-soft)}
+.pimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.bigq{font:700 clamp(1.7rem,3.6vw,2.9rem)/1.12 var(--f-display);color:var(--ink);letter-spacing:-.02em;margin-bottom:1.6rem;text-wrap:balance}
+.pgrid2 .txt p + p{margin-top:1rem}
+.comme{margin-top:1.8rem;background:var(--ink);color:#fff;border-radius:28px;padding:1.6rem 1.8rem;box-shadow:0 26px 44px -34px rgba(68,58,102,.8)}
+.comme b{display:block;color:var(--sun);font:700 1.35rem/1.2 var(--f-display);margin-bottom:.5rem}
+@media(max-width:860px){.pgrid2{grid-template-columns:1fr}.pimg{max-width:300px;margin-inline:auto}}
+</style>
+<section id="pensees">
+ <span class="deco" style="width:16px;height:16px;left:6%;top:12%;background:var(--accent)" data-p="-.16"></span>
+ <div class="wrap pgrid2">
+  <div class="pimg rv rv-l clip"><img loading="lazy" decoding="async" src="meditation-mains.webp" alt="Mains posées sur les genoux, doigts légèrement joints, pendant une assise" width="900" height="900"></div>
+  <div>
+   <p class="eyebrow rv">Avant de commencer</p>
+   <h2 class="bigq rv" data-d="1">« J’y arriverai pas, j’ai trop de pensées. »</h2>
+   <div class="txt">
+    <p class="rv">Des pensées, il y en aura : c’est normal, et ça fait partie de la méditation. Personne ne te demande de faire le vide dans ta tête. Ce que tu apprends, c’est à revenir doucement à la technique quand tu t’aperçois que tu es parti·e dans une pensée.</p>
+    <p class="rv">Si tu bloques, on regarde ensemble comment tu t’y prends et on ajuste. C’est ce qu’un livre ou une vidéo ne peut pas faire : voir comment tu respires et où tu coinces. Je ne lis pas dans les pensées, mais je vois ta pratique, et je te le dis.</p>
+   </div>
+   <div class="comme rv"><b>Viens comme tu es.</b>Aucune étiquette à prendre, aucun mode de vie à changer.</div>
+   <div class="chemin rv">
+    <h3 style="margin-bottom:.6rem">Il y a une place pour toi, même si ça secoue.</h3>
+    <p>Une séparation, un boulot qui pèse, des factures, ou rien de précis mais ça tourne : tu n’as pas à aller mieux avant de commencer. Tu apprends pas à pas.</p>
+    <p style="margin-top:.8rem">Si tu es suivi·e par un médecin ou un psychologue, on en parle avant l’inscription. La méditation n’est pas un traitement et ne le remplace pas.</p>
+   </div>
   </div>
+ </div>
 </section>
 
-<div class="sep"></div>
-
-<!-- POURQUOI DES TECHNIQUES -->
-<section id="pourquoi-techniques">
-  <div class="sw">
-<div class="split"><div class="split-text">
-    <p class="sl rv">Pourquoi des techniques</p>
-    <h2 class="st rv">Le mental a besoin<br>d’un <em>appui.</em></h2>
-    <div class="pt-body rv">
-      <p>Essaie, là : sens où va ton attention quand tu ne la diriges pas. Elle part. Ça se constate, ça ne se note pas.</p>
-      <p>Les techniques sont ce à quoi on revient quand elle est partie. Sans appui, on se bat contre ses pensées, ou on les suit jusqu’au bout. Avec un appui, on constate, on revient, on recommence. Ce n’est pas glamour. C’est une rambarde : on ne la regarde pas, mais on est content de l’avoir dans l’escalier.</p>
-      <p>Dans les Yoga Sūtra (I.12), Patañjali décrit deux temps : une pratique répétée (<em>abhyāsa</em>), puis un détachement (<em>vairāgya</em>). L’appui d’abord, le détachement ensuite.</p>
-      <p>Selon <em>La Voie du Déploiement</em> (<em>The Path of Unfoldment</em>), des techniques mal adaptées n’ont aucun effet, ou un effet qui ne convient pas. C’est pour ça que le cycle se fait en individuel : on regarde ton point de départ, je prescris l’ensemble qui te correspond, on ajuste.</p>
-      <p>Chez moi, un exemple. En voiture, quelqu’un fait une manœuvre qui m’énerve. La colère monte quand même, le corps réagit avant moi. Mais il m’arrive de le remarquer, de revenir au pranayama (un souffle à rythme prescrit, l’une de mes techniques) et de relâcher plus vite. Pas à chaque fois.</p>
-      <p>La tradition décrit des appuis qui comptent moins avec les années. Je ne sais pas si ça arrive pour tout le monde, ni quand.</p>
-    </div>
-  
-</div><figure class="split-fig"><img src="/assets/media/inserts/meditation-mains.webp" alt="Mains en geste de méditation, personne assise en tailleur" width="900" height="900" loading="lazy" decoding="async"></figure></div>
-</div>
-</section>
-
-<div class="sep"></div>
-
-<!-- CE QUE C'EST -->
-<section id="ce-que-cest">
-  <div class="sw">
-    <p class="sl rv">La méthode en trois lignes</p>
-    <h2 class="st rv">Ce que c'est,<br>ce que ça <em>n'est pas.</em></h2>
-    <div class="cq-grid">
-      <div class="cq-item rv">
-        <h3>Une méthode, une lignée</h3>
-        <p>La méditation védique IFSU suit la méthode Path of Unfoldment, enseignée par Gururaj Ananda Yogi. L'IFSU a été fondée en 1975 : c'est une association à but non lucratif, présente dans 8 pays.</p>
-      </div>
-      <div class="cq-item rv d1">
-        <h3>Rien à croire</h3>
-        <p>L'IFSU est non-sectaire, non-dogmatique, compatible avec toutes les croyances — ou aucune. Tu pratiques et tu observes.</p>
-      </div>
-      <div class="cq-item rv d2">
-        <h3>Un travail régulier</h3>
-        <p>Ce n'est pas cinq minutes sur une appli. La pratique commence à 20 minutes par jour, puis monte en charge progressivement.</p>
-      </div>
-    </div>
+<!-- COMMENT ÇA SE PASSE -->
+<style>
+#cycle{background:linear-gradient(180deg,var(--sun-soft) 0%,var(--paper) 100%)}
+.chead2{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,5vw,4rem);align-items:center;margin-bottom:2.4rem}
+.photo-r{position:relative;aspect-ratio:1;border-radius:34px;overflow:hidden;box-shadow:0 30px 50px -34px rgba(68,58,102,.65)}
+.photo-r img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.chemin{border:2px dashed rgba(68,58,102,.35);border-radius:24px;padding:1.3rem 1.6rem;margin-top:1.4rem;background:rgba(255,255,255,.7)}
+.msteps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:s;margin:3rem 0 2.6rem;padding:0;list-style:none}
+.msteps li{counter-increment:s;background:#fff;border:1px solid var(--line);border-radius:24px;padding:1.9rem 1.3rem 1.4rem;position:relative;transition:transform .3s,box-shadow .3s}
+.msteps li:hover{transform:translateY(-6px);box-shadow:0 22px 34px -24px rgba(68,58,102,.55)}
+.msteps li::before{content:counter(s);position:absolute;top:-1.1rem;left:1.2rem;width:2.4rem;height:2.4rem;border-radius:50%;background:var(--accent-deep);color:#fff;display:grid;place-items:center;font:700 1.15rem var(--f-display);box-shadow:0 10px 18px -10px rgba(231,45,65,.8)}
+.msteps b{display:block;font:700 1.15rem/1.2 var(--f-display);color:var(--ink);margin-bottom:.45rem}
+.msteps li:nth-child(even){background:var(--sun-soft);border-color:var(--sun)}
+.offers{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;margin-bottom:1.6rem}
+.offer{background:#fff;border:1px solid var(--line);border-radius:26px;padding:1.9rem 1.7rem;display:grid;gap:.8rem;align-content:start;transition:transform .35s,box-shadow .35s}
+.offer:hover{transform:translateY(-6px);box-shadow:0 26px 40px -28px rgba(68,58,102,.55)}
+.offer .tag{justify-self:start;padding:.4rem .8rem;border-radius:999px;background:var(--sun-soft);font:600 .78rem/1 var(--f-body);letter-spacing:.12em;text-transform:uppercase;color:var(--ink)}
+.offer h3{font-size:1.5rem}
+.offer .amt{font:700 2.4rem/1 var(--f-display);color:var(--ink);letter-spacing:-.02em}
+.offer small{font-size:.95rem;line-height:1.45}
+.offer.own{grid-column:1/-1;background:var(--sun-soft);border:2px dashed var(--sun);grid-template-columns:1fr auto;align-items:center;column-gap:2rem}.offer.own .tag{grid-column:1/-1}.offer.own h3,.offer.own p{grid-column:1}.offer.own .btn{grid-column:2;grid-row:2/4;align-self:center;justify-self:end}
+.recap{font-weight:600;color:var(--ink);margin:0 0 1.6rem}
+.apres{display:flex;flex-wrap:wrap;gap:1rem 1.6rem;align-items:center;justify-content:space-between;padding:1.3rem 1.6rem;border-radius:22px;background:var(--rose-soft);color:var(--ink);margin-bottom:2rem}
+.apres p{max-width:64ch}
+@media(max-width:980px){.msteps{grid-template-columns:1fr 1fr}}
+@media(max-width:860px){.chead2,.offers{grid-template-columns:1fr}.offer.own{grid-template-columns:1fr}.offer.own .btn{grid-column:1;grid-row:auto;justify-self:start}.photo-r{max-width:420px}}
+@media(max-width:520px){.msteps{grid-template-columns:1fr}}
+</style>
+<section id="cycle">
+ <span class="deco" style="width:460px;height:460px;left:-170px;top:18%;background:radial-gradient(circle,rgba(241,83,95,.22),rgba(241,83,95,0) 68%)" data-p=".12"></span>
+ <span class="deco" style="width:22px;height:22px;right:7%;bottom:18%;background:var(--sun)" data-p="-.2"></span>
+ <div class="wrap">
+  <div class="chead2">
+   <div>
+    <p class="eyebrow rv">Le cycle</p>
+    <h2 class="rv" style="margin-bottom:1rem">Comment ça se passe</h2>
+    <p class="rv" data-d="1">Un cycle complet de 8 sessions, au choix en groupe ou en individuel. Quatre techniques, idéalement une session par semaine.</p>
+   </div>
+   <div class="photo-r rv rv-r clip"><img loading="lazy" decoding="async" src="studio-groupe.webp" alt="Un groupe assis en cercle au studio, à la lumière de bougies" width="1000" height="1000"></div>
   </div>
+  <ol class="msteps">
+   <li class="rv"><b>On fait connaissance.</b>Un rendez-vous privé et gratuit de 30 minutes. Tu poses tes questions, sans engagement.</li>
+   <li class="rv" data-d="1"><b>Tu apprends une technique.</b>Une leçon, puis tu pratiques chez toi.</li>
+   <li class="rv" data-d="2"><b>On vérifie.</b>Un second rendez-vous pour corriger et répondre à tes questions. Puis on passe à la technique suivante.</li>
+   <li class="rv" data-d="3"><b>Après le cycle.</b>Tu peux rejoindre le groupe en ligne du lundi, sans frais supplémentaires.</li>
+  </ol>
+  <div class="chemin rv" style="margin:0 0 2.2rem"><p><b>Ce qui peut bouger en chemin.</b> Certaines sessions seront calmes et posées, d’autres plus remuantes ou dispersées. Il arrive aussi que de la fatigue ou des émotions remontent. Fais-moi signe, n’attends pas la rencontre suivante si quelque chose te pèse. Si c’est trop intense, on raccourcit les sessions ou on suspend, et si ça persiste je t’invite à en parler à ton médecin. Je ne vends pas un état garanti : je te montre comment faire, et on fait le point ensemble.</p></div>
+  <div class="offers">
+   <article class="offer rv"><span class="tag">En groupe, à Ath</span><h3>Le cycle en groupe</h3>
+    <p class="amt">180 €</p>
+    <p>Huit sessions, le jeudi ou le samedi. Lieu : IFSU studio, rue des Hauts-Degrés 20, Ath. Réglable en deux fois.</p>
+    <p><b>Les jeudis, de 18h30 à 20h30 :</b> 21 janvier, 28 janvier, 4 février, <b>vendredi 12 février</b> (exceptionnellement), 18 février, 11 mars, 18 mars, 25 mars.</p>
+    <p><b>Les samedis, de 10h à 12h :</b> 23 janvier, 30 janvier, 6 février, 13 février, 20 février, 13 mars, 20 mars, 27 mars.</p>
+    <p>Pas de session pendant le congé de détente.</p></article>
+   <article class="offer rv" data-d="1"><span class="tag">En individuel, à Ath ou en visio</span><h3>Le cycle individuel</h3>
+    <p class="amt">250 €</p>
+    <p>Quatre techniques sur 8 sessions, sur rendez-vous, seul·e ou accompagné·e d’un proche ou d’un ami. Réglable en deux fois.</p>
+    <small>Pour un suivi sur mesure, à ton rythme.</small></article>
+   <article class="offer own rv" data-d="2"><span class="tag">Ton propre groupe</span><h3>Les dates ne te conviennent pas ?</h3>
+    <p>Si tu arrives à réunir trois personnes, on peut fixer ensemble une date qui t’arrange. Le cycle reste à 180 € par personne.</p>
+    <a class="btn btn-ghost" href="mailto:ifsu@etik.com?subject=Un%20groupe%20pour%20le%20cycle%20de%20m%C3%A9ditation">Proposer un groupe <span class="ar" aria-hidden="true">→</span></a></article>
+  </div>
+  <div class="chemin rv" id="solidaire" style="margin:0 0 1.6rem">
+   <h3 style="margin-bottom:.6rem">L’argent ne doit pas être un frein</h3>
+   <p>Si tu es aux études, sans emploi, au CPAS, en incapacité de travail ou avec une petite pension, je te propose le cycle en groupe à 1&nbsp;€ symbolique. Ou du chocolat au lait et aux noisettes, mon point faible 😉</p>
+   <p style="margin-top:.8rem">Je te crois, tu n’as rien à prouver. Deux places par groupe sont prévues ; si elles sont prises, on regarde pour le suivant. Je te demande de venir, de pratiquer entre les séances et de me prévenir en cas d’empêchement.</p>
+   <p style="margin-top:.8rem">Un mot suffit.</p>
+   <div class="cta" style="margin-top:1rem">
+   <div class="choix"><button type="button" class="btn btn-primary" aria-expanded="false">Écris-moi</button><div class="choix-trois" role="group" aria-label="Choisir comment me contacter"><a href="https://wa.me/32477091803?text=Bonjour%20Marjorie%2C%20au%20sujet%20du%20cycle%20de%20m%C3%A9ditation%20%3A" rel="noopener">WhatsApp</a><a href="mailto:ifsu@etik.com?subject=Cycle%20de%20m%C3%A9ditation">E-mail</a><a href="https://m.me/IFSU.Yoga.Meditation.Ath" rel="noopener">Messenger</a></div></div>
+  </div>
+  </div>
+  <div class="apres rv">
+   <p><b>Et après ?</b></p>
+   <p><b>Le groupe en ligne du lundi soir</b> : tu peux le rejoindre, sans frais supplémentaires.</p>
+   <p><b>Les retraites et les journées de méditation</b> : une retraite par an en Belgique, d’autres un peu partout en Europe, et des journées que j’organiserai à Ath ou ailleurs. Elles sont payantes, à part.</p>
+   <p><b>Ton mantra personnel</b> : le cycle n’en comprend pas. Une étape individuelle est possible avec Breeyana Borum, enseignante IFSU. C’est avec elle que tu le reçois, sans frais supplémentaires.</p>
+   <div class="choix"><button type="button" class="btn btn-primary" aria-expanded="false">Demander une place <span class="ar" aria-hidden="true">→</span></button><div class="choix-trois" role="group" aria-label="Choisir comment me contacter"><a href="https://wa.me/32477091803?text=Bonjour%20Marjorie%2C%20je%20souhaite%20une%20place%20pour%20le%20cycle%20de%20m%C3%A9ditation." rel="noopener">WhatsApp</a><a href="mailto:ifsu@etik.com?subject=Demande%20de%20place%20%E2%80%94%20cycle%20de%20m%C3%A9ditation">E-mail</a><a href="https://m.me/IFSU.Yoga.Meditation.Ath" rel="noopener">Messenger</a></div></div>
+  </div>
+ </div>
 </section>
 
-<div class="sep"></div>
+<!-- LIGNÉE -->
+<style>
+#lignee{background:var(--paper)}
+.lgrid{display:grid;grid-template-columns:.7fr 1.3fr;gap:clamp(2rem,6vw,5rem);align-items:center}
+.emb{position:relative;width:min(100%,340px);aspect-ratio:1;margin-inline:auto}
+.emb::before{content:"";position:absolute;inset:-6%;border-radius:50%;border:2px dashed rgba(68,58,102,.35);animation:spin 80s linear infinite}
+.emb::after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle,#fff4b8,#f8c26a);animation:breathe 9s ease-in-out infinite}
+.emb img{position:absolute;inset:9%;width:82%;height:82%;object-fit:contain;border-radius:50%;background:#fff;z-index:1;box-shadow:0 24px 44px -26px rgba(68,58,102,.7)}
+.lcards{display:grid;gap:1.2rem;margin-top:1.8rem}
+.lc{background:#fff;border:1px solid var(--line);border-left:6px solid var(--sun);border-radius:0 24px 24px 0;padding:1.3rem 1.5rem;transition:transform .3s,box-shadow .3s}
+.lc:nth-child(2){border-left-color:var(--accent)}.lc:nth-child(3){border-left-color:var(--ink)}
+.lc:hover{transform:translateX(8px);box-shadow:0 22px 34px -26px rgba(68,58,102,.55)}
+.lc h3{font-size:1.25rem;margin-bottom:.4rem}
+@media(max-width:860px){.lgrid{grid-template-columns:1fr}.emb{width:min(70%,260px)}}
+</style>
+<section id="lignee">
+ <div class="wrap lgrid">
+  <div class="pimg rv rv-l clip" style="max-width:380px;margin-inline:auto"><img src="gururaj.webp" alt="Portrait de Gururaj Ananda Yogi, les mains jointes" width="729" height="1000" loading="lazy" style="object-position:50% 20%"></div>
+  <div>
+   <p class="eyebrow rv">Une méthode, une lignée</p>
+   <h2 class="rv">Ce qui est transmis, et par qui</h2>
+   <div class="lcards">
+    <article class="lc rv"><h3>Gururaj Ananda Yogi (1932-1988)</h3><p>À cinq ans, il s’enfuit de chez lui pour chercher Dieu. Ses élèves racontent qu’on l’a retrouvé quatre mois et demi plus tard, pieds nus dans une rue de village. Il avait fait le tour des temples, mais « les dieux étaient sans vie et ne voulaient pas me parler ». Alors il a cherché ailleurs : en lui.</p></article>
+    <article class="lc rv" data-d="1"><h3>Depuis 1975</h3><p>Il fonde cette année-là l’IFSU, International Foundation for Spiritual Unfoldment, présente en Belgique depuis 1989. Selon la lignée, la méthode vient du Raja Yoga.</p></article>
+   </div>
+   <details class="rv" data-d="2" style="margin-top:1.2rem"><summary>Lire son histoire</summary><div class="in"><p>Il naît au Gujarat, en Inde, dans une famille de commerçants et de fermiers. Adolescent, il lit tout ce qu’il trouve : les textes sacrés, la philosophie, la psychologie. Puis il s’aperçoit que les livres ne suffiront pas. Ce dont ils parlent, il veut le vivre.</p><p>Swami Pavitrananda devient son maître. Un jeudi après-midi, par grande chaleur, ils méditent ensemble. Deux heures passent ; lui aurait dit deux minutes. Il racontait en avoir gardé une joie qui ne l’a plus quitté.</p><p>Il rêve alors d’une grotte dans l’Himalaya. Son maître refuse : sa place est parmi les gens. Le voilà en Afrique du Sud, marié, père de famille, à la tête d’entreprises de cinéma, d’édition et de publicité. Il connaît les factures, les soucis, les enfants à élever. Il écrit aussi des poèmes et compose de la musique.</p><p>En 1975, après de graves ennuis cardiaques, il laisse les affaires et se met à enseigner. Treize ans durant, il voyage, jusqu’à neuf mois par an. Ses élèves ont gardé la liste de ses conférences : des universités, des congrès, une prison. Partout, il répond aux questions qu’on lui pose, les grandes comme les petites.</p><p>Il ne voulait ni culte ni piédestal. Il se disait un homme ordinaire, et demandait qu’on le traite comme tel. Son rôle, à ses yeux : aider chacun à trouver son propre guide, puis s’effacer. Ce jour-là, disait-il, « chacun devient son propre gourou ».</p><p>Il meurt chez lui, au Cap, en mai 1988. Restent sa voix et ses enregistrements. On les écoute encore.</p></div></details>
+  </div>
+ </div>
+</section>
 
 <!-- MARJORIE -->
+<style>
+#marjorie{background:var(--rose-soft)}
+.who2{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(2rem,6vw,5rem);align-items:center}
+.portrait{width:100%;aspect-ratio:4/5;max-width:380px;border-radius:999px 999px 28px 28px;background:linear-gradient(180deg,var(--sun),#f8c26a);position:relative;overflow:hidden;box-shadow:0 30px 50px -34px rgba(68,58,102,.6)}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.who2 p + p{margin-top:1rem}
+@media(max-width:820px){.who2{grid-template-columns:1fr}.portrait{max-width:280px;margin-inline:auto}}
+</style>
 <section id="marjorie">
-  <div class="sw">
-    <div class="marjorie-inner">
-      <div class="rv">
-        <div class="marjorie-visual">
-          <img src="assets/media/meditation-img-1.png" alt="IFSU" class="marjorie-emblem">
-          <div class="marjorie-name">Marjorie Mathieu</div>
-          <div class="marjorie-role">Co-responsable IFSU Belgique</div>
-          <div class="marjorie-badges">
-            <span class="mbadge">Pratique depuis 2013</span>
-            <span class="mbadge">Enseigne depuis 2014</span>
-            <span class="mbadge">Lignée Gururaj</span>
-            <span class="mbadge">Conseil BFMS</span>
-            <span class="mbadge">Ath, Hainaut</span>
-          </div>
-        </div>
-      </div>
-      <div class="rv d1">
-        <p class="sl">Qui enseigne</p>
-        <h2 class="st" style="font-size:2.5rem;">Je ne suis pas<br>une gourou.<br>Je suis <em>quelqu'un<br>qui pratique.</em></h2>
-        <p class="body-p">Je m'appelle Marjorie. Je pratique la méditation védique IFSU depuis 2013, transmise par Breeyana. Co-responsable de l'IFSU Belgique francophone, je fais aussi partie du conseil international BFMS (Belgique-France).</p>
-        <p class="body-k">Mon rôle</p>
-        <p class="body-p">Je te transmets les techniques telles que je les ai reçues, avec un cadre. Je réponds à tes questions et je te suis pendant le cycle : quand tu bloques, tu me le dis et on regarde ensemble. Ce que tu y trouves, je n'y ai pas accès, et je ne cherche pas à le deviner.</p>
-        <div class="honest-note" style="margin-top:1.8rem">
-          « Un vrai guide ne braque pas la lumière sur toi, mais sur le chemin, pour que tu ne trébuches pas. »
-          <span style="display:block;margin-top:.6rem;font-size:.8rem;font-style:normal;letter-spacing:.06em">Gururaj Ananda Yogi</span>
-        </div>
-        <p class="body-k">Ce que je constate dans ma pratique</p>
-        <p class="body-p">La méditation m'a fait regarder le mental de près : comment il tourne, ce qu'il répète. Une part de ce que j'appelle « moi » vient de l'extérieur : les habitudes, les héritages, les attentes des autres. Je cherche ce qui m'appartient vraiment, sans le décréter d'avance.</p>
-        <p class="body-p">Pendant la pratique, il arrive que les pensées passent sans m'accrocher. Un calme net s'installe, avec une joie intense. Ça dure quelques secondes. Avec les années, chez moi, ces secondes se sont allongées. Je décris ce que je constate, sans lui donner de nom.</p>
-        <p class="body-more">Si tu veux voir comment ça se travaille, <a class="body-link" href="atelier-decouverte.html">l'atelier découverte</a> est fait pour ça.</p>
-        <p class="body-k">D'où vient la méthode</p>
-        <p class="body-p">Gururaj a refusé toute sa vie qu'on fasse de lui un culte. Il a pourtant transmis jusqu'à sa mort, en 1988, et fondé l'IFSU en 1975 pour que la transmission lui survive. Je résume ainsi cette invitation de l'enseignement IFSU : expérimenter dans sa propre vie, observer ce qui est bénéfique et garder son esprit critique. Il s'agit d'une reformulation, pas d'une citation littérale. Je transmets les techniques ; ce qu'on y trouve, chacun le constate.</p>
-        <p class="body-more"><a class="body-link" href="cycle-individuel.html#gururaj">Qui est Gururaj&nbsp;&rarr;</a></p>
-        <p class="body-k">Pourquoi c'est payant</p>
-        <p class="body-p">Tu ne paies pas les techniques. Elles viennent de la lignée IFSU, une association à but non lucratif, et je ne les vends pas. Tu paies mon temps : les séances, le suivi individuel, les réponses à tes questions. Ce temps est mon travail, c'est pour ça qu'il a un prix.</p>
-        <p class="body-k">Ce qui peut remonter</p>
-        <p class="body-p">Il arrive que des sensations désagréables apparaissent pendant ou après la méditation. La tradition IFSU les décrit comme une libération de tension. Cela ne signifie pas qu'il faut persévérer à tout prix : si la pratique devient trop inconfortable, tu peux l'interrompre et m'en parler pour adapter les séances. La méditation ne remplace pas un accompagnement médical ou psychologique.</p>
-        <p class="body-k">Ce que je ne fais pas</p>
-        <p class="body-p">Je ne fais partie d'aucune Église et je ne te demande de croire à rien. Je ne promets aucun résultat. Si la pratique fait remonter des choses qui ne sont pas de mon ressort, je te renvoie vers un professionnel.</p>
-        <p class="body-more"><a class="body-link" href="/#qui-suis-je">Mon parcours, des coulisses à la méditation&nbsp;&rarr;</a></p>
-        <div class="honest-note">
-          « Si je me rends compte que cette pratique n'est pas pour toi, je te le dirai. Si tu veux en discuter avant de te lancer, contacte-moi : on en parle librement, sans engagement. Je préfère que tu aies toutes les infos avant de te déplacer. »
-        </div>
-      </div>
-    </div>
+ <span class="deco" style="width:340px;height:340px;right:-90px;bottom:-60px;border:3px solid rgba(249,213,15,.8)" data-p=".1"></span>
+ <div class="wrap who2">
+  <div class="portrait rv rv-l clip"><img loading="lazy" decoding="async" src="marjorie.webp" alt="Portrait de Marjorie Mathieu, souriante" width="760" height="1140"></div>
+  <div>
+   <p class="eyebrow rv">Qui t’accompagne</p>
+   <h2 class="rv" style="margin-bottom:1.3rem">Marjorie, quelqu’un qui pratique</h2>
+   <p class="rv" data-d="1">J’ai découvert la méditation en 2013, grâce à Breeyana. Je ne fais partie d’aucune Église et je ne te demande de croire à rien. J’enseigne depuis 2014. Dans mon expérience, c’est le viniyoga qui m’a amenée à la méditation : je voulais prolonger la paix intérieure ressentie après les cours de yoga. C’est l’une des raisons.</p>
+   <details class="rv" data-d="2"><summary>Ce qui me gênait au début</summary><div class="in"><p>Au début, le mot gourou me faisait fuir. En Europe, il a mauvaise réputation, et suivre un maître spirituel, ce n’est pas mon truc. J’ai mis deux ans avant de commencer. Puis j’ai sauté le pas.</p><p>Ce qui a changé ? J’ai compris qu’en sanskrit, gourou désigne un maître, celui qui enseigne. Et celui-ci, d’après ce que j’en ai appris, ne gardait aucun élève. Il leur conseillait d’aller voir d’autres pratiques et de lire les textes sur le yoga et la méditation. Il leur demandait de le questionner sans limite sur leurs doutes, même ceux qui dérangent.</p><p>Aucune restriction : chacun reste libre de ses faits et gestes.</p><p>Cet outil, j’aurais aimé l’avoir plus tôt.</p></div></details>
+   <details class="rv" data-d="2"><summary>Pourquoi je continue</summary><div class="in"><p>Parce que cela me fait beaucoup de bien. Je vois le changement dans ma vie, dans mes relations avec les autres et avec ma famille : beaucoup de choses se sont apaisées. J’arrive à m’écouter, à entendre cette petite voix qui me parle tout le temps et que je n’écoutais pas. On connaît tous ces moments où l’on se dit : « Mince ! J’aurais mieux fait de m’écouter ! » La méditation m’a aidée à mieux m’écouter et à mieux choisir.</p><p>Je continue aussi parce que j’ai rencontré des gens formidables. J’avais peur qu’ils soient haut perchés, un peu hallucinés. C’est tout le contraire : les personnes que j’ai rencontrées sont adorables, à l’écoute, pleines d’empathie, de joie et de rires. J’ai vraiment trouvé ma place parmi elles. Elles viennent d’autres pays, d’autres cultures, et c’est très enrichissant. Aucun sujet n’est tabou : nous pouvons parler de nos doutes, sur les textes ou sur autre chose, sans que personne ne juge. J’y trouve beaucoup de compréhension et d’amour.</p></div></details>
   </div>
+ </div>
 </section>
 
-<div class="sep"></div>
-
-<!-- CTA -->
-<section id="cta">
-  <div class="cta-bg"></div>
-  <div class="cta-inner">
-    <img src="assets/media/meditation-img-1.png" alt="IFSU" class="cta-emblem">
-    <h2 class="cta-title">Une question<br>avant de <em>choisir ?</em></h2>
-    <p class="cta-sub">Écris-moi. On voit ensemble si l'atelier ou le cycle te convient. Et si ce n'est pas pour toi, je te le dis.</p>
-    <a href="mailto:ifsu@etik.com?subject=Question méditation IFSU" class="cta-btn">
-      Envoyer un email
-    </a>
-    <p class="cta-disclaimer">Pas de newsletter, pas de relance. Un échange honnête, c'est tout.</p>
-    <p class="cta-disclaimer" style="margin-top:1rem;font-style:normal"><a href="conditions.html" style="display:inline-block;margin-top:.6rem;padding:.5rem 1.2rem;border:1px solid #C9A84C;color:#C9A84C;text-decoration:none;font-weight:500;font-size:.88rem;font-style:normal;letter-spacing:.02em;border-radius:2px">Conditions : prix, paiement, rétractation</a></p>
-    <div class="cta-contacts">
-      <div class="cc"><div class="cc-l">E-mail</div><div class="cc-v">ifsu@etik.com</div></div>
-      <div class="cc"><div class="cc-l">WhatsApp</div><div class="cc-v"><a href="https://wa.me/32477091803" target="_blank" rel="noopener" style="color:inherit">0477 09 18 03</a></div></div>
-      <div class="cc"><div class="cc-l">Lieu</div><div class="cc-v">Ath, Hainaut</div></div>
-      <div class="cc"><div class="cc-l">En ligne</div><div class="cc-v"><a href="https://ifsu.online" target="_blank" rel="noopener" style="color:inherit">ifsu.online</a></div></div>
-    </div>
+<!-- QUESTIONS -->
+<style>
+.faqgrid{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(2rem,5vw,4rem);align-items:start;margin-top:2rem}
+.faqpic{position:sticky;top:96px;aspect-ratio:3/4;border-radius:30px;overflow:hidden;box-shadow:0 30px 50px -34px rgba(68,58,102,.6)}
+.faqpic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+@media(max-width:900px){.faqgrid{grid-template-columns:1fr}.faqpic{position:relative;top:0;aspect-ratio:4/3}}
+</style>
+<section id="faq">
+ <div class="wrap">
+  <p class="eyebrow rv">Questions</p>
+  <h2 class="rv">Les vraies questions méritent de vraies réponses</h2>
+  <div class="faqgrid">
+  <div class="faqs" style="margin-top:0">
+   <details class="rv"><summary>Qu’est-ce qu’on fait, quand on médite ?</summary><div class="in"><p>Voici une image, volontairement grossière : une maison à trois étages.</p><p><strong>En haut, les pensées.</strong> Celles du matin, de la voiture, de trois heures du matin. Elles défilent presque sans arrêt. Tu les connais par cœur.</p><p><strong>Au milieu, la mémoire.</strong> On l’appelle le subconscient. Ce que tu as vécu y laisse des traces : des souvenirs, des habitudes, des réflexes dont tu ne sais plus toujours d’où ils viennent.</p><p><strong>Tout en bas, le superconscient.</strong> La tradition le décrit comme un endroit calme, sous les pensées et sous les souvenirs. Elle dit qu’il est accessible à chacun. Je ne te demande pas de la croire : à toi de voir ce que tu constates.</p><p>Méditer, c’est laisser les pensées retomber, doucement, sans les chasser, et descendre à travers ces étages. Tu auras des pensées. C’est normal, ça fait partie du trajet.</p><p>Ce calme profond, cette paix intérieure, tu les trouveras peut-être. Certains jours, ça dure une fraction de seconde. D’autres jours, rien du tout. Dans mon expérience, ces moments se sont allongés avec les années. Aujourd’hui, il m’arrive souvent d’entrer en méditation sans passer par les techniques, presque automatiquement, même en pleine journée. Au début, c’est la technique qui t’y conduit. Je ne peux pas te promettre que ce sera pareil pour toi : à toi de constater.</p><p>Pas de miracle en une session. Aujourd’hui, tu n’as rien à réussir.</p></div></details>
+   <details class="rv"><summary>C’est une secte ?</summary><div class="in"><p>Non, et tu peux le vérifier. La méthode est laïque. Aucune croyance à adopter, aucun mode de vie à changer. Le prix du cycle est affiché sur cette page : 180 € en groupe, 250 € en individuel. Tu apprends des techniques, tu les pratiques, et tu peux poser toutes les questions critiques que tu veux, sur la méthode comme sur la lignée.</p></div></details>
+   <details class="rv"><summary>Est-ce compatible avec ma religion ?</summary><div class="in"><p>En général, oui. Aucune religion n’est demandée et tu n’as pas à quitter la tienne. Tes prières restent. Si ta religion a des règles précises sur la méditation, parlons-en avant l’inscription.</p></div></details>
+   <details class="rv"><summary>Combien de temps par jour ?</summary><div class="in"><p>Au départ, 20 minutes, une fois. La suite se construit au fil des rendez-vous.</p></div></details>
+   <details class="rv"><summary>Puis-je garder une autre méditation ?</summary><div class="in"><p>Pendant le cycle, mets-la de côté pour ne pas mélanger les consignes. Tu pourras reprendre ensuite si tu le souhaites.</p></div></details>
+   <details class="rv"><summary>Est-ce que tu me tiens la main ?</summary><div class="in"><p>Non. Je te donne les techniques, je t’aide si tu bloques, je te conseille. Tu fais le travail — et c’est là que ça compte.</p></div></details>
+   <details class="rv"><summary>En groupe, dois-je raconter ma vie ?</summary><div class="in"><p>Non. Tu partages seulement ce que tu veux. Ce que tu me confies reste confidentiel, tout simplement.</p></div></details>
+   <details class="rv"><summary>La méditation aide-t-elle contre le stress ?</summary><div class="in"><p>Elle peut aider, si tu pratiques régulièrement. Tes soucis seront toujours là, mais tu apprends à ne plus partir avec chaque pensée. Chez moi, beaucoup de choses se sont apaisées ainsi, avec les années. Le bien-être n’arrive pas en une session : il se construit, vingt minutes après vingt minutes.</p><p>Si le stress te déborde, parles-en aussi à ton médecin.</p></div></details>
+   <details class="rv"><summary>En combien de temps vais-je voir un effet ?</summary><div class="in"><p>Je ne promets ni délai ni résultat : personne ne peut honnêtement le promettre. La méthode demande de la régularité. À chaque rendez-vous de vérification, on regarde ensemble ce que tu constates, y compris si rien ne change.</p></div></details>
+   <details class="rv"><summary>J’ai un suivi médical ou psychologique.</summary><div class="in"><p>Parlons-en avant l’inscription. Cette pratique n’est pas un traitement : ne modifie rien sans ton médecin. En cas de schizophrénie, je n’enseigne pas la méditation.</p></div></details>
   </div>
+  <div class="faqpic rv rv-r clip"><img loading="lazy" decoding="async" src="studio-assis.webp" alt="Des personnes assises sur des chaises pliantes, à l’écoute, dans une pièce lumineuse" width="1000" height="1000"></div>
+  </div>
+ </div>
 </section>
 
-<!-- STICKY BAR -->
-<div class="sticky-bar" id="sbar">
-  <span class="sticky-text">Le silence intérieur, ça se pratique.</span>
-  <a href="mailto:ifsu@etik.com?subject=Rendez-vous méditation IFSU" class="sticky-btn">Rendez-vous sans engagement →</a>
-</div>
+<!-- CONTACT -->
+<section id="contact" class="band contactband">
+ <svg class="wv wv-t" viewBox="0 0 1440 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1440V24C1200 46 960 4 720 22S240 42 0 18Z" fill="#f4ede3"/></svg>
+ <svg class="wv wv-b" viewBox="0 0 1440 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1440V24C1200 46 960 4 720 22S240 42 0 18Z" fill="#443a66"/></svg>
+ <span class="deco" style="width:380px;height:380px;left:-110px;top:10%;background:radial-gradient(circle,rgba(255,255,255,.5),rgba(255,255,255,0) 70%)" data-p=".12"></span>
+ <span class="deco" style="width:200px;height:200px;right:6%;bottom:8%;border:3px solid rgba(68,58,102,.35)" data-p="-.12"></span>
+ <div class="wrap">
+  <h2 class="rv">Tu hésites encore&nbsp;? C’est permis</h2>
+  <p class="rv" data-d="1">Tu peux d’abord venir à un atelier-conférence (25&nbsp;€). Les dates seront annoncées sur la <a href="ateliers.html">page Ateliers</a>. <a href="mailto:ifsu@etik.com?subject=Pr%C3%A9venez-moi%20des%20prochains%20ateliers">Laisse-moi ton adresse mail</a> et je te préviens. Ou pose-moi ta question, même toute petite.</p>
+  <div class="cta rv" data-d="2">
+   <div class="choix"><button type="button" class="btn btn-primary" aria-expanded="false">Demander une place <span class="ar" aria-hidden="true">→</span></button><div class="choix-trois" role="group" aria-label="Choisir comment me contacter"><a href="https://wa.me/32477091803?text=Bonjour%20Marjorie%2C%20je%20souhaite%20une%20place%20pour%20le%20cycle%20de%20m%C3%A9ditation." rel="noopener">WhatsApp</a><a href="mailto:ifsu@etik.com?subject=Demande%20de%20place%20%E2%80%94%20cycle%20de%20m%C3%A9ditation">E-mail</a><a href="https://m.me/IFSU.Yoga.Meditation.Ath" rel="noopener">Messenger</a></div></div>
+   <a class="btn btn-ghost" href="mailto:ifsu@etik.com?subject=Premier%20rendez-vous%20gratuit">Premier rendez-vous gratuit</a>
+  </div>
+  <p class="rv" data-d="3" style="margin-top:1.6rem;font-size:1rem">Envoie un message avec ton prénom à ifsu@etik.com ou sur WhatsApp au 0477 09 18 03.<br>IFSU studio, rue des Hauts-Degrés 20, Ath</p>
+ </div>
+</section>
 
-<!-- FOOTER -->
+</main>
 <footer>
-  <div class="fb">
-    <img src="assets/media/meditation-img-1.png" alt="IFSU" class="fl">
-    <div class="fn">IFSU Belgique <small>Méditation Védique · Ath, Hainaut · Méthode Gururaj Ananda Yogi depuis 1975</small></div>
+ <div class="wrap">
+  <div class="fgrid">
+   <div>
+    <div class="fbrand"><img src="logo-128.png" width="52" height="52" alt=""><span><b>IFSU studio</b><small>Marjorie Mathieu · Ath, Hainaut</small></span></div>
+    <p class="fabout">Cours collectifs de Viniyoga, séances individuelles et méditation IFSU, au cœur d’Ath.</p>
+    <a class="fcta" href="https://ifsu-equilibre.web.app/">Réserver un cours →</a>
+   </div>
+   <nav aria-label="Pages du site">
+    <h3>Le site</h3>
+    <ul><li><a href="index.html">Accueil</a></li><li><a href="yoga.html">Yoga</a></li><li><a href="meditation.html">Méditation</a></li><li><a href="ateliers.html">Ateliers</a></li><li><a href="carnets.html">Les Carnets</a></li><li><a href="retraite.html">Retraite</a></li></ul>
+   </nav>
+   <div>
+    <h3>Venir et écrire</h3>
+    <address>
+     <span>IFSU studio<br>Rue des Hauts-Degrés 20<br>7800 Ath</span>
+     <a href="mailto:ifsu@etik.com">ifsu@etik.com</a>
+     <span>WhatsApp : 0477 09 18 03</span>
+     <a href="https://www.google.com/maps/search/?api=1&amp;query=Rue+des+Hauts-Degr%C3%A9s+20+7800+Ath">Itinéraire sur la carte</a>
+    </address>
+   </div>
+   <div>
+    <h3>Yoga : horaires des cours</h3>
+    <ul><li>Mardi : 18h30</li><li>Mercredi : 9h00 · 17h30 · 19h30</li><li>Six personnes au plus par cours</li></ul>
+    <h3 style="margin-top:1.6rem">Méditation</h3>
+    <ul><li>Cycle en groupe : jeudi 18h30-20h30 ou samedi 10h-12h</li><li>IFSU studio, rue des Hauts-Degrés 20, Ath</li><li>Groupe en ligne : lundi soir, après le cycle, sans frais supplémentaires</li></ul>
+    <h3 style="margin-top:1.6rem">Suivre</h3>
+    <ul><li><a href="https://facebook.com/IFSU.Yoga.Meditation.Ath" rel="noopener">Facebook</a></li><li><a href="https://mastodon.social/@IFSUYogameditation" rel="noopener">Mastodon</a></li></ul>
+   </div>
   </div>
-  <ul class="footer-links">
-    <li><a href="#deux-offres">Deux offres</a></li>
-    <li><a href="#ce-que-cest">La méthode</a></li>
-    <li><a href="atelier-decouverte.html">Atelier découverte</a></li>
-    <li><a href="cycle-individuel.html">Cycle individuel</a></li>
-    <li><a href="#marjorie">Qui enseigne</a></li>
-  </ul>
-  <p class="fc">© 2026 IFSU studio · <a href="mailto:ifsu@etik.com" style="color:inherit;">ifsu@etik.com</a></p>
-  <p class="fc" style="margin-top:.4rem">Site créé par Marjorie Mathieu, IFSU studio. Toute reproduction du code est interdite.</p>
-  <p class="fc" style="margin-top:.4rem"><a href="mentions-legales.html" style="color:inherit;">Mentions légales</a> · <a href="confidentialite.html" style="color:inherit;">Confidentialité et cookies</a> · <a href="conditions.html" style="color:inherit;">Conditions</a></p>
+  <div class="fbottom">
+   <span>© 2026 IFSU studio · Marjorie Mathieu. Site créé par Marjorie Mathieu, toute reproduction du code est interdite.</span>
+   <nav aria-label="Informations légales"><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Confidentialité et cookies</a><a href="conditions.html">Conditions</a></nav>
+  </div>
+ </div>
 </footer>
-
-<script>
-// Animations de révélation : actives seulement si ce script démarre ET que l'observer existe
-if ('IntersectionObserver' in window) document.documentElement.classList.add('anim');
-
-// Nav scroll
-try{
-  const nav=document.getElementById('snav');
-  window.addEventListener('scroll',()=>nav.classList.toggle('s',scrollY>60));
-}catch(e){}
-
-// Reveal
-try{
-  document.querySelectorAll('.rv').forEach(el=>{
-    new IntersectionObserver(([e])=>{if(e.isIntersecting)el.classList.add('vis')},{threshold:.1}).observe(el);
-  });
-}catch(e){}
-
-// Sticky bar
-try{
-  const sbar=document.getElementById('sbar');
-  let shown=false;
-  window.addEventListener('scroll',()=>{
-    if(scrollY>600&&!shown){sbar.classList.add('show');shown=true}
-    if(scrollY<200&&shown){sbar.classList.remove('show');shown=false}
-  });
-  // ne pas couvrir le pied de page, quelle que soit la largeur
-  const foot=document.querySelector('footer');
-  if(foot&&'IntersectionObserver' in window){
-    new IntersectionObserver(([e])=>{sbar.classList.toggle('foot',e.isIntersecting)},{threshold:0}).observe(foot);
-  }
-}catch(e){}
-
-</script>
-<script>
-(function(){
-  var burger = document.getElementById('sburger');
-  var links = document.getElementById('snav-links');
-  if (burger) {
-    burger.addEventListener('click', function(){
-      var open = burger.classList.toggle('open');
-      links.classList.toggle('open', open);
-      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
-    });
-  }
-})();
-</script>
-<script src="/assets/site-accessibility.js" defer></script>
+<script src="site.js"></script>
 </body>
 </html>
