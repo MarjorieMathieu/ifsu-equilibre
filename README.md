@@ -1,6 +1,6 @@
 # IFSU studio · Marjorie Mathieu
 
-Site de IFSU studio (yoga Viniyoga et méditation IFSU), Ath, Hainaut.
+Site de IFSU studio (Viniyoga et méditation IFSU), Ath, Hainaut.
 
 https://ifsu-studio.be/
 
